@@ -269,6 +269,13 @@
 
         <div class="project-grid" data-project-grid>
           <article class="project-card project-featured reveal" data-category="ai software">
+            <div class="project-media coachai-bg-fallback" data-open-lightbox data-media-type="video" data-media-src="assets/coachai_demo.mp4" role="button" tabindex="0" data-i18n-attr="aria-label:project_media_aria">
+              <video class="project-media-asset" src="assets/coachai_demo.mp4#t=0.5" preload="metadata" muted playsinline></video>
+              <div class="project-media-overlay">
+                <span class="media-icon" aria-hidden="true">▶</span>
+                <span class="media-btn-text" data-i18n="watch_video">Se video</span>
+              </div>
+            </div>
             <div class="project-topline">
               <span data-i18n="coachai_type">Bachelorprosjekt</span>
               <a href="https://www.coachai.no/" target="_blank" rel="noopener noreferrer">coachai.no</a>
@@ -290,9 +297,26 @@
               <span data-i18n="tag_ai_services">AI-tjenester</span>
               <span>Testing</span>
             </div>
+            <div class="project-actions">
+              <a class="project-action-link" href="assets/coachai_bacheloroppgave.pdf" target="_blank" rel="noopener noreferrer">
+                <span aria-hidden="true">📄</span>
+                <span data-i18n="view_thesis">Les bacheloroppgaven</span>
+              </a>
+              <a class="project-action-link" href="assets/coachai_tilbakemelding.pdf" target="_blank" rel="noopener noreferrer">
+                <span aria-hidden="true">💬</span>
+                <span data-i18n="view_feedback">Les tilbakemelding</span>
+              </a>
+            </div>
           </article>
 
           <article class="project-card project-featured reveal" data-category="pm">
+            <div class="project-media matsmart-bg-fallback" data-open-lightbox data-media-type="video" data-media-src="assets/matsmart_demo.mp4" role="button" tabindex="0" data-i18n-attr="aria-label:project_media_aria">
+              <video class="project-media-asset" src="assets/matsmart_demo.mp4#t=0.5" preload="metadata" muted playsinline></video>
+              <div class="project-media-overlay">
+                <span class="media-icon" aria-hidden="true">▶</span>
+                <span class="media-btn-text" data-i18n="watch_video">Se video</span>
+              </div>
+            </div>
             <div class="project-topline">
               <span data-i18n="matsmart_type">Prosjektledelse</span>
               <span data-i18n="grade_a">Karakter A</span>
@@ -314,9 +338,22 @@
               <span data-i18n="tag_budget">Budsjett</span>
               <span>Break-even</span>
             </div>
+            <div class="project-actions">
+              <a class="project-action-link" href="assets/matsmart_eksamen.pdf" target="_blank" rel="noopener noreferrer">
+                <span aria-hidden="true">📄</span>
+                <span data-i18n="view_report">Les eksamensrapport</span>
+              </a>
+            </div>
           </article>
 
           <article class="project-card reveal" data-category="software web">
+            <div class="project-media software-bg-fallback" data-open-lightbox data-media-type="image" data-media-src="assets/software_exam_preview.png" role="button" tabindex="0" data-i18n-attr="aria-label:project_media_aria">
+              <img class="project-media-asset" src="assets/software_exam_preview.png" alt="Software exam preview" loading="lazy" onerror="this.style.display='none'" />
+              <div class="project-media-overlay">
+                <span class="media-icon" aria-hidden="true">🔍</span>
+                <span class="media-btn-text" data-i18n="view_screenshot">Se skjermbilde</span>
+              </div>
+            </div>
             <div class="project-topline">
               <span data-i18n="software_exam_type">Eksamen · programvareutvikling</span>
               <span data-i18n="project_student_work">Studentprosjekt</span>
@@ -337,6 +374,13 @@
           </article>
 
           <article class="project-card reveal" data-category="web">
+            <div class="project-media web-bg-fallback" data-open-lightbox data-media-type="image" data-media-src="assets/web_exam_preview.png" role="button" tabindex="0" data-i18n-attr="aria-label:project_media_aria">
+              <img class="project-media-asset" src="assets/web_exam_preview.png" alt="Web exam preview" loading="lazy" onerror="this.style.display='none'" />
+              <div class="project-media-overlay">
+                <span class="media-icon" aria-hidden="true">🔍</span>
+                <span class="media-btn-text" data-i18n="view_screenshot">Se skjermbilde</span>
+              </div>
+            </div>
             <div class="project-topline">
               <span data-i18n="web_exam_type">Eksamen · webutvikling</span>
               <span data-i18n="project_exam_work">Eksamensarbeid</span>
@@ -356,6 +400,13 @@
           </article>
 
           <article class="project-card project-wide reveal" data-category="data">
+            <div class="project-media bigdata-bg-fallback" data-open-lightbox data-media-type="image" data-media-src="assets/bigdata_preview.png" role="button" tabindex="0" data-i18n-attr="aria-label:project_media_aria">
+              <img class="project-media-asset" src="assets/bigdata_preview.png" alt="Big data project preview" loading="lazy" onerror="this.style.display='none'" />
+              <div class="project-media-overlay">
+                <span class="media-icon" aria-hidden="true">🔍</span>
+                <span class="media-btn-text" data-i18n="view_screenshot">Se skjermbilde</span>
+              </div>
+            </div>
             <div class="project-topline">
               <span data-i18n="bigdata_type">Data/BI · analyseprosjekt</span>
               <span data-i18n="project_data_environment">Spark-analyse</span>
@@ -505,6 +556,14 @@
         <a href="tel:+4748510268">+47 485 10 268</a>
       </div>
     </footer>
+
+    <!-- Media Lightbox Modal -->
+    <div class="media-lightbox" id="media-lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+      <button class="lightbox-close" id="lightbox-close" data-i18n-attr="aria-label:close" aria-label="Lukk">&times;</button>
+      <div class="lightbox-content" id="lightbox-content">
+        <!-- Loaded dynamically via script.js -->
+      </div>
+    </div>
 
     <script src="script.js?v=20260618"></script>
   </body>

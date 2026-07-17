@@ -160,6 +160,13 @@ const translations = {
     contact_documents: "Opplysninger om referanser og vitnemål oppgis ved forespørsel.",
     contact_email: "Send e-post",
     contact_call: "Ring",
+    watch_video: "Se video",
+    view_screenshot: "Se skjermbilde",
+    close: "Lukk",
+    project_media_aria: "Prosjektforhåndsvisning",
+    view_report: "Les eksamensrapport",
+    view_thesis: "Les bacheloroppgaven",
+    view_feedback: "Les tilbakemelding",
   },
   en: {
     meta_description:
@@ -322,6 +329,13 @@ const translations = {
     contact_documents: "Information about references and diploma can be provided upon request.",
     contact_email: "Email me",
     contact_call: "Call",
+    watch_video: "Watch video",
+    view_screenshot: "View screenshot",
+    close: "Close",
+    project_media_aria: "Project preview",
+    view_report: "Read exam report",
+    view_thesis: "Read bachelor thesis",
+    view_feedback: "Read feedback",
   },
   pl: {
     meta_description:
@@ -485,6 +499,13 @@ const translations = {
     contact_documents: "Informacje o referencjach i dyplomie udostępnię na życzenie.",
     contact_email: "Wyślij e-mail",
     contact_call: "Zadzwoń",
+    watch_video: "Obejrzyj wideo",
+    view_screenshot: "Zobacz zrzut ekranu",
+    close: "Zamknij",
+    project_media_aria: "Podgląd projektu",
+    view_report: "Przeczytaj raport z egzaminu",
+    view_thesis: "Przeczytaj pracę licencjacką",
+    view_feedback: "Przeczytaj informację zwrotną",
   },
 };
 
@@ -699,6 +720,144 @@ if ("IntersectionObserver" in window) {
 
 window.addEventListener("scroll", updateScrollState, { passive: true });
 window.addEventListener("resize", updateActiveSectionFromScroll);
+
+// Lightbox Modal Logic
+const lightbox = document.getElementById("media-lightbox");
+const lightboxClose = document.getElementById("lightbox-close");
+const lightboxContent = document.getElementById("lightbox-content");
+let activeTriggerElement = null;
+
+const openLightbox = (type, src, triggerEl) => {
+  if (!lightbox || !lightboxContent) return;
+  activeTriggerElement = triggerEl;
+
+  // Clear previous content
+  lightboxContent.innerHTML = "";
+
+  if (type === "video") {
+    const video = document.createElement("video");
+    video.src = src;
+    video.controls = true;
+    video.autoplay = true;
+    video.style.maxWidth = "100%";
+    video.style.maxHeight = "85vh";
+    video.style.borderRadius = "var(--radius)";
+    video.style.boxShadow = "var(--shadow-md)";
+    lightboxContent.appendChild(video);
+  } else {
+    const img = document.createElement("img");
+    img.src = src;
+    img.alt = "Project Preview";
+    img.style.maxWidth = "100%";
+    img.style.maxHeight = "85vh";
+    img.style.objectFit = "contain";
+    img.style.borderRadius = "var(--radius)";
+    img.style.boxShadow = "var(--shadow-md)";
+    lightboxContent.appendChild(img);
+  }
+
+  // Show the lightbox
+  lightbox.classList.add("is-active");
+  lightbox.setAttribute("aria-hidden", "false");
+  document.body.classList.add("lightbox-open");
+
+  // Move focus to close button
+  if (lightboxClose) {
+    lightboxClose.focus();
+  }
+};
+
+const closeLightbox = () => {
+  if (!lightbox || !lightboxContent) return;
+
+  // Hide the lightbox
+  lightbox.classList.remove("is-active");
+  lightbox.setAttribute("aria-hidden", "true");
+  document.body.classList.remove("lightbox-open");
+
+  // Stop video playback by clearing content
+  lightboxContent.innerHTML = "";
+
+  // Restore focus
+  if (activeTriggerElement) {
+    activeTriggerElement.focus();
+    activeTriggerElement = null;
+  }
+};
+
+// Add event listeners to project media triggers
+document.querySelectorAll("[data-open-lightbox]").forEach((el) => {
+  const triggerOpen = () => {
+    const type = el.dataset.mediaType;
+    const src = el.dataset.mediaSrc;
+    openLightbox(type, src, el);
+  };
+
+  el.addEventListener("click", triggerOpen);
+
+  el.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      triggerOpen();
+    }
+  });
+});
+
+if (lightboxClose) {
+  lightboxClose.addEventListener("click", closeLightbox);
+}
+
+if (lightbox) {
+  lightbox.addEventListener("click", (e) => {
+    // Close if clicked on the backdrop (outside the main content)
+    if (e.target === lightbox) {
+      closeLightbox();
+    }
+  });
+
+  lightbox.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      closeLightbox();
+    }
+
+    // Trap focus inside modal
+    if (e.key === "Tab") {
+      const focusables = lightbox.querySelectorAll('button, [tabindex="0"]');
+      if (focusables.length === 0) return;
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+
+      if (e.shiftKey) {
+        if (document.activeElement === first) {
+          last.focus();
+          e.preventDefault();
+        }
+      } else {
+        if (document.activeElement === last) {
+          first.focus();
+          e.preventDefault();
+        }
+      }
+    }
+  });
+}
+
+// Hover to play video previews silently
+document.querySelectorAll(".project-media[data-media-type='video']").forEach((el) => {
+  const video = el.querySelector("video");
+  if (!video) return;
+
+  el.addEventListener("mouseenter", () => {
+    video.play().catch((err) => {
+      console.log("Hover video play blocked:", err);
+    });
+  });
+
+  el.addEventListener("mouseleave", () => {
+    video.pause();
+    video.currentTime = 0.5;
+  });
+});
 
 applyLanguage(localStorage.getItem(languageStorageKey) || "no");
 updateScrollState();
