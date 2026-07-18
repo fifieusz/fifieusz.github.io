@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zeppelin Data Kompilator</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+    }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 30px;
+      max-width: 500px;
+      width: 100%;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      text-align: center;
+    }
+    h2 {
+      margin-top: 0;
+      color: #38bdf8;
+    }
+    p {
+      font-size: 0.9rem;
+      color: #94a3b8;
+      line-height: 1.5;
+      margin-bottom: 25px;
+    }
+    .file-input-group {
+      background: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-align: left;
+    }
+    .file-input-group label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #cbd5e1;
+    }
+    .file-input-group input {
+      font-size: 0.8rem;
+      max-width: 220px;
+    }
+    .btn {
+      background: #38bdf8;
+      color: #0f172a;
+      border: none;
+      padding: 12px 24px;
+      font-size: 0.9rem;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 15px;
+      transition: background 150ms;
+      width: 100%;
+    }
+    .btn:hover {
+      background: #0ea5e9;
+      color: #fff;
+    }
+    .btn:disabled {
+      background: #475569;
+      color: #94a3b8;
+      cursor: not-allowed;
+    }
+    .success {
+      margin-top: 20px;
+      font-size: 0.85rem;
+      color: #4ade80;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h2>Zeppelin Data Kompilator</h2>
+    <p>
+      Velg de to .zpln filene fra din <code>assets/</code> mappe for å kompilere dem til en enkelt JavaScript-fil. Dette gjør at notatblokkene lastes automatisk for rekrutterer uten nettleser-blokkering (CORS).
+    </p>
+
+    <div class="file-input-group">
+      <label for="file-resultat">Resultat-fil:</label>
+      <input type="file" id="file-resultat" accept=".zpln">
+    </div>
+
+    <div class="file-input-group">
+      <label for="file-kode">Kode-fil:</label>
+      <input type="file" id="file-kode" accept=".zpln">
+    </div>
+
+    <button class="btn" id="compile-btn" disabled>Kompiler og Last Ned</button>
+    <div class="success" id="success-msg">
+      ✓ Vellykket! Vennligst lagre <code>zeppelin_data.js</code> i mappen <code>assets/</code>.
+    </div>
+  </div>
+
+  <script>
+    const resInput = document.getElementById('file-resultat');
+    const kodeInput = document.getElementById('file-kode');
+    const btn = document.getElementById('compile-btn');
+    const successMsg = document.getElementById('success-msg');
+
+    let data = {
+      resultat: null,
+      kode: null
+    };
+
+    const checkInputs = () => {
+      btn.disabled = !(data.resultat && data.kode);
+    };
+
+    resInput.addEventListener('change', (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (evt) => {
+        try {
+          data.resultat = JSON.parse(evt.target.result);
+          checkInputs();
+        } catch(err) {
+          alert('Ugyldig resultat-fil.');
+          resInput.value = '';
+        }
+      };
+      reader.readAsText(file);
+    });
+
+    kodeInput.addEventListener('change', (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (evt) => {
+        try {
+          data.kode = JSON.parse(evt.target.result);
+          checkInputs();
+        } catch(err) {
+          alert('Ugyldig kode-fil.');
+          kodeInput.value = '';
+        }
+      };
+      reader.readAsText(file);
+    });
+
+    btn.addEventListener('click', () => {
+      if (!data.resultat || !data.kode) return;
+
+      const jsContent = `// Apache Zeppelin Notebook pre-compiled data\nwindow.zeppelinNotebookResultat = ${JSON.stringify(data.resultat)};\nwindow.zeppelinNotebookKode = ${JSON.stringify(data.kode)};\n`;
+      
+      const blob = new Blob([jsContent], {type: "text/javascript"});
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(blob);
+      link.download = "zeppelin_data.js";
+      link.click();
+
+      successMsg.style.display = 'block';
+    });
+  </script>
+
+</body>
+</html>

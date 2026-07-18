@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Big Data: Vær og Trafikkulykker | Visualiseringsverktøy</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#f0f7ff',
+              100: '#e0effe',
+              200: '#bae2fd',
+              500: '#0ea5e9',
+              600: '#0284c7',
+              700: '#0369a1',
+              900: '#0c4a6e',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #0b0f19;
+      color: #f3f4f6;
+    }
+    .glass {
+      background: rgba(17, 24, 39, 0.7);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px rgba(255, 255, 255, 0.08) solid;
+    }
+    .scrollbar-thin::-webkit-scrollbar {
+      height: 6px;
+      width: 6px;
+    }
+    .scrollbar-thin::-webkit-scrollbar-track {
+      background: rgba(255, 255, 255, 0.02);
+    }
+    .scrollbar-thin::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col font-sans pb-12">
+
+  <!-- Header -->
+  <header class="border-b border-gray-800 bg-gray-950/80 sticky top-0 z-50 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-600 to-sky-400 flex items-center justify-center shadow-lg shadow-brand-500/20 font-bold text-white text-lg">
+          BD
+        </div>
+        <div>
+          <h1 class="text-xl font-bold tracking-tight text-white">Big Data Dashbord</h1>
+          <p class="text-xs text-gray-400">Trafikkulykker vs. Værforhold i USA (2016–2022)</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="index.html" class="text-sm font-medium text-gray-400 hover:text-white transition px-3 py-1.5 rounded-lg hover:bg-gray-900 border border-transparent hover:border-gray-800">
+          Tilbake til Portefølje
+        </a>
+        <span class="px-3 py-1 text-xs font-semibold rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/25 flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Klar for eksport
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
+    
+    <!-- Info alert and file loading -->
+    <div id="loader-state" class="mb-8 p-6 glass rounded-2xl border-brand-500/30 bg-brand-500/5 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+      <div>
+        <h3 class="text-lg font-semibold text-sky-400 mb-1">Last inn data</h3>
+        <p class="text-sm text-gray-300">Vi laster automatisk inn notebook-filene dine fra <code>/assets/</code> mappen.</p>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <button onclick="loadFromAssets()" class="bg-brand-600 hover:bg-brand-500 text-white font-semibold text-sm px-5 py-2.5 rounded-xl transition shadow-lg shadow-brand-600/10">
+          Last inn automatisk
+        </button>
+      </div>
+    </div>
+
+    <!-- Main Grid Dashboard layout (Hidden until loaded) -->
+    <div id="dashboard-content" class="hidden space-y-8">
+      
+      <!-- Statistics summary cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="glass p-6 rounded-2xl">
+          <p class="text-xs font-medium text-gray-400 uppercase tracking-wider">Tidsperiode analysert</p>
+          <p class="text-2xl font-bold mt-2 text-white">2016 – 2022</p>
+          <p class="text-xs text-gray-400 mt-1">Nesten 7 år med ulykkeshistorikk</p>
+        </div>
+        <div class="glass p-6 rounded-2xl">
+          <p class="text-xs font-medium text-gray-400 uppercase tracking-wider">Hoved-datakilder</p>
+          <p class="text-2xl font-bold mt-2 text-white">3 Databaser</p>
+          <p class="text-xs text-gray-400 mt-1">Ulykker, Vær &amp; VMT (Kjørt distanse)</p>
+        </div>
+        <div class="glass p-6 rounded-2xl">
+          <p class="text-xs font-medium text-gray-400 uppercase tracking-wider">Værtype med høyest justert risiko</p>
+          <p class="text-2xl font-bold mt-2 text-red-400" id="highest-risk-weather">Regn / Snø</p>
+          <p class="text-xs text-gray-400 mt-1">Når ulykker justeres mot værfrekvens</p>
+        </div>
+        <div class="glass p-6 rounded-2xl">
+          <p class="text-xs font-medium text-gray-400 uppercase tracking-wider">Teknologistabel</p>
+          <p class="text-2xl font-bold mt-2 text-sky-400">Spark + Cassandra</p>
+          <p class="text-xs text-gray-400 mt-1">Kjørt i Docker, vist i Zeppelin</p>
+        </div>
+      </div>
+
+      <!-- Navigation tabs -->
+      <div class="border-b border-gray-800 flex gap-4 overflow-x-auto pb-px">
+        <button onclick="switchTab('charts')" id="tab-btn-charts" class="border-b-2 border-brand-500 px-4 py-3 text-sm font-semibold text-white transition-all whitespace-nowrap">
+          📊 Visualiseringer (Eksport)
+        </button>
+        <button onclick="switchTab('data')" id="tab-btn-data" class="border-b-2 border-transparent px-4 py-3 text-sm font-medium text-gray-400 hover:text-white transition-all whitespace-nowrap">
+          🗂️ Råtabeller &amp; Data
+        </button>
+        <button onclick="switchTab('code')" id="tab-btn-code" class="border-b-2 border-transparent px-4 py-3 text-sm font-medium text-gray-400 hover:text-white transition-all whitespace-nowrap">
+          💻 Spark/Cassandra Kode
+        </button>
+      </div>
+
+      <!-- Charts Section -->
+      <div id="section-charts" class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        
+        <!-- Chart 1: Ulykkestrend per måned etter værforhold -->
+        <div class="glass p-6 rounded-3xl flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-4">
+              <div>
+                <h3 class="text-lg font-bold text-white">1. Månedlig Ulykkesfordeling &amp; Vær</h3>
+                <p class="text-xs text-gray-400">Antall ulykker per vær-kategori per måned (2016–2022)</p>
+              </div>
+              <button onclick="exportChart('chart-monthly-accidents', 'US_Accidents_By_Weather_Monthly.png')" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-gray-900 border border-gray-800 text-sky-400 hover:bg-gray-800 transition flex items-center gap-1">
+                📥 Last ned
+              </button>
+            </div>
+            <div class="relative min-h-[350px] flex items-center justify-center">
+              <canvas id="chart-monthly-accidents"></canvas>
+            </div>
+          </div>
+          <div class="mt-4 p-4 rounded-xl bg-gray-950/50 border border-gray-900 text-xs text-gray-300">
+            <strong>Innsikt:</strong> Det absolutte flertallet av ulykker skjer under "Klart" og "Skyet/Lett regn" vær. Dette er imidlertid misvisende fordi disse værtypene oppstår oftest.
+          </div>
+        </div>
+
+        <!-- Chart 2: Klimajustert Ulykkesrisiko -->
+        <div class="glass p-6 rounded-3xl flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-4">
+              <div>
+                <h3 class="text-lg font-bold text-white">2. Klimajustert Ulykkesrisiko</h3>
+                <p class="text-xs text-gray-400">Ulykkesrate normalisert mot værtype-frekvens (Exposure share)</p>
+              </div>
+              <button onclick="exportChart('chart-adjusted-risk', 'US_Climate_Adjusted_Accident_Risk.png')" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-gray-900 border border-gray-800 text-sky-400 hover:bg-gray-800 transition flex items-center gap-1">
+                📥 Last ned
+              </button>
+            </div>
+            <div class="relative min-h-[350px] flex items-center justify-center">
+              <canvas id="chart-adjusted-risk"></canvas>
+            </div>
+          </div>
+          <div class="mt-4 p-4 rounded-xl bg-gray-950/50 border border-gray-900 text-xs text-gray-300">
+            <strong>Innsikt:</strong> Når vi justerer for hvor sjelden det regner, snør eller er tåke, ser vi at <strong>Regn, Snø og Tåke</strong> har en massivt høyere relativ ulykkesrisiko enn klart vær.
+          </div>
+        </div>
+
+        <!-- Chart 3: Snitt ulykkesalvorlighet over tid -->
+        <div class="glass p-6 rounded-3xl flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-4">
+              <div>
+                <h3 class="text-lg font-bold text-white">3. Gjennomsnittlig Ulykkesalvorlighet over Tid</h3>
+                <p class="text-xs text-gray-400">Utvikling av ulykkesalvorlighet (Severity 1-4) fra 2016 til 2022</p>
+              </div>
+              <button onclick="exportChart('chart-severity-trend', 'Accident_Severity_Trend_2016_2022.png')" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-gray-900 border border-gray-800 text-sky-400 hover:bg-gray-800 transition flex items-center gap-1">
+                📥 Last ned
+              </button>
+            </div>
+            <div class="relative min-h-[350px] flex items-center justify-center">
+              <canvas id="chart-severity-trend"></canvas>
+            </div>
+          </div>
+          <div class="mt-4 p-4 rounded-xl bg-gray-950/50 border border-gray-900 text-xs text-gray-300">
+            <strong>Innsikt:</strong> Gjennomsnittlig alvorlighetsgrad (severity) viser en synkende trend over årene, noe som kan skyldes forbedret bilteknologi, sikrere infrastruktur eller bedre veimerking.
+          </div>
+        </div>
+
+        <!-- Chart 4: Ulykkesrate per Stat -->
+        <div class="glass p-6 rounded-3xl flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-4">
+              <div>
+                <h3 class="text-lg font-bold text-white">4. Ulykker per Million Kjøretøykilometer (VMT) per Delstat</h3>
+                <p class="text-xs text-gray-400">Topp 15 delstater etter ulykkesrate per million VMT</p>
+              </div>
+              <button onclick="exportChart('chart-state-vmt', 'State_Accident_Rate_Per_Million_VMT.png')" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-gray-900 border border-gray-800 text-sky-400 hover:bg-gray-800 transition flex items-center gap-1">
+                📥 Last ned
+              </button>
+            </div>
+            <div class="relative min-h-[350px] flex items-center justify-center">
+              <canvas id="chart-state-vmt"></canvas>
+            </div>
+          </div>
+          <div class="mt-4 p-4 rounded-xl bg-gray-950/50 border border-gray-900 text-xs text-gray-300">
+            <strong>Innsikt:</strong> Ulykkesraten er ikke likt fordelt. Delstater som SC (South Carolina), NC (North Carolina) og FL (Florida) har vesentlig høyere ulykkesrater per kjørte kilometer enn landsgjennomsnittet.
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Data Section -->
+      <div id="section-data" class="hidden space-y-8">
+        
+        <!-- Table switcher -->
+        <div class="flex flex-wrap gap-2">
+          <button onclick="showTable('accident_weather_monthly')" id="btn-tbl-awm" class="px-4 py-2 text-xs font-semibold rounded-lg bg-brand-600 text-white transition">Ulykker &amp; Vær (Månedlig)</button>
+          <button onclick="showTable('risk_by_weather')" id="btn-tbl-rbw" class="px-4 py-2 text-xs font-semibold rounded-lg bg-gray-900 border border-gray-800 text-gray-300 hover:bg-gray-800 transition">Klimajustert Risiko</button>
+          <button onclick="showTable('accident_severity_monthly')" id="btn-tbl-asm" class="px-4 py-2 text-xs font-semibold rounded-lg bg-gray-900 border border-gray-800 text-gray-300 hover:bg-gray-800 transition">Alvorlighet over tid</button>
+          <button onclick="showTable('accident_vmt_state')" id="btn-tbl-avs" class="px-4 py-2 text-xs font-semibold rounded-lg bg-gray-900 border border-gray-800 text-gray-300 hover:bg-gray-800 transition">Ulykkesrate per Stat</button>
+        </div>
+
+        <!-- Rendered Table Container -->
+        <div class="glass rounded-2xl overflow-hidden border border-gray-850">
+          <div class="overflow-x-auto scrollbar-thin max-h-[500px]">
+            <table class="w-full text-left border-collapse text-sm">
+              <thead class="bg-gray-950/80 sticky top-0 text-gray-400 font-semibold border-b border-gray-800">
+                <tr id="table-headers">
+                  <!-- Generated headers go here -->
+                </tr>
+              </thead>
+              <tbody id="table-body" class="divide-y divide-gray-900 text-gray-300">
+                <!-- Generated rows go here -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Code & Process Section -->
+      <div id="section-code" class="hidden space-y-8">
+        <div class="glass p-6 rounded-2xl">
+          <h3 class="text-lg font-bold text-white mb-4">Paragraf-gjennomgang fra Notebooken</h3>
+          <div id="code-paragraphs-list" class="space-y-6">
+            <!-- Programmatic code view goes here -->
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Error/No File State -->
+    <div id="error-state" class="hidden glass p-8 rounded-2xl border-red-500/30 bg-red-500/5 text-center">
+      <h3 class="text-lg font-semibold text-red-400 mb-2">Kunne ikke laste zpln-filene</h3>
+      <p class="text-sm text-gray-300 max-w-xl mx-auto mb-6">
+        Pass på at filene <code>Rapport Zeppelin Kode.zpln</code> og <code>Rapport Zeppelin Resultat.zpln</code> ligger plassert i mappen <code>/assets/</code>.
+      </p>
+      <button onclick="loadFromAssets()" class="bg-gray-900 border border-gray-800 text-sky-400 font-semibold text-sm px-6 py-2.5 rounded-xl hover:bg-gray-800 transition">
+        Prøv igjen
+      </button>
+    </div>
+
+  </main>
+
+  <script>
+    // In-memory data store for parsed objects
+    let dataStore = {
+      accident_weather_monthly: [],
+      weather_events_by_month_severity: [],
+      risk_by_weather: [],
+      accident_severity_monthly: [],
+      accident_vmt_state: [],
+      codeParagraphs: []
+    };
+
+    let charts = {};
+
+    function switchTab(tabId) {
+      ['charts', 'data', 'code'].forEach(id => {
+        document.getElementById(`section-${id}`).classList.add('hidden');
+        document.getElementById(`tab-btn-${id}`).classList.remove('border-brand-500', 'text-white');
+        document.getElementById(`tab-btn-${id}`).classList.add('border-transparent', 'text-gray-400');
+      });
+
+      document.getElementById(`section-${tabId}`).classList.remove('hidden');
+      document.getElementById(`tab-btn-${tabId}`).classList.add('border-brand-500', 'text-white');
+      document.getElementById(`tab-btn-${tabId}`).classList.remove('border-transparent', 'text-gray-400');
+    }
+
+    function showTable(tableKey) {
+      ['awm', 'rbw', 'asm', 'avs'].forEach(id => {
+        const btn = document.getElementById(`btn-tbl-${id}`);
+        if (btn) {
+          btn.className = "px-4 py-2 text-xs font-semibold rounded-lg bg-gray-900 border border-gray-800 text-gray-300 hover:bg-gray-800 transition";
+        }
+      });
+      
+      let currentBtnId = '';
+      if(tableKey === 'accident_weather_monthly') currentBtnId = 'awm';
+      else if(tableKey === 'risk_by_weather') currentBtnId = 'rbw';
+      else if(tableKey === 'accident_severity_monthly') currentBtnId = 'asm';
+      else if(tableKey === 'accident_vmt_state') currentBtnId = 'avs';
+      
+      const activeBtn = document.getElementById(`btn-tbl-${currentBtnId}`);
+      if (activeBtn) activeBtn.className = "px-4 py-2 text-xs font-semibold rounded-lg bg-brand-600 text-white transition";
+
+      renderTable(tableKey);
+    }
+
+    // Load ZPLN files
+    async function loadFromAssets() {
+      try {
+        const loaderState = document.getElementById('loader-state');
+        loaderState.querySelector('h3').textContent = "Laster og tolker filer...";
+        
+        // Fetch Resultat ZPLN
+        const resResponse = await fetch('assets/Rapport Zeppelin Resultat.zpln');
+        if (!resResponse.ok) throw new Error("Finner ikke Rapport Zeppelin Resultat.zpln");
+        const resJson = await resResponse.json();
+
+        // Fetch Kode ZPLN
+        const kodeResponse = await fetch('assets/Rapport Zeppelin Kode.zpln');
+        let kodeJson = null;
+        if (kodeResponse.ok) {
+          kodeJson = await kodeResponse.json();
+        }
+
+        // Parse paragraphs to extract tabular outputs
+        parseZeppelinData(resJson, kodeJson);
+
+        // Hide loader & show dashboard
+        loaderState.classList.add('hidden');
+        document.getElementById('dashboard-content').classList.remove('hidden');
+        document.getElementById('error-state').classList.add('hidden');
+
+        // Draw the Chart.js visualizations
+        renderAllCharts();
+        showTable('accident_weather_monthly');
+        renderCodeSnippets();
+      } catch (err) {
+        console.error(err);
+        document.getElementById('loader-state').classList.add('hidden');
+        document.getElementById('error-state').classList.remove('hidden');
+      }
+    }
+
+    // Helper to parse Zeppelin JSON output tables
+    function parseZeppelinData(resultJson, kodeJson) {
+      const paragraphs = resultJson.paragraphs || [];
+      
+      // Store code paragraphs for the Code Tab
+      const rawParas = kodeJson ? kodeJson.paragraphs : paragraphs;
+      dataStore.codeParagraphs = rawParas.map(p => ({
+        id: p.id,
+        text: p.text || "",
+        title: p.title || p.text.split('\n')[0].replace('%md', '').replace('%spark', '').replace('%cassandra', '').trim(),
+        status: p.status
+      }));
+
+      paragraphs.forEach(p => {
+        if (!p.results || !p.results.msg || !p.results.msg.length) return;
+        
+        const tableMsg = p.results.msg.find(m => m.type === 'TABLE');
+        if (!tableMsg || !tableMsg.data) return;
+
+        const tableText = tableMsg.data.trim();
+        const rows = tableText.split('\n').map(line => line.split('\t'));
+        if (rows.length < 2) return;
+
+        const headers = rows[0];
+        const dataRows = rows.slice(1).map(row => {
+          let obj = {};
+          headers.forEach((h, idx) => {
+            let val = row[idx];
+            // Convert to numbers where appropriate
+            if (!isNaN(val) && val.trim() !== '') {
+              val = Number(val);
+            }
+            obj[h] = val;
+          });
+          return obj;
+        });
+
+        // Determine which dataset this paragraph contains based on columns
+        if (headers.includes('Weather_Bucket') && headers.includes('accident_count') && headers.includes('Month')) {
+          dataStore.accident_weather_monthly = dataRows;
+        } 
+        else if (headers.includes('severity') && headers.includes('event_count')) {
+          dataStore.weather_events_by_month_severity = dataRows;
+        } 
+        else if (headers.includes('weather_bucket') && headers.includes('climate_adjusted_risk')) {
+          dataStore.risk_by_weather = dataRows;
+        } 
+        else if (headers.includes('average_severity') && headers.includes('accidents_count')) {
+          dataStore.accident_severity_monthly = dataRows;
+        }
+        else if (headers.includes('average severity') && headers.includes('accidents count')) {
+          // Normalize headers
+          dataStore.accident_severity_monthly = dataRows.map(row => ({
+            month: row['Month'],
+            average_severity: row['avgerage severity'] || row['average severity'],
+            accidents_count: row['accidents count'] || row['accidents_count']
+          }));
+        }
+        else if (headers.includes('State') && headers.includes('Accidents_per_Million_VMT')) {
+          dataStore.accident_vmt_state = dataRows;
+        }
+      });
+
+      console.log("Parsed Datasets:", dataStore);
+    }
+
+    // Render interactive HTML table
+    function renderTable(tableKey) {
+      const data = dataStore[tableKey] || [];
+      const tbody = document.getElementById('table-body');
+      const thead = document.getElementById('table-headers');
+      
+      tbody.innerHTML = '';
+      thead.innerHTML = '';
+
+      if (data.length === 0) {
+        thead.innerHTML = '<th class="p-4 text-center">Ingen data tilgjengelig</th>';
+        return;
+      }
+
+      const keys = Object.keys(data[0]);
+      
+      // Render headers
+      keys.forEach(k => {
+        thead.innerHTML += `<th class="p-4 uppercase text-xs tracking-wider border-b border-gray-800">${k}</th>`;
+      });
+
+      // Render rows
+      data.forEach(row => {
+        let rowHtml = '<tr class="hover:bg-gray-900/40 transition">';
+        keys.forEach(k => {
+          let val = row[k];
+          if (typeof val === 'number' && !Number.isInteger(val)) {
+            val = val.toFixed(4);
+          }
+          rowHtml += `<td class="p-4 border-b border-gray-900">${val}</td>`;
+        });
+        rowHtml += '</tr>';
+        tbody.innerHTML += rowHtml;
+      });
+    }
+
+    // Render code view
+    function renderCodeSnippets() {
+      const list = document.getElementById('code-paragraphs-list');
+      list.innerHTML = '';
+
+      dataStore.codeParagraphs.forEach(p => {
+        if (!p.text.trim()) return;
+
+        let lang = 'scala';
+        if (p.text.startsWith('%md')) lang = 'markdown';
+        else if (p.text.startsWith('%cassandra')) lang = 'sql';
+        else if (p.text.startsWith('%spark')) lang = 'scala';
+
+        const card = document.createElement('div');
+        card.className = 'border border-gray-800 rounded-xl bg-gray-950/40 overflow-hidden';
+        card.innerHTML = `
+          <div class="bg-gray-950 px-4 py-3 border-b border-gray-900 flex justify-between items-center">
+            <span class="text-xs font-bold font-mono px-2.5 py-1 rounded bg-gray-900 border border-gray-800 text-sky-400 uppercase">${lang}</span>
+            <span class="text-xs text-gray-500 font-mono">ID: ${p.id}</span>
+          </div>
+          <pre class="p-4 text-xs font-mono text-gray-300 overflow-x-auto select-all whitespace-pre-wrap">${escapeHTML(p.text)}</pre>
+        `;
+        list.appendChild(card);
+      });
+    }
+
+    function escapeHTML(str) {
+      return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;");
+    }
+
+    // Chart.js renderers
+    function renderAllCharts() {
+      // Cleanup previous charts
+      Object.keys(charts).forEach(key => {
+        if (charts[key]) charts[key].destroy();
+      });
+
+      renderMonthlyAccidentsChart();
+      renderAdjustedRiskChart();
+      renderSeverityTrendChart();
+      renderStateVmtChart();
+    }
+
+    // 1. Stacked Bar Chart for Monthly Accident Counts by Weather Bucket
+    function renderMonthlyAccidentsChart() {
+      const rawData = dataStore.accident_weather_monthly || [];
+      if (!rawData.length) return;
+
+      // Extract unique months and weather buckets
+      const months = [...new Set(rawData.map(d => d.Month))].sort();
+      const buckets = [...new Set(rawData.map(d => d.Weather_Bucket))];
+
+      const colors = {
+        'Clear': 'rgba(56, 189, 248, 0.75)',        // Sky-400
+        'Cloudy/light Rain': 'rgba(125, 211, 252, 0.55)', // Sky-300
+        'Rain': 'rgba(30, 58, 138, 0.8)',            // Dark Blue
+        'Snow': 'rgba(255, 255, 255, 0.75)',         // White
+        'Fog': 'rgba(156, 163, 175, 0.7)',           // Grey
+        'Other': 'rgba(107, 114, 128, 0.4)'
+      };
+
+      const borderColors = {
+        'Clear': '#38bdf8',
+        'Cloudy/light Rain': '#7dd3fc',
+        'Rain': '#1e3a8a',
+        'Snow': '#ffffff',
+        'Fog': '#9ca3af',
+        'Other': '#6b7280'
+      };
+
+      const datasets = buckets.map(bucket => {
+        const dataMap = {};
+        rawData.filter(d => d.Weather_Bucket === bucket).forEach(d => {
+          dataMap[d.Month] = d.accident_count;
+        });
+
+        return {
+          label: bucket,
+          data: months.map(m => dataMap[m] || 0),
+          backgroundColor: colors[bucket] || 'rgba(139, 92, 246, 0.5)',
+          borderColor: borderColors[bucket] || '#8b5cf6',
+          borderWidth: 1,
+          stack: 'CombinedStack'
+        };
+      });
+
+      const ctx = document.getElementById('chart-monthly-accidents').getContext('2d');
+      charts.monthlyAccidents = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: months.map(m => m.substring(2)), // shorten label (YY-MM)
+          datasets: datasets
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            x: {
+              stacked: true,
+              grid: { color: 'rgba(255, 255, 255, 0.05)' },
+              ticks: { color: '#9ca3af', font: { size: 9 } }
+            },
+            y: {
+              stacked: true,
+              grid: { color: 'rgba(255, 255, 255, 0.05)' },
+              ticks: { color: '#9ca3af', font: { size: 10 } }
+            }
+          },
+          plugins: {
+            legend: {
+              position: 'top',
+              labels: { color: '#f3f4f6', font: { size: 10 } }
+            }
+          }
+        }
+      });
+    }
+
+    // 2. Bar Chart of climate_adjusted_risk by Weather Bucket
+    function renderAdjustedRiskChart() {
+      const rawData = dataStore.risk_by_weather || [];
+      if (!rawData.length) return;
+
+      // Sort by risk descending
+      const sorted = [...rawData].sort((a,b) => b.climate_adjusted_risk - a.climate_adjusted_risk);
+      const labels = sorted.map(d => d.weather_bucket);
+      const values = sorted.map(d => d.climate_adjusted_risk);
+
+      const colors = sorted.map(d => {
+        if(d.weather_bucket.toLowerCase().includes('rain')) return 'rgba(239, 68, 68, 0.8)'; // Red
+        if(d.weather_bucket.toLowerCase().includes('snow')) return 'rgba(249, 115, 22, 0.8)'; // Orange
+        if(d.weather_bucket.toLowerCase().includes('fog')) return 'rgba(234, 179, 8, 0.8)'; // Yellow
+        return 'rgba(14, 165, 233, 0.8)'; // Sky Blue
+      });
+
+      // Update summary stat
+      if(labels[0]) {
+        document.getElementById('highest-risk-weather').textContent = labels[0];
+      }
+
+      const ctx = document.getElementById('chart-adjusted-risk').getContext('2d');
+      charts.adjustedRisk = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: labels,
+          datasets: [{
+            label: 'Klimajustert ulykkesrisiko',
+            data: values,
+            backgroundColor: colors,
+            borderRadius: 8,
+            borderWidth: 0
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          indexAxis: 'y',
+          scales: {
+            x: {
+              grid: { color: 'rgba(255, 255, 255, 0.05)' },
+              ticks: { color: '#9ca3af' }
+            },
+            y: {
+              grid: { display: false },
+              ticks: { color: '#f3f4f6', font: { weight: 'bold' } }
+            }
+          },
+          plugins: {
+            legend: { display: false }
+          }
+        }
+      });
+    }
+
+    // 3. Line Chart of average severity trend over time
+    function renderSeverityTrendChart() {
+      const rawData = dataStore.accident_severity_monthly || [];
+      if (!rawData.length) return;
+
+      const sorted = [...rawData].sort((a,b) => a.month.localeCompare(b.month));
+      const labels = sorted.map(d => d.month);
+      const values = sorted.map(d => d.average_severity);
+
+      const ctx = document.getElementById('chart-severity-trend').getContext('2d');
+      
+      // Gradient background for line
+      const gradient = ctx.createLinearGradient(0, 0, 0, 400);
+      gradient.addColorStop(0, 'rgba(14, 165, 233, 0.2)');
+      gradient.addColorStop(1, 'rgba(14, 165, 233, 0.0)');
+
+      charts.severityTrend = new Chart(ctx, {
+        type: 'line',
+        data: {
+          labels: labels.map(m => m.substring(2)),
+          datasets: [{
+            label: 'Snitt alvorlighetsgrad (Severity 1-4)',
+            data: values,
+            borderColor: '#38bdf8',
+            backgroundColor: gradient,
+            borderWidth: 2.5,
+            fill: true,
+            tension: 0.35,
+            pointRadius: 1,
+            pointHoverRadius: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            x: {
+              grid: { color: 'rgba(255, 255, 255, 0.02)' },
+              ticks: { color: '#9ca3af', font: { size: 9 } }
+            },
+            y: {
+              min: 1.5,
+              max: 3.5,
+              grid: { color: 'rgba(255, 255, 255, 0.05)' },
+              ticks: { color: '#9ca3af' }
+            }
+          },
+          plugins: {
+            legend: { display: false }
+          }
+        }
+      });
+    }
+
+    // 4. Horizontal Bar Chart for Accidents per VMT by State (Top 15)
+    function renderStateVmtChart() {
+      const rawData = dataStore.accident_vmt_state || [];
+      if (!rawData.length) return;
+
+      // Sort by rate descending and get top 15
+      const top15 = [...rawData]
+        .sort((a,b) => b.Accidents_per_Million_VMT - a.Accidents_per_Million_VMT)
+        .slice(0, 15);
+
+      const labels = top15.map(d => d.State);
+      const values = top15.map(d => d.Accidents_per_Million_VMT);
+
+      const ctx = document.getElementById('chart-state-vmt').getContext('2d');
+      charts.stateVmt = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: labels,
+          datasets: [{
+            label: 'Ulykker pr. million VMT',
+            data: values,
+            backgroundColor: 'rgba(56, 189, 248, 0.8)',
+            hoverBackgroundColor: '#0ea5e9',
+            borderRadius: 6,
+            borderWidth: 0
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            x: {
+              grid: { color: 'rgba(255, 255, 255, 0.05)' },
+              ticks: { color: '#9ca3af' }
+            },
+            y: {
+              grid: { display: false },
+              ticks: { color: '#f3f4f6' }
+            }
+          },
+          plugins: {
+            legend: { display: false }
+          }
+        }
+      });
+    }
+
+    // Function to download Canvas chart as PNG
+    function exportChart(canvasId, filename) {
+      const canvas = document.getElementById(canvasId);
+      if (!canvas) return;
+
+      // Create a temporary link
+      const link = document.createElement('a');
+      link.download = filename;
+      
+      // Temporarily draw a solid background color in a wrapper or clone if transparent,
+      // but in our dark mode, Chart.js gridlines are visible. Let's make a combined canvas with a solid bg.
+      const tempCanvas = document.createElement('canvas');
+      tempCanvas.width = canvas.width;
+      tempCanvas.height = canvas.height;
+      const tempCtx = tempCanvas.getContext('2d');
+      
+      // Draw dark background
+      tempCtx.fillStyle = '#0b0f19';
+      tempCtx.fillRect(0, 0, tempCanvas.width, tempCanvas.height);
+      
+      // Draw chart
+      tempCtx.drawImage(canvas, 0, 0);
+
+      link.href = tempCanvas.toDataURL('image/png');
+      link.click();
+    }
+
+    // Load immediately if files are there
+    window.addEventListener('load', () => {
+      loadFromAssets();
+    });
+  </script>
+</body>
+</html>
