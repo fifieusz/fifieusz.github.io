@@ -103,9 +103,9 @@ const translations = {
     project_student_work: "Studentprosjekt",
     project_exam_work: "Eksamensarbeid",
     project_data_environment: "Spark-analyse",
-    software_exam_title: "Programvareutvikling: eksamensprosjekt",
+    software_exam_title: "Software Engineering: SmartHus-applikasjon",
     software_exam_text:
-      "Et eksamensprosjekt der vi arbeidet med en webapplikasjon med backend og frontend. Prosjektet handlet om å bygge funksjonalitet rundt produkter, brukere og innlogging/roller, og ga praktisk erfaring med Java, Spring Boot, React, SQLite/JDBC og strukturert utviklingsarbeid.",
+      "Et tverrfaglig eksamensprosjekt der vi utviklet en universelt utformet (WCAG 2.1) smarthus-applikasjon tilrettelagt for eldre og personer med nedsatt funksjonsevne. Systemet ble bygget som en fullstack-løsning med React i frontend og Java/Spring Boot i backend, støttet av SQLite. Arbeidet fulgte Scrum-metodikk med fokus på smidige sprinter og T-Shirt sizing for estimering av krav.",
     software_exam_tags_aria: "Programvareteknologier",
     web_exam_type: "Eksamen · webutvikling",
     web_exam_title: "Webutviklingseksamen",
@@ -171,6 +171,10 @@ const translations = {
     view_dashboard: "Åpne dashbord",
     view_results: "Se resultater",
     view_notebook: "Åpne notatblokk",
+    view_live: "Åpne live-versjon",
+    view_images: "Se bilder & diagrammer",
+    view_prototype: "Åpne prototype",
+    view_diagrams: "Se diagrammer",
   },
   en: {
     meta_description:
@@ -276,9 +280,9 @@ const translations = {
     project_student_work: "Student project",
     project_exam_work: "Exam work",
     project_data_environment: "Spark analysis",
-    software_exam_title: "Software Engineering exam project",
+    software_exam_title: "Software Engineering: SmartHome Application",
     software_exam_text:
-      "An exam project where we worked on a web application with backend and frontend. The project focused on product functionality, users and login/role-related flows, and gave practical experience with Java, Spring Boot, React, SQLite/JDBC and structured development work.",
+      "An exam project where we developed an accessible, universally designed (WCAG 2.1) smart home application tailored for elderly users and individuals with cognitive/physical disabilities. Built as a fullstack application with React for the frontend and Java/Spring Boot for the backend, integrated with SQLite. The project followed Scrum methodology, using agile sprints and T-Shirt sizing for estimation of requirements.",
     software_exam_tags_aria: "Software engineering technologies",
     web_exam_type: "Exam · web development",
     web_exam_title: "Web development exam",
@@ -344,6 +348,10 @@ const translations = {
     view_dashboard: "Open dashboard",
     view_results: "View results",
     view_notebook: "Open notebook",
+    view_live: "Open live demo",
+    view_images: "View slides & diagrams",
+    view_prototype: "Open prototype",
+    view_diagrams: "View diagrams",
   },
   pl: {
     meta_description:
@@ -449,9 +457,9 @@ const translations = {
     project_student_work: "Projekt studencki",
     project_exam_work: "Praca egzaminacyjna",
     project_data_environment: "Analiza w Spark",
-    software_exam_title: "Projekt egzaminacyjny Software Engineering",
+    software_exam_title: "Software Engineering: Aplikacja SmartHus",
     software_exam_text:
-      "Projekt egzaminacyjny, w którym pracowaliśmy nad aplikacją webową z backendem i frontendem. Projekt dotyczył funkcjonalności produktów, użytkowników oraz logowania/ról i dał praktyczne doświadczenie z Java, Spring Boot, React, SQLite/JDBC oraz uporządkowaną pracą developerską.",
+      "Projekt egzaminacyjny, w ramach którego stworzyliśmy dostępną, uniwersalnie zaprojektowaną (zgodną z WCAG 2.1) aplikację do zarządzania inteligentnym domem, dostosowaną do osób starszych i z ograniczoną sprawnością. System został zbudowany jako rozwiązanie fullstackowe z Reactem w frontendzie i Java/Spring Boot w backendzie przy użyciu bazy danych SQLite. Projekt prowadzono w metodologii Scrum z wykorzystaniem szacowania wymagań metodą T-Shirt sizing.",
     software_exam_tags_aria: "Technologie inżynierii oprogramowania",
     web_exam_type: "Egzamin · web development",
     web_exam_title: "Egzamin z web developmentu",
@@ -518,6 +526,10 @@ const translations = {
     view_dashboard: "Otwórz panel",
     view_results: "Zobacz wyniki",
     view_notebook: "Otwórz notatnik",
+    view_live: "Otwórz wersję demo",
+    view_images: "Zobacz slajdy i diagramy",
+    view_prototype: "Otwórz prototyp",
+    view_diagrams: "Zobacz diagramy",
   },
 };
 
@@ -1167,6 +1179,18 @@ const openLightbox = (type, src, triggerEl) => {
     lightboxContent.appendChild(video);
   } else if (type === "bigdata") {
     renderZeppelinNotebook(lightboxContent, "resultat");
+  } else if (type === "iframe") {
+    const iframe = document.createElement("iframe");
+    iframe.src = src;
+    iframe.style.width = "100%";
+    iframe.style.height = "85vh";
+    iframe.style.border = "none";
+    iframe.style.borderRadius = "var(--radius)";
+    iframe.style.background = "#fff";
+    iframe.style.boxShadow = "var(--shadow-md)";
+    lightboxContent.appendChild(iframe);
+  } else if (type === "software") {
+    renderSoftwareCarousel(lightboxContent);
   } else {
     const img = document.createElement("img");
     img.src = src;
@@ -1929,6 +1953,81 @@ const renderZeppelinNotebook = async (container, notebookName) => {
       </div>
     `;
   }
+};
+
+let softwareCarouselIndex = 0;
+
+window.prevSoftwareSlide = () => {
+  const slidesCount = 3;
+  softwareCarouselIndex = (softwareCarouselIndex - 1 + slidesCount) % slidesCount;
+  drawSoftwareSlide();
+};
+
+window.nextSoftwareSlide = () => {
+  const slidesCount = 3;
+  softwareCarouselIndex = (softwareCarouselIndex + 1) % slidesCount;
+  drawSoftwareSlide();
+};
+
+const drawSoftwareSlide = () => {
+  const container = document.getElementById("software-carousel-container");
+  if (!container) return;
+
+  const slides = [
+    {
+      src: "assets/software_exam_preview.png",
+      title: currentLanguage === "en" ? "SmartHome App Mockup" : currentLanguage === "pl" ? "Makieta aplikacji SmartHus" : "SmartHus app-grensesnitt",
+      desc: currentLanguage === "en" ? "SmartHome interface prototype designed in Figma" : currentLanguage === "pl" ? "Prototyp interfejsu SmartHus zaprojektowany w Figmie" : "Smarthus app-grensesnitt prototypet i Figma"
+    },
+    {
+      src: "assets/software_usecase.png",
+      title: currentLanguage === "en" ? "Use Case Diagram" : currentLanguage === "pl" ? "Diagram przypadków użycia" : "Use Case Diagram",
+      desc: currentLanguage === "en" ? "Overview of User and Administrator roles, privileges, and system bounds" : currentLanguage === "pl" ? "Przegląd ról użytkownika i administratora, uprawnień oraz granic systemu" : "Oversikt over bruker- og administratorroller, tilganger og systemgrenser"
+    },
+    {
+      src: "assets/software_database.png",
+      title: currentLanguage === "en" ? "Database Schema" : currentLanguage === "pl" ? "Schemat bazy danych" : "Databaseskjema (ER)",
+      desc: currentLanguage === "en" ? "SQLite tables configuration including users, devices, products, and types" : currentLanguage === "pl" ? "Struktura tabel SQLite obejmująca użytkowników, urządzenia i typy produktów" : "SQLite databasestruktur for brukere, enheter og produkttyper"
+    }
+  ];
+
+  const slide = slides[softwareCarouselIndex];
+  container.innerHTML = `
+    <div style="display:flex; flex-direction:column; width:100%; max-width:850px; background:#fff; border-radius:8px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,0.5); font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; text-align:center; padding:20px; color:#333; margin:0 auto; box-sizing:border-box;">
+      
+      <!-- Header -->
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:15px; border-bottom:1px solid #e2e8f0; padding-bottom:12px;">
+        <h4 style="margin:0; font-weight:700; color:#0f766e; font-size:1.1rem; text-align:left;">${slide.title}</h4>
+        <span style="font-size:0.8rem; color:#64748b; font-weight:600;">${softwareCarouselIndex + 1} / ${slides.length}</span>
+      </div>
+
+      <!-- Slide Image -->
+      <div style="flex-grow:1; display:flex; align-items:center; justify-content:center; min-height:50vh; max-height:55vh; overflow:hidden; background:#f8fafc; border-radius:6px; padding:15px; border:1px solid #e2e8f0;">
+        <img src="${slide.src}" style="max-width:100%; max-height:50vh; object-fit:contain; border-radius:4px; box-shadow:0 2px 10px rgba(0,0,0,0.05);" alt="${slide.title}">
+      </div>
+
+      <!-- Desc -->
+      <p style="margin:15px 0; font-size:0.85rem; color:#475569; line-height:1.5; font-weight:500; text-align:left;">
+        ${slide.desc}
+      </p>
+
+      <!-- Nav -->
+      <div style="display:flex; justify-content:space-between; border-top:1px solid #e2e8f0; padding-top:12px;">
+        <button onclick="prevSoftwareSlide()" style="background:#f1f5f9; border:1px solid #cbd5e1; padding:8px 16px; border-radius:4px; font-weight:600; cursor:pointer; color:#334155; font-size:0.8rem; transition: all 150ms;">
+          &larr; ${currentLanguage === 'en' ? 'Previous' : currentLanguage === 'pl' ? 'Poprzedni' : 'Forrige'}
+        </button>
+        <button onclick="nextSoftwareSlide()" style="background:#0f766e; border:1px solid #0d9488; padding:8px 16px; border-radius:4px; font-weight:600; cursor:pointer; color:#fff; font-size:0.8rem; transition: all 150ms;">
+          ${currentLanguage === 'en' ? 'Next' : currentLanguage === 'pl' ? 'Następny' : 'Neste'} &rarr;
+        </button>
+      </div>
+    </div>
+  `;
+};
+
+window.renderSoftwareCarousel = (container) => {
+  softwareCarouselIndex = 0;
+  container.innerHTML = `<div id="software-carousel-container" style="width:100%;"></div>`;
+  drawSoftwareSlide();
 };
 
 applyLanguage(localStorage.getItem(languageStorageKey) || "no");

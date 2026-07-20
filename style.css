@@ -37,7 +37,8 @@ body {
   letter-spacing: 0;
 }
 
-body.nav-open {
+body.nav-open,
+body.lightbox-open {
   overflow: hidden;
 }
 
