@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <!-- Dark Tech Gradient -->
+    <linearGradient id="bgDarkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    <!-- Table Card Gradient -->
+    <linearGradient id="tableCardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+
+    <!-- Code Glass Panel -->
+    <linearGradient id="codePanelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.95" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bgDarkGrad)" />
+
+  <!-- Header -->
+  <rect x="0" y="0" width="800" height="65" fill="#0369a1" />
+  <circle cx="40" cy="32" r="16" fill="#38bdf8" />
+  <!-- Database Icon -->
+  <path d="M30 25 C30 22 50 22 50 25 C50 28 30 28 30 25 Z M30 25 L30 39 C30 42 50 42 50 39 L50 25 M30 32 C30 35 50 35 50 32" stroke="#0f172a" stroke-width="2.5" fill="none" />
+  <text x="75" y="39" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="900" fill="#ffffff">DATABASESYSTEMER</text>
+  <text x="560" y="39" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="bold" fill="#7dd3fc">MYSQL · ERD · 3NF/BCNF</text>
+
+  <!-- Left Side: Interactive ER Diagram Entities -->
+  <g transform="translate(40, 85)">
+    <!-- Entity 1: Brukere -->
+    <rect x="0" y="0" width="150" height="110" rx="6" fill="url(#tableCardGrad)" stroke="#38bdf8" stroke-width="1.5" />
+    <rect x="0" y="0" width="150" height="24" rx="5" fill="#0284c7" />
+    <text x="10" y="16" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="bold" fill="#ffffff">tbl_brukere</text>
+    <text x="10" y="40" font-family="monospace" font-size="9" fill="#38bdf8">🔑 Bruker_id (PK)</text>
+    <text x="10" y="55" font-family="monospace" font-size="9" fill="#94a3b8">  Bruker_navn</text>
+    <text x="10" y="70" font-family="monospace" font-size="9" fill="#94a3b8">  Brukertype (ENUM)</text>
+    <text x="10" y="85" font-family="monospace" font-size="9" fill="#94a3b8">  E-post &amp; Passord</text>
+
+    <!-- Entity 2: Treningsplaner -->
+    <rect x="180" y="0" width="150" height="110" rx="6" fill="url(#tableCardGrad)" stroke="#38bdf8" stroke-width="1.5" />
+    <rect x="180" y="0" width="150" height="24" rx="5" fill="#0369a1" />
+    <text x="190" y="16" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="bold" fill="#ffffff">tbl_treningsplaner</text>
+    <text x="190" y="40" font-family="monospace" font-size="9" fill="#38bdf8">🔑 Plan_id (PK)</text>
+    <text x="190" y="55" font-family="monospace" font-size="9" fill="#f59e0b">🔗 Utøver_id (FK)</text>
+    <text x="190" y="70" font-family="monospace" font-size="9" fill="#f59e0b">🔗 Trener_id (FK)</text>
+    <text x="190" y="85" font-family="monospace" font-size="9" fill="#94a3b8">  Start_dato, Slutt_dato</text>
+
+    <!-- Entity 3: Økter -->
+    <rect x="0" y="140" width="150" height="110" rx="6" fill="url(#tableCardGrad)" stroke="#0284c7" stroke-width="1.5" />
+    <rect x="0" y="140" width="150" height="24" rx="5" fill="#0284c7" />
+    <text x="10" y="156" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="bold" fill="#ffffff">tbl_økter</text>
+    <text x="10" y="180" font-family="monospace" font-size="9" fill="#38bdf8">🔑 Økt_id (PK)</text>
+    <text x="10" y="195" font-family="monospace" font-size="9" fill="#94a3b8">  Økt_type (ENUM)</text>
+    <text x="10" y="210" font-family="monospace" font-size="9" fill="#94a3b8">  Beskrivelse</text>
+
+    <!-- Entity 4: Øvelser -->
+    <rect x="180" y="140" width="150" height="110" rx="6" fill="url(#tableCardGrad)" stroke="#0284c7" stroke-width="1.5" />
+    <rect x="180" y="140" width="150" height="24" rx="5" fill="#0369a1" />
+    <text x="190" y="156" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="bold" fill="#ffffff">tbl_øvelser</text>
+    <text x="190" y="180" font-family="monospace" font-size="9" fill="#38bdf8">🔑 Øvelse_id (PK)</text>
+    <text x="190" y="195" font-family="monospace" font-size="9" fill="#94a3b8">  Øvelse_navn</text>
+    <text x="190" y="210" font-family="monospace" font-size="9" fill="#94a3b8">  Type &amp; Instruksjon</text>
+
+    <!-- Relational Connecting Lines -->
+    <path d="M 150 55 L 180 55" stroke="#f59e0b" stroke-width="2" stroke-dasharray="3,3" />
+    <polygon points="177,52 184,55 177,58" fill="#f59e0b" />
+
+    <path d="M 75 110 L 75 140" stroke="#38bdf8" stroke-width="2" />
+    <path d="M 255 110 L 255 140" stroke="#38bdf8" stroke-width="2" />
+    <path d="M 150 195 L 180 195" stroke="#38bdf8" stroke-width="2" />
+
+    <text x="165" y="280" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold" fill="#7dd3fc" text-anchor="middle">ER Schema Architecture</text>
+  </g>
+
+  <!-- Right Side: SQL DDL & Analytical Views Window -->
+  <g transform="translate(390, 85)">
+    <rect x="0" y="0" width="370" height="255" rx="8" fill="url(#codePanelGrad)" stroke="#334155" stroke-width="1" />
+    
+    <!-- Window Bar -->
+    <rect x="0" y="0" width="370" height="26" rx="7" fill="#1e293b" />
+    <circle cx="15" cy="13" r="4" fill="#ef4444" />
+    <circle cx="28" cy="13" r="4" fill="#f59e0b" />
+    <circle cx="41" cy="13" r="4" fill="#10b981" />
+    <text x="60" y="17" font-family="monospace" font-size="10" fill="#94a3b8">schema_implementation.sql</text>
+
+    <!-- Code Snippet -->
+    <g transform="translate(15, 45)" font-family="monospace" font-size="10.5">
+      <text y="0" fill="#38bdf8">CREATE TABLE<tspan fill="#ffffff"> `økter` (</tspan></text>
+      <text y="16" fill="#94a3b8">  `Økt_id`<tspan fill="#f59e0b"> INT AUTO_INCREMENT PRIMARY KEY</tspan>,</text>
+      <text y="32" fill="#94a3b8">  `Økt_type`<tspan fill="#38bdf8"> ENUM</tspan>('styrke','kondisjon'),</text>
+      <text y="48" fill="#94a3b8">  `Beskrivelse`<tspan fill="#38bdf8"> VARCHAR(255)</tspan></text>
+      <text y="64" fill="#ffffff">);</text>
+
+      <text y="92" fill="#38bdf8">CREATE VIEW<tspan fill="#ffffff"> `View_UtøverProgresjon` </tspan><tspan fill="#f59e0b">AS</tspan></text>
+      <text y="108" fill="#38bdf8">SELECT<tspan fill="#94a3b8"> u.Navn, s.Vekt_stang, uø.Dato</tspan></text>
+      <text y="124" fill="#38bdf8">FROM<tspan fill="#ffffff"> styrkeokter s</tspan></text>
+      <text y="140" fill="#38bdf8">JOIN<tspan fill="#ffffff"> utøverøkter uø </tspan><tspan fill="#f59e0b">ON</tspan><tspan fill="#ffffff"> s.ID = uø.ID</tspan></text>
+      <text y="156" fill="#38bdf8">ORDER BY<tspan fill="#94a3b8"> uø.Dato ASC;</tspan></text>
+    </g>
+
+    <!-- Bottom Normalization Badge -->
+    <rect x="0" y="270" width="370" height="40" rx="6" fill="#0284c7" opacity="0.2" stroke="#0284c7" stroke-width="1" />
+    <text x="185" y="294" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold" fill="#38bdf8" text-anchor="middle">1NF ➔ 2NF ➔ 3NF / BCNF NORMALISERT</text>
+  </g>
+</svg>

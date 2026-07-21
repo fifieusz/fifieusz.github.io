@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    
+    <!-- Card Background Gradient -->
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#111827" stop-opacity="0.9" />
+    </linearGradient>
+
+    <!-- Glassmorphism Shading -->
+    <linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.0" />
+    </linearGradient>
+
+    <!-- Isometric Cube Pattern or Elements -->
+    <g id="cube">
+      <!-- Top face (light teal) -->
+      <polygon points="0,-20 34.6,-40 0,-60 -34.6,-40" fill="#9cd3c9" stroke="#ffffff" stroke-width="1.5" />
+      <!-- Left face (medium teal) -->
+      <polygon points="-34.6,-40 0,-20 0,20 -34.6,0" fill="#7bc4b8" stroke="#ffffff" stroke-width="1.5" />
+      <!-- Right face (dark teal) -->
+      <polygon points="0,-20 34.6,-40 34.6,0 0,20" fill="#69b4a7" stroke="#ffffff" stroke-width="1.5" />
+    </g>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bgGrad)" />
+
+  <!-- Header -->
+  <rect x="0" y="0" width="800" height="70" fill="#111827" opacity="0.8" />
+  <circle cx="40" cy="35" r="15" fill="#facc15" />
+  <polygon points="35,35 40,27 45,35" fill="#111827" />
+  <polygon points="35,42 40,35 45,42" fill="#111827" />
+  <text x="70" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="bold" fill="#ffffff">Komplett Analysis</text>
+  <text x="640" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" fill="#facc15">POWER BI DASHBOARD</text>
+
+  <!-- Grid of KPI Cards -->
+  <!-- Card 1: Total Sales -->
+  <rect x="50" y="100" width="160" height="100" rx="8" fill="url(#cardGrad)" stroke="#334155" stroke-width="1" />
+  <rect x="50" y="100" width="160" height="100" rx="8" fill="url(#glass)" />
+  <text x="70" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#94a3b8">TOTAL SALES</text>
+  <text x="70" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="26" font-weight="bold" fill="#facc15">435.33M</text>
+  <!-- Red arrow down showing 5.69% decline -->
+  <path d="M170,155 L180,165 L190,155" stroke="#ef4444" stroke-width="3" fill="none" />
+  <line x1="180" y1="145" x2="180" y2="165" stroke="#ef4444" stroke-width="3" />
+
+  <!-- Card 2: Quantity Sold -->
+  <rect x="230" y="100" width="160" height="100" rx="8" fill="url(#cardGrad)" stroke="#334155" stroke-width="1" />
+  <rect x="230" y="100" width="160" height="100" rx="8" fill="url(#glass)" />
+  <text x="250" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#94a3b8">QUANTITY SOLD</text>
+  <text x="250" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">120K</text>
+
+  <!-- Card 3: Customers -->
+  <rect x="410" y="100" width="160" height="100" rx="8" fill="url(#cardGrad)" stroke="#334155" stroke-width="1" />
+  <rect x="410" y="100" width="160" height="100" rx="8" fill="url(#glass)" />
+  <text x="430" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#94a3b8">CUSTOMERS</text>
+  <text x="430" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">6K</text>
+
+  <!-- Card 4: Profit -->
+  <rect x="590" y="100" width="160" height="100" rx="8" fill="url(#cardGrad)" stroke="#334155" stroke-width="1" />
+  <rect x="590" y="100" width="160" height="100" rx="8" fill="url(#glass)" />
+  <text x="610" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#94a3b8">PROFIT</text>
+  <text x="610" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="26" font-weight="bold" fill="#10b981">57.88M</text>
+
+  <!-- Sales Per Category Chart Representation -->
+  <rect x="50" y="220" width="340" height="200" rx="8" fill="url(#cardGrad)" stroke="#334155" stroke-width="1" />
+  <text x="70" y="245" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="bold" fill="#facc15">SALES BY CATEGORY</text>
+  
+  <text x="70" y="280" font-family="monospace" font-size="10" fill="#94a3b8">TV &amp; Home</text>
+  <rect x="140" y="270" width="220" height="12" rx="2" fill="#facc15" />
+  <text x="320" y="265" font-family="monospace" font-size="10" fill="#ffffff">82M</text>
+
+  <text x="70" y="310" font-family="monospace" font-size="10" fill="#94a3b8">Computers</text>
+  <rect x="140" y="300" width="170" height="12" rx="2" fill="#facc15" />
+  <text x="270" y="295" font-family="monospace" font-size="10" fill="#ffffff">63M</text>
+
+  <text x="70" y="340" font-family="monospace" font-size="10" fill="#94a3b8">SmartHome</text>
+  <rect x="140" y="330" width="110" height="12" rx="2" fill="#e2e8f0" opacity="0.3" />
+
+  <text x="70" y="370" font-family="monospace" font-size="10" fill="#94a3b8">Personal</text>
+  <rect x="140" y="360" width="95" height="12" rx="2" fill="#e2e8f0" opacity="0.3" />
+
+  <text x="70" y="400" font-family="monospace" font-size="10" fill="#94a3b8">Gaming</text>
+  <rect x="140" y="390" width="90" height="12" rx="2" fill="#e2e8f0" opacity="0.3" />
+
+  <!-- Isometric Grid Decoration representing the Cover Art -->
+  <!-- Render a small overlapping geometric isometric field in the right corner -->
+  <g transform="translate(620, 360)">
+    <!-- Row 1 -->
+    <use href="#cube" x="0" y="0" />
+    <use href="#cube" x="69.2" y="0" />
+    <!-- Row 2 -->
+    <use href="#cube" x="34.6" y="20" />
+    <use href="#cube" x="103.8" y="20" />
+    <!-- Row 3 -->
+    <use href="#cube" x="0" y="40" />
+    <use href="#cube" x="69.2" y="40" />
+    <!-- Row 4 -->
+    <use href="#cube" x="34.6" y="60" />
+  </g>
+  
+  <text x="600" y="245" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="bold" fill="#9cd3c9">PROJECT REPORT ART</text>
+  <line x1="590" y1="220" x2="590" y2="420" stroke="#334155" stroke-dasharray="4,4" />
+
+  <!-- Mini Line Chart inside card -->
+  <rect x="410" y="220" width="160" height="200" rx="8" fill="url(#cardGrad)" stroke="#334155" stroke-width="1" />
+  <text x="425" y="245" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="bold" fill="#ffffff">DECISION SUPPORT</text>
+  
+  <path d="M430,360 L460,310 L490,330 L520,280 L550,290" stroke="#facc15" stroke-width="3" fill="none" />
+  <circle cx="430" cy="360" r="4" fill="#ffffff" />
+  <circle cx="460" cy="310" r="4" fill="#ffffff" />
+  <circle cx="490" cy="330" r="4" fill="#ffffff" />
+  <circle cx="520" cy="280" r="4" fill="#ffffff" />
+  <circle cx="550" cy="290" r="4" fill="#ffffff" />
+  <line x1="425" y1="375" x2="555" y2="375" stroke="#475569" stroke-width="1" />
+  <text x="430" y="395" font-family="monospace" font-size="9" fill="#94a3b8">Sales vs Discount</text>
+</svg>

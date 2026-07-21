@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+    
+    <!-- Pyramid Layer Gradients -->
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#0d9488" />
+    </linearGradient>
+    <linearGradient id="tealLightGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14b8a6" />
+      <stop offset="100%" stop-color="#2dd4bf" />
+    </linearGradient>
+    <linearGradient id="beigeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64748b" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+    <linearGradient id="roseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#be123c" />
+      <stop offset="100%" stop-color="#e11d48" />
+    </linearGradient>
+    <linearGradient id="roseLightGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fb7185" />
+      <stop offset="100%" stop-color="#fda4af" />
+    </linearGradient>
+
+    <!-- Glassmorphism Shading -->
+    <linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.6" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bgGrad)" />
+
+  <!-- Header -->
+  <rect x="0" y="0" width="800" height="70" fill="#0f766e" />
+  <circle cx="40" cy="35" r="18" fill="#ffffff" />
+  <text x="31" y="42" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="900" fill="#0f766e">Hi</text>
+  <text x="75" y="42" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="bold" fill="#ffffff">Høgskolen i Østfold</text>
+  <text x="530" y="42" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="bold" fill="#2dd4bf">IT-STRATEGI &amp; BENCHMARK</text>
+
+  <!-- Left Side: Strategic Pyramid Visual -->
+  <g transform="translate(45, 40)">
+    <!-- 1. Vision -->
+    <polygon points="175,80 162,110 188,110" fill="url(#tealGrad)" stroke="#ffffff" stroke-width="1" />
+    <text x="175" y="103" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="8" font-weight="bold" fill="#ffffff" text-anchor="middle">Vision</text>
+
+    <!-- 2. Mission -->
+    <polygon points="160,113 190,113 195,128 155,128" fill="url(#tealGrad)" stroke="#ffffff" stroke-width="1" />
+    <text x="175" y="124" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="8" font-weight="bold" fill="#ffffff" text-anchor="middle">Mission</text>
+
+    <!-- 3. Values -->
+    <polygon points="153,131 197,131 202,146 148,146" fill="url(#tealGrad)" stroke="#ffffff" stroke-width="1" />
+    <text x="175" y="142" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="8" font-weight="bold" fill="#ffffff" text-anchor="middle">Values</text>
+
+    <!-- 4. Drivers -->
+    <polygon points="146,149 204,149 209,164 141,164" fill="url(#tealLightGrad)" stroke="#ffffff" stroke-width="1" />
+    <text x="175" y="160" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="8" font-weight="bold" fill="#0f766e" text-anchor="middle">Drivers</text>
+
+    <!-- 5. Strategic Intent -->
+    <polygon points="139,167 211,167 217,182 133,182" fill="url(#beigeGrad)" stroke="#ffffff" stroke-width="1" />
+    <text x="175" y="178" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="8" font-weight="bold" fill="#ffffff" text-anchor="middle">Strategic Intent</text>
+
+    <!-- 6. Enablers -->
+    <polygon points="131,185 219,185 224,200 126,200" fill="url(#beigeGrad)" stroke="#ffffff" stroke-width="1" />
+    <text x="175" y="196" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="8" font-weight="bold" fill="#ffffff" text-anchor="middle">Enablers</text>
+
+    <!-- 7. Targets -->
+    <polygon points="124,203 226,203 232,218 118,218" fill="url(#roseGrad)" stroke="#ffffff" stroke-width="1" />
+    <text x="175" y="214" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="8" font-weight="bold" fill="#ffffff" text-anchor="middle">Targets &amp; Initiatives</text>
+
+    <!-- 8. Performance Indicators -->
+    <polygon points="116,221 234,221 240,236 110,236" fill="url(#roseGrad)" stroke="#ffffff" stroke-width="1" />
+    <text x="175" y="232" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="8" font-weight="bold" fill="#ffffff" text-anchor="middle">Performance Indicators</text>
+
+    <!-- 9. Strategy Map -->
+    <polygon points="108,239 242,239 248,254 102,254" fill="url(#roseLightGrad)" stroke="#ffffff" stroke-width="1" />
+    <text x="175" y="250" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="8" font-weight="bold" fill="#be123c" text-anchor="middle">Strategy Map</text>
+
+    <text x="175" y="280" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold" fill="#475569" text-anchor="middle">Strategic Pyramid Framework</text>
+  </g>
+
+  <!-- Vertical Divider -->
+  <line x1="365" y1="90" x2="365" y2="420" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,4" />
+
+  <!-- Right Side: HiØ vs Borregaard Benchmark Cards -->
+  <g transform="translate(390, 90)">
+    <!-- HiØ Card -->
+    <rect x="0" y="0" width="365" height="110" rx="8" fill="url(#glass)" stroke="#cbd5e1" stroke-width="1" />
+    <rect x="0" y="0" width="6" height="110" rx="3" fill="#64748b" />
+    <text x="20" y="25" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="900" fill="#334155">HØGSKOLEN I ØSTFOLD (HiØ)</text>
+    <text x="20" y="48" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold" fill="#64748b">Modell: Støtteorientert IT-funksjon</text>
+    <text x="20" y="68" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#475569">• DelCor Score: 2.4 (Functional)</text>
+    <text x="20" y="85" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#475569">• Datamodenhet: Data-Aware (Datasiloer)</text>
+
+    <!-- Borregaard Benchmark Card -->
+    <rect x="0" y="130" width="365" height="110" rx="8" fill="url(#glass)" stroke="#9cd3c9" stroke-width="1" />
+    <rect x="0" y="130" width="6" height="110" rx="3" fill="#0f766e" />
+    <text x="20" y="155" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="900" fill="#0f766e">BORREGAARD (BENCHMARK BEST PRACTICE)</text>
+    <text x="20" y="178" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold" fill="#0d9488">Modell: Forretningsdrevet IT &amp; Sanntid</text>
+    <text x="20" y="198" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#475569">• IT integrert direkte i konkurransestrategien</text>
+    <text x="20" y="215" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#475569">• Datamodenhet: Data-Driven (Aktiv verdiskaping)</text>
+
+    <!-- Bottom Strategic Recommendation Banner -->
+    <rect x="0" y="255" width="365" height="65" rx="6" fill="#e2f1ee" stroke="#0f766e" stroke-width="0.5" />
+    <text x="15" y="275" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold" fill="#0f766e">Hovedkonklusjon:</text>
+    <text x="15" y="295" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9.5" fill="#1e293b">HiØ bør gå fra operativ støtte til strategisk drivkraft</text>
+    <text x="15" y="309" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9.5" fill="#1e293b">ved å forankre IT og helhetlig informasjonsforvaltning i toppledelsen.</text>
+  </g>
+</svg>

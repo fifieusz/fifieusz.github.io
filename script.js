@@ -117,6 +117,50 @@ const translations = {
     bigdata_text:
       "Et Big Data-prosjekt der målet var å undersøke sammenhenger mellom værforhold og trafikkulykker i USA. Arbeidet tok utgangspunkt i store datasett på flere GB med ulykkes- og værdata, og handlet om å laste, rense, koble og analysere data med Spark i et Docker-basert miljø med Cassandra og Zeppelin.",
     bigdata_tags_aria: "Big Data-teknologier og datakilder",
+    bi_type: "Data/BI · analyseprosjekt",
+    bi_title: "Business Intelligence: Komplett.no",
+    bi_text:
+      "En omfattende Business Intelligence-løsning utviklet for Komplett.no for å analysere salgsutvikling og kundeadferd mellom 2023 og 2024. Gjennom strukturerte ETL-prosesser i Power Query og avanserte DAX-beregninger i Power BI, bygde vi et interaktivt beslutningsstøttesystem som avdekket årsaker til omsetningsfall, spesielt innen bærbare datamaskiner.",
+    bi_tags_aria: "Business Intelligence teknologier og metoder",
+    project_bi_environment: "Power BI & DAX",
+    bi_slide_1_title: "Hovedoversikt (Summary)",
+    bi_slide_1_desc: "Hovedsiden i dashbordet som viser salgstall (435,33M NOK), totalt solgte enheter og profittmarginer fordelt på regioner og produktkategorier.",
+    bi_slide_2_title: "Kundedata (Customer Data)",
+    bi_slide_2_desc: "Viser kundesegmentering basert på kjønn, yrke og alder. Her ser vi blant annet at leger bidrar med mest omsetning, og en stor andel kunder er 18 år.",
+    bi_slide_3_title: "Kategorianalyse (Category Data)",
+    bi_slide_3_desc: "Sammenligner omsetning og antall solgte enheter på tvers av kategorier for 2023 og 2024. Avdekker at bærbare datamaskiner (laptops) sto for over 54% av den totale nedgangen.",
+    bi_slide_4_title: "Datamodell og ETL-prosess",
+    bi_slide_4_desc: "Baksiden av løsningen med en stjerneschemakobling (Star Schema) mellom faktatabellen og dimensjoner for produkter, kunder, datoer og butikker, renset og transformert i Power Query.",
+    it_strategy_type: "IT-strategi · analyseprosjekt",
+    it_strategy_title: "IT-strategi: Høgskolen i Østfold",
+    it_strategy_text: "Gjennomførte en strukturert kartlegging og vurdering av den digitale modenheten til Høgskolen i Østfold (HiØ). Analysen benyttet Playing to Win, SAM og DelCor, samt en sammenlignende benchmark mot Borregaard for å kontrastere HiØs støtteorienterte IT-modell mot Borregaards forretningsdrevne, datadrevne strategi. Konkluderer med konkrete tiltak for å løfte IT fra teknisk drift til strategisk drivkraft.",
+    it_strategy_tags_aria: "IT-strategi teknologier og rammeverk",
+    project_it_strategy_environment: "Strategisk analyse",
+    it_slide_1_title: "Strategisk Pyramide (Figur 1)",
+    it_slide_1_desc: "Kartlegging av HiØs overordnede formål og virksomhetsstrategi fra det prinsipielle (Vision: 'Kunnskap for menneskers utvikling...') til det operative (KPI-er og tiltak).",
+    it_slide_2_title: "Business Model Canvas (Figur 3)",
+    it_slide_2_desc: "Beskrivelse av HiØs forretningsmodell der kjerneaktiviteter som studieutvikling og undervisning leveres til lokale og nasjonale studenter med lav studieavgift.",
+    it_slide_3_title: "IT Alignment Map (Figur 13)",
+    it_slide_3_desc: "Vurdering av i hvilken grad IT-kapabilitetene understøtter virksomhetsmålene. Viser sterk alignment på tradisjonelle støttetjenester, men begrenset på strategisk drivkraft.",
+    it_slide_4_title: "DelCor Modenhetsanalyse (Figur 35)",
+    it_slide_4_desc: "HiØ oppnår en samlet score på 2.4 (Functional), der data (2.0) er det svakeste området, mens infrastruktur og ledelse (2.6) fremstår som best etablert.",
+    it_slide_5_title: "Borregaard Benchmark & Konklusjon (Figur 14 & 41)",
+    it_slide_5_desc: "Sammenligning mot Borregaard (best practice) viser at Borregaard har en forretningsdrevet IT-strategi der data brukes aktivt til verdiskaping. HiØ må gå fra støttefunksjon til strategisk drivkraft ved å forankre IT i toppledelsen.",
+    db_systems_type: "Database / Programvare · eksamensprosjekt",
+    db_systems_title: "Databasesystemer: Trenings- & Øktstyring",
+    db_systems_text: "Designet og implementerte en relasjonsdatabase i MySQL for administrasjon av treningsplaner, økter og øvelser for trenere og utøvere. Prosjektet dekket hele utviklingsløpet fra kravspesifikasjon og utarbeidelse av universalrelasjon til stegvis normalisering (1NF til 3NF/BCNF), ER-modellering i Workbench, DDL-tabellopprettelse, innsetting av testdata og analytiske SQL-views for utøverprogresjon.",
+    db_systems_tags_aria: "Databasesystemer teknologier og metoder",
+    project_db_systems_environment: "MySQL & SQL-spørringer",
+    db_slide_1_title: "1. Kravspesifikasjon & Brukerroller",
+    db_slide_1_desc: "Systemkrav for trenere og utøvere. Definerer treningsplaner, gjenbrukbare øvelser og ulike økttyper (Styrke, Kondisjon, Konkurranse) med sporbarhet på vekter, puls og kommentarer.",
+    db_slide_2_title: "2. Normaliseringsprosessen (1NF -> 2NF -> 3NF/BCNF)",
+    db_slide_2_desc: "Fra 'kaos til struktur': Universaltabellen dekomponeres trinnvis for å fjerne partielle og transitive avhengigheter, og oppnår 12 konsistente, normaliserte tabeller i 3NF/BCNF.",
+    db_slide_3_title: "3. ER-Modellering (MySQL Workbench Schema)",
+    db_slide_3_desc: "Konseptuell og logisk datamodell som viser entiteter (Brukere, Trenere, Utøvere, Økter, Øvelser, Treningsplaner) og primær/fremmednøkkelrelasjoner (1:N, N:M).",
+    db_slide_4_title: "4. SQL Implementasjon & DDL-Skript",
+    db_slide_4_desc: "Opprettelse av tabeller i MySQL workbench med definerte primær- og fremmednøkler, sjekkrestriksjoner (Constraints), AUTO_INCREMENT og ENUM-typer.",
+    db_slide_5_title: "5. SQL Analytics & Progresjons-Views",
+    db_slide_5_desc: "Analytiske SQL-spørringer og Views (`CREATE VIEW`) som sporer utøveres styrkeprogresjon over tid (belastning i kg) og kondisjonsdata (puls-soner).",
     tag_ai_services: "AI-tjenester",
     tag_budget: "Budsjett",
     tag_responsive_layout: "Responsivt oppsett",
@@ -294,6 +338,50 @@ const translations = {
     bigdata_text:
       "A Big Data project focused on exploring relationships between weather conditions and road accidents in the USA. The work used multi-gigabyte accident and weather datasets, and involved loading, cleaning, joining and analyzing data with Spark in a Docker-based environment with Cassandra and Zeppelin.",
     bigdata_tags_aria: "Big Data technologies and data sources",
+    bi_type: "Data/BI · Analysis Project",
+    bi_title: "Business Intelligence: Komplett.no",
+    bi_text:
+      "A comprehensive Business Intelligence solution developed for Komplett.no to analyze sales trends and customer behavior between 2023 and 2024. Through structured ETL processes in Power Query and advanced DAX calculations in Power BI, we built an interactive decision support system that uncovered the key drivers behind revenue decline, particularly within the laptop category.",
+    bi_tags_aria: "Business Intelligence technologies and methods",
+    project_bi_environment: "Power BI & DAX",
+    bi_slide_1_title: "Main Summary Dashboard",
+    bi_slide_1_desc: "The main page of the dashboard showing sales figures (435.33M NOK), total units sold, and profit margins broken down by region and product categories.",
+    bi_slide_2_title: "Customer Demographics",
+    bi_slide_2_desc: "Shows customer segmentation based on gender, occupation, and age. It reveals that doctors contribute the most sales, and a large portion of customers are 18 years old.",
+    bi_slide_3_title: "Category Performance",
+    bi_slide_3_desc: "Compares revenue and units sold across categories for 2023 and 2024. Reveals that laptops accounted for over 54% of the overall decline.",
+    bi_slide_4_title: "Data Model & ETL",
+    bi_slide_4_desc: "The back-end of the solution showing a Star Schema connection between the fact table and dimensions for products, customers, dates, and stores, cleaned and transformed in Power Query.",
+    it_strategy_type: "IT Strategy · Analysis Project",
+    it_strategy_title: "IT Strategy: Østfold University College",
+    it_strategy_text: "Conducted a structured digital maturity assessment of Østfold University College (HiØ). The project applied Playing to Win, SAM, and DelCor frameworks, featuring a benchmark comparison against Borregaard to contrast HiØ's support-oriented IT model with Borregaard's business-driven, data-driven strategy. Concludes with strategic recommendations to elevate IT from technical support to business driver.",
+    it_strategy_tags_aria: "IT Strategy technologies and frameworks",
+    project_it_strategy_environment: "Strategic Analysis",
+    it_slide_1_title: "Strategic Pyramid (Figur 1)",
+    it_slide_1_desc: "Mapping of HiØ's overall purpose and business strategy, from the high-level vision ('Knowledge for human development...') down to operational KPIs and initiatives.",
+    it_slide_2_title: "Business Model Canvas (Figur 3)",
+    it_slide_2_desc: "Description of HiØ's business model, where core activities like curriculum development and teaching are delivered to local and national students with low tuition fees.",
+    it_slide_3_title: "IT Alignment Map (Figur 13)",
+    it_slide_3_desc: "Assessment of how well IT capabilities support business goals. Shows strong alignment on traditional support services, but limited alignment on strategic drivers.",
+    it_slide_4_title: "DelCor Maturity Analysis (Figur 35)",
+    it_slide_4_desc: "HiØ achieves an overall maturity score of 2.4 (Functional), with data (2.0) identified as the weakest dimension, while infrastructure and management (2.6) are the strongest.",
+    it_slide_5_title: "Borregaard Benchmark & Conclusion (Figur 14 & 41)",
+    it_slide_5_desc: "Comparison against Borregaard (best practice) demonstrates a mature business-driven IT strategy with active data-driven decision making. Recommends HiØ transition from operational support to strategic leadership.",
+    db_systems_type: "Database / Software · Exam Project",
+    db_systems_title: "Database Systems: Workout & Training Management",
+    db_systems_text: "Designed and implemented a relational MySQL database for managing training plans, workouts, and exercises for coaches and athletes. The project spanned the full engineering cycle from requirements analysis and universal relation mapping to step-by-step normalization (1NF to 3NF/BCNF), ER diagramming in MySQL Workbench, DDL table implementation, dummy data insertion, and analytical SQL views for progress tracking.",
+    db_systems_tags_aria: "Database Systems technologies and methods",
+    project_db_systems_environment: "MySQL & SQL Queries",
+    db_slide_1_title: "1. Requirements & User Roles",
+    db_slide_1_desc: "Functional requirements for coaches and athletes, specifying workout plans, reusable exercises, and workout types (Strength, Cardio, Competition) with weight/pulse logging.",
+    db_slide_2_title: "2. Normalization Process (1NF -> 2NF -> 3NF/BCNF)",
+    db_slide_2_desc: "Transforming 'chaos to structure': Step-by-step decomposition of the universal relation to eliminate partial and transitive dependencies into 12 normalized tables.",
+    db_slide_3_title: "3. ER Modeling (MySQL Workbench Schema)",
+    db_slide_3_desc: "Conceptual and logical ER diagram mapping entities (Users, Coaches, Athletes, Workouts, Exercises, Plans) with Primary Key (PK) and Foreign Key (FK) relationships.",
+    db_slide_4_title: "4. SQL Implementation & DDL Scripts",
+    db_slide_4_desc: "DDL SQL table creation queries (`CREATE TABLE`) specifying AUTO_INCREMENT primary keys, foreign key constraints, and ENUM data types.",
+    db_slide_5_title: "5. SQL Analytics & Progress Views",
+    db_slide_5_desc: "Analytical SQL `CREATE VIEW` queries tracking athlete strength progression (weight lifted over time) and cardiovascular metrics (heart rate zones).",
     tag_ai_services: "AI services",
     tag_budget: "Budget",
     tag_responsive_layout: "Responsive layout",
@@ -471,6 +559,50 @@ const translations = {
     bigdata_text:
       "Projekt Big Data skupiony na badaniu zależności między warunkami pogodowymi a wypadkami drogowymi w USA. Praca wykorzystywała wielogigabajtowe zbiory danych o wypadkach i pogodzie oraz obejmowała ładowanie, czyszczenie, łączenie i analizę danych w Spark w środowisku Docker z Cassandra i Zeppelin.",
     bigdata_tags_aria: "Technologie Big Data i źródła danych",
+    bi_type: "Dane/BI · projekt analityczny",
+    bi_title: "Business Intelligence: Komplett.no",
+    bi_text:
+      "Kompleksowe rozwiązanie Business Intelligence opracowane dla Komplett.no w celu analizy trendów sprzedaży i zachowań klientów w latach 2023–2024. Poprzez ustrukturyzowane procesy ETL w Power Query i zaawansowane formuły DAX w Power BI, zbudowaliśmy interaktywny system wspierania decyzji, który ujawnił kluczowe czynniki spadku przychodów, zwłaszcza w kategorii laptopów.",
+    bi_tags_aria: "Technologie i metody Business Intelligence",
+    project_bi_environment: "Power BI i DAX",
+    bi_slide_1_title: "Główny panel podsumowania",
+    bi_slide_1_desc: "Główna strona panelu pokazująca wyniki sprzedaży (435,33 mln NOK), liczbę sprzedanych sztuk oraz marże zysku w podziale na regiony i kategorie produktów.",
+    bi_slide_2_title: "Demografia klientów",
+    bi_slide_2_desc: "Przedstawia segmentację klientów na podstawie płci, zawodu i wieku. Pokazuje m.in., że lekarze generują największą sprzedaż, a spora część klientów ma 18 lat.",
+    bi_slide_3_title: "Analiza kategorii",
+    bi_slide_3_desc: "Porównuje przychody i liczbę sprzedanych sztuk w różnych kategoriach na przełomie lat 2023 i 2024. Ujawnia, że laptopy odpowiadały za ponad 54% ogólnego spadku.",
+    bi_slide_4_title: "Model danych i ETL",
+    bi_slide_4_desc: "Zaplecze rozwiązania pokazujące połączenie schematu gwiazdy (Star Schema) między tabelą faktów a wymiarami produktów, klientów, dat i sklepów, oczyszczone i przekształcone w Power Query.",
+    it_strategy_type: "Strategia IT · projekt analityczny",
+    it_strategy_title: "Strategia IT: Høgskolen i Østfold",
+    it_strategy_text: "Przeprowadzono ustrukturyzowaną ocenę dojrzałości cyfrowej Høgskolen i Østfold (HiØ). Projekt wykorzystał modele Playing to Win, SAM i DelCor oraz analizę porównawczą (benchmark) z firmą Borregaard, przeciwstawiając wspierający model IT uczelni z biznesowo i danowo zorientowaną strategią Borregaard. Formułuje rekomendacje przejścia IT z funkcji wsparcia do poziomu strategicznego.",
+    it_strategy_tags_aria: "Technologie i ramowe modele strategii IT",
+    project_it_strategy_environment: "Analiza strategiczna",
+    it_slide_1_title: "Piramida strategiczna (Rysunek 1)",
+    it_slide_1_desc: "Odwzorowanie ogólnego celu i strategii biznesowej HiØ, od wizji wysokiego szczebla ('Wiedza dla rozwoju ludzi...') po operacyjne wskaźniki KPI i inicjatywy.",
+    it_slide_2_title: "Szablon modelu biznesowego (Rysunek 3)",
+    it_slide_2_desc: "Opis modelu biznesowego HiØ, w którym kluczowe działania, takie jak opracowywanie programów nauczania i dydaktyka, są oferowane lokalnym i krajowym studentom przy niskim czesnym.",
+    it_slide_3_title: "Mapa dopasowania IT (Rysunek 13)",
+    it_slide_3_desc: "Ocena stopnia, w jakim możliwości IT wspierają cele biznesowe. Wykazuje silne dopasowanie w tradycyjnych usługach wsparcia, lecz ograniczone w obszarach innowacji.",
+    it_slide_4_title: "Ocena dojrzałości DelCor (Rysunek 35)",
+    it_slide_4_desc: "HiØ uzyskuje ogólny wynik dojrzałości 2.4 (Functional), gdzie obszar danych (2.0) jest najsłabszy, podczas gdy infrastruktura i zarządzanie (2.6) są najlepiej rozwinięte.",
+    it_slide_5_title: "Benchmark Borregaard i Wnioski (Rysunek 14 i 41)",
+    it_slide_5_desc: "Porównanie z firmą Borregaard (best practice) pokazuje biznesowo zorientowaną strategię IT wykorzystującą dane do tworzenia wartości. Zaleca HiØ zmianę roli IT ze wsparcia operacyjnego na lidera cyfryzacji.",
+    db_systems_type: "Bazy danych / Oprogramowanie · projekt egzaminacyjny",
+    db_systems_title: "Systemy Baz Danych: Zarządzanie Treningami",
+    db_systems_text: "Zaprojektowano i wdrożono relacyjną bazę danych MySQL do zarządzania planami treningowymi, sesjami i ćwiczeniami dla trenerów i sportowców. Projekt obejmował pełny cykl inżynieryjny: od specyfikacji wymagań i relacji uniwersalnej, przez normalizację (1NF do 3NF/BCNF), modelowanie ER w MySQL Workbench, zapytania DDL, po analityczne widoki SQL śledzące progresję treningową.",
+    db_systems_tags_aria: "Technologie i metody systemów baz danych",
+    project_db_systems_environment: "MySQL i zapytania SQL",
+    db_slide_1_title: "1. Specyfikacja wymagań i role użytkowników",
+    db_slide_1_desc: "Wymagania funkcjonalne dla trenerów i sportowców, definiujące plany treningowe, ćwiczenia wielokrotnego użytku i rodzaje sesji z rejestracją obciążeń i tętna.",
+    db_slide_2_title: "2. Proces normalizacji (1NF -> 2NF -> 3NF/BCNF)",
+    db_slide_2_desc: "Od 'chaosu do struktury': Krok po kroku dekompozycja relacji uniwersalnej w celu usunięcia zależności częściowych i przechodnich do 12 znormalizowanych tabel.",
+    db_slide_3_title: "3. Modelowanie ER (Schemat MySQL Workbench)",
+    db_slide_3_desc: "Koncepcyjny i logiczny schemat ER pokazujący encje (Użytkownicy, Trenerzy, Sportowcy, Sesje, Ćwiczenia, Plany) oraz relacje kluczy głównych (PK) i obcych (FK).",
+    db_slide_4_title: "4. Implemetacja SQL i skrypty DDL",
+    db_slide_4_desc: "Zapytania DDL tworzące tabele (`CREATE TABLE`) z kluczami głównymi, obcymi, więzami integralności oraz typami ENUM.",
+    db_slide_5_title: "5. Analityka SQL i widoki progresji",
+    db_slide_5_desc: "Analityczne widoki SQL (`CREATE VIEW`) śledzące progresję siłową zawodników (podnoszony ciężar w czasie) oraz wskaźniki kardiologiczne (strefy tętna).",
     tag_ai_services: "Usługi AI",
     tag_budget: "Budżet",
     tag_responsive_layout: "Responsywny układ",
@@ -1191,6 +1323,12 @@ const openLightbox = (type, src, triggerEl) => {
     lightboxContent.appendChild(iframe);
   } else if (type === "software") {
     renderSoftwareCarousel(lightboxContent);
+  } else if (type === "bi") {
+    renderBICarousel(lightboxContent);
+  } else if (type === "it_strategy") {
+    renderITStrategyCarousel(lightboxContent);
+  } else if (type === "db_systems") {
+    renderDatabaseSystemsCarousel(lightboxContent);
   } else {
     const img = document.createElement("img");
     img.src = src;
@@ -2028,6 +2166,1325 @@ window.renderSoftwareCarousel = (container) => {
   softwareCarouselIndex = 0;
   container.innerHTML = `<div id="software-carousel-container" style="width:100%;"></div>`;
   drawSoftwareSlide();
+};
+
+let biCarouselIndex = 0;
+
+window.prevBISlide = () => {
+  const slidesCount = 4;
+  biCarouselIndex = (biCarouselIndex - 1 + slidesCount) % slidesCount;
+  drawBISlide();
+};
+
+window.nextBISlide = () => {
+  const slidesCount = 4;
+  biCarouselIndex = (biCarouselIndex + 1) % slidesCount;
+  drawBISlide();
+};
+
+const drawBISlide = () => {
+  const container = document.getElementById("bi-carousel-container");
+  if (!container) return;
+
+  const slides = [
+    {
+      title: getTranslation("bi_slide_1_title"),
+      desc: getTranslation("bi_slide_1_desc"),
+      html: `
+        <div class="bi-dashboard-mockup">
+          <div class="bi-mockup-kpi-grid">
+            <div class="bi-mockup-kpi-card yellow-accent">
+              <div class="kpi-label">${currentLanguage === 'en' ? 'TOTAL SALES (2023-2024)' : currentLanguage === 'pl' ? 'CAŁKOWITA SPRZEDAŻ (2023-2024)' : 'TOTALT SALG (2023-2024)'}</div>
+              <div class="kpi-val">435.33M NOK</div>
+              <div class="kpi-subText red-text">↓ -5.69% (${currentLanguage === 'en' ? 'decline' : currentLanguage === 'pl' ? 'spadek' : 'nedgang'})</div>
+            </div>
+            <div class="bi-mockup-kpi-card">
+              <div class="kpi-label">${currentLanguage === 'en' ? 'QUANTITY SOLD' : currentLanguage === 'pl' ? 'SPRZEDANE SZTUKI' : 'ANTALL ENHETER'}</div>
+              <div class="kpi-val">120K</div>
+              <div class="kpi-subText">61K (2023) vs 58K (2024)</div>
+            </div>
+            <div class="bi-mockup-kpi-card">
+              <div class="kpi-label">${currentLanguage === 'en' ? 'CUSTOMERS' : currentLanguage === 'pl' ? 'KLIENCI' : 'KUNDER'}</div>
+              <div class="kpi-val">6K</div>
+              <div class="kpi-subText">3.7K (2023) vs 3.6K (2024)</div>
+            </div>
+            <div class="bi-mockup-kpi-card green-accent">
+              <div class="kpi-label">${currentLanguage === 'en' ? 'NET PROFIT' : currentLanguage === 'pl' ? 'ZYSK NETTO' : 'NETTO PROFITT'}</div>
+              <div class="kpi-val">57.88M NOK</div>
+              <div class="kpi-subText green-text">${currentLanguage === 'en' ? 'Positive performance' : currentLanguage === 'pl' ? 'Dodatni wynik finansowy' : 'Positiv samlet drift'}</div>
+            </div>
+          </div>
+          <div class="bi-mockup-chart-grid">
+            <div class="bi-mockup-chart-card">
+              <div class="chart-title">${currentLanguage === 'en' ? 'SALES BY CATEGORY (MNOK)' : currentLanguage === 'pl' ? 'SPRZEDAŻ WEDŁUG KATEGORII (MNOK)' : 'SALG PER KATEGORI (MNOK)'}</div>
+              <div class="bar-chart-row"><span class="bar-label">TV &amp; Home</span><div class="bar-fill" style="width: 82%"><span class="bar-value">82M</span></div></div>
+              <div class="bar-chart-row"><span class="bar-label">Computers</span><div class="bar-fill" style="width: 63%"><span class="bar-value">63M</span></div></div>
+              <div class="bar-chart-row"><span class="bar-label">SmartHome</span><div class="bar-fill secondary" style="width: 39%"><span class="bar-value">39M</span></div></div>
+              <div class="bar-chart-row"><span class="bar-label">Personal</span><div class="bar-fill secondary" style="width: 36%"><span class="bar-value">36M</span></div></div>
+            </div>
+            <div class="bi-mockup-chart-card">
+              <div class="chart-title">${currentLanguage === 'en' ? 'WAREHOUSE REVENUE' : currentLanguage === 'pl' ? 'PRZYCHODY WEDŁUG MAGAZYNU' : 'LAGEROMSETNING PER STED'}</div>
+              <div class="bar-chart-row"><span class="bar-label">Drammen</span><div class="bar-fill locations" style="width: 90%"><span class="bar-value">110.9M</span></div></div>
+              <div class="bar-chart-row"><span class="bar-label">Oslo</span><div class="bar-fill locations" style="width: 88%"><span class="bar-value">110.3M</span></div></div>
+              <div class="bar-chart-row"><span class="bar-label">Bergen</span><div class="bar-fill locations" style="width: 84%"><span class="bar-value">105.6M</span></div></div>
+              <div class="bar-chart-row"><span class="bar-label">Trondheim</span><div class="bar-fill locations" style="width: 68%"><span class="bar-value">86.1M</span></div></div>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      title: getTranslation("bi_slide_2_title"),
+      desc: getTranslation("bi_slide_2_desc"),
+      html: `
+        <div class="bi-dashboard-mockup">
+          <div class="bi-mockup-kpi-grid">
+            <div class="bi-mockup-kpi-card">
+              <div class="kpi-label">${currentLanguage === 'en' ? 'TOTAL UNIQUE CUSTOMERS' : currentLanguage === 'pl' ? 'UNIKALNI KLIENCI' : 'TOTALT ANTALL KUNDER'}</div>
+              <div class="kpi-val">5,647</div>
+              <div class="kpi-subText">${currentLanguage === 'en' ? 'Registered in CRM' : currentLanguage === 'pl' ? 'Zarejestrowani w CRM' : 'Registrert i CRM'}</div>
+            </div>
+            <div class="bi-mockup-kpi-card">
+              <div class="kpi-label">${currentLanguage === 'en' ? 'ANNUAL INCOME SUM' : currentLanguage === 'pl' ? 'SUMA ROCZNEGO DOCHODU' : 'SAMLET ÅRLIG INNTEKT'}</div>
+              <div class="kpi-val">3,061M NOK</div>
+              <div class="kpi-subText">${currentLanguage === 'en' ? 'Purchasing power' : currentLanguage === 'pl' ? 'Siła nabywcza' : 'Kundenes kjøpekraft'}</div>
+            </div>
+            <div class="bi-mockup-kpi-card">
+              <div class="kpi-label">${currentLanguage === 'en' ? 'SPENDING SCORE SUM' : currentLanguage === 'pl' ? 'SUMA WSKAŹNIKA WYDATKÓW' : 'SAMLET SPENDING SCORE'}</div>
+              <div class="kpi-val">281K</div>
+              <div class="kpi-subText">${currentLanguage === 'en' ? 'Activity index' : currentLanguage === 'pl' ? 'Indeks aktywności' : 'Aktivitetsindeks'}</div>
+            </div>
+          </div>
+          <div class="bi-mockup-chart-grid">
+            <div class="bi-mockup-chart-card">
+              <div class="chart-title">${currentLanguage === 'en' ? 'SALES BY PROFESSION (MNOK)' : currentLanguage === 'pl' ? 'SPRZEDAŻ WEDŁUG ZAWODÓW (MNOK)' : 'OMSETNING ETTER KUNDEYRKE (MNOK)'}</div>
+              <div class="bar-chart-row"><span class="bar-label">Doctor</span><div class="bar-fill" style="width: 95%"><span class="bar-value">${currentLanguage === 'en' ? 'Top Segment' : currentLanguage === 'pl' ? 'Najwyższy' : 'Mest omsetning'}</span></div></div>
+              <div class="bar-chart-row"><span class="bar-label">Manager</span><div class="bar-fill" style="width: 82%"></div></div>
+              <div class="bar-chart-row"><span class="bar-label">Teacher</span><div class="bar-fill secondary" style="width: 75%"></div></div>
+              <div class="bar-chart-row"><span class="bar-label">Student</span><div class="bar-fill secondary" style="width: 60%"></div></div>
+            </div>
+            <div class="bi-mockup-chart-card">
+              <div class="chart-title">${currentLanguage === 'en' ? 'CUSTOMER AGE DISTRIBUTION' : currentLanguage === 'pl' ? 'ROZKŁAD WIEKU KLIENTÓW' : 'ALDERSSPREDNING BLANT KUNDER'}</div>
+              <div class="age-distribution-visual">
+                <div class="bar-indicator-age" style="height: 10%"></div>
+                <div class="bar-indicator-age" style="height: 35%"></div>
+                <div class="bar-indicator-age" style="height: 65%"></div>
+                <div class="bar-indicator-age" style="height: 95%"></div>
+                <div class="bar-indicator-age" style="height: 80%"></div>
+                <div class="bar-indicator-age" style="height: 50%"></div>
+                <div class="bar-indicator-age" style="height: 20%"></div>
+              </div>
+              <div style="display:flex; justify-content:space-between; font-size:0.65rem; color:#94a3b8; margin-top:8px;">
+                <span>18 yr (Peak)</span>
+                <span>30-45 yr (Main)</span>
+                <span>60+ yr</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      title: getTranslation("bi_slide_3_title"),
+      desc: getTranslation("bi_slide_3_desc"),
+      html: `
+        <div class="bi-dashboard-mockup">
+          <div class="bi-info-summary">
+            <div class="summary-highlight-box red-accent">
+              <div class="highlight-title">${currentLanguage === 'en' ? 'PRIMARY DRIVER OF REVENUE DECLINE' : currentLanguage === 'pl' ? 'GŁÓWNY CZYNNIK SPADKU PRZYCHODÓW' : 'HOVEDÅRSAK TIL OMSETNINGSFALL'}</div>
+              <div class="highlight-body">
+                ${currentLanguage === 'en' ? 'Sales of <strong>Laptops</strong> dropped from 1250 units in 2023 to 817 units in 2024. This represents a <strong>35% volume decline</strong>, accounting for <strong>over 7 million NOK</strong> in lost value, which is <strong>54% of Kompletts total revenue loss</strong>.' : 
+                  currentLanguage === 'pl' ? 'Sprzedaż <strong>Laptopów</strong> spadła z 1250 sztuk w 2023 r. do 817 sztuk w 2024 r. Stanowi to <strong>spadek wolumenu o 35%</strong> i stratę <strong>ponad 7 milionów NOK</strong> wartości, co odpowiada za <strong>54% całkowitego spadku przychodów Komplett</strong>.' : 
+                  'Salget av <strong>Laptops (bærbare datamaskiner)</strong> falt fra 1250 enheter i 2023 til 817 enheter i 2024. Dette utgjorde et fall på <strong>35% i volum</strong> og <strong>over 7 millioner NOK</strong> i verdi, noe som representerer <strong>54% av Kompletts totale omsetningsnedgang</strong>.'}
+              </div>
+            </div>
+          </div>
+          <div class="bi-mockup-chart-grid" style="margin-top:15px;">
+            <div class="bi-mockup-chart-card">
+              <div class="chart-title">COMPARING 2023 (Blue) VS 2024 (Yellow)</div>
+              <div class="comparison-bar"><span class="bar-label">TV &amp; Home</span><div class="comp-bars"><div class="bar-2023" style="width: 82%"></div><div class="bar-2024" style="width: 79%"></div></div></div>
+              <div class="comparison-bar"><span class="bar-label">Computers</span><div class="comp-bars"><div class="bar-2023" style="width: 63%"></div><div class="bar-2024" style="width: 42%"></div></div></div>
+              <div class="comparison-bar"><span class="bar-label">SmartHome</span><div class="comp-bars"><div class="bar-2023" style="width: 39%"></div><div class="bar-2024" style="width: 38%"></div></div></div>
+            </div>
+            <div class="bi-mockup-chart-card">
+              <div class="chart-title">${currentLanguage === 'en' ? 'STATISTICAL HYPOTHESIS TESTING (T-TEST)' : currentLanguage === 'pl' ? 'TESTOWANIE HIPOTEZ (T-TEST)' : 'STATISTISK HYPOTESETESTING (T-TEST)'}</div>
+              <div class="dax-logic-card">
+                <p style="margin:0 0 8px 0; font-size:0.75rem; font-weight:bold; color:#facc15;">Does discount affect total sales?</p>
+                <ul style="margin:0; padding-left:15px; font-size:0.7rem; color:#cbd5e1; line-height:1.4;">
+                  <li><strong>2023:</strong> ${currentLanguage === 'en' ? 'Significant correlation found (P-value = 0.00188).' : currentLanguage === 'pl' ? 'Wykazano istotną korelacje (P-value = 0.00188).' : 'Signifikant effekt bekreftet (P-verdi = 0.00188).'}</li>
+                  <li><strong>2024:</strong> ${currentLanguage === 'en' ? 'Effect weakened (P-value = 0.08119), showing lower discount sensitivity.' : currentLanguage === 'pl' ? 'Wpływ osłabł (P-value = 0.08119), mniejsza wrażliwość na rabaty.' : 'Effekten svekket (P-verdi = 0.08119), lavere rabattsensitivitet.'}</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      title: getTranslation("bi_slide_4_title"),
+      desc: getTranslation("bi_slide_4_desc"),
+      html: `
+        <div class="bi-dashboard-mockup">
+          <div class="schema-layout">
+            <div class="dim-box">Dim_Product</div>
+            <div class="dim-box">Dim_Customer</div>
+            <div class="fact-box">
+              <strong>Fact_Sales_Data</strong>
+              <div style="font-size:0.6rem; color:#94a3b8; margin-top:2px;">Transaction_ID (PK)<br/>Product_ID (FK)<br/>Customer_ID (FK)<br/>Quantity_sold<br/>Discount_rate</div>
+            </div>
+            <div class="dim-box">Dim_Date</div>
+            <div class="dim-box">Dim_Store</div>
+          </div>
+          <div class="bi-mockup-chart-grid" style="margin-top:15px;">
+            <div class="bi-mockup-chart-card" style="grid-column: span 2;">
+              <div class="chart-title">DAX FORRETNINGSLOGIKK &amp; KPI BEREGNINGER</div>
+              <div class="dax-code-mock">
+                <span class="dax-key">Net Sales (NOK)</span> = 'Komplett_Sales_Data'[Total Sales (NOK)] - 'Komplett_Sales_Data'[Discount Amount (NOK)]
+                <br/><br/>
+                <span class="dax-key">New Previous Month Sales</span> = CALCULATE(SUMX('Sales_Data', 'Sales_Data'[Total_Sales_Amount] * (1 - 'Sales_Data'[Discount_Rate])), DATEADD('Sales_Data'[Date], -1, MONTH))
+              </div>
+            </div>
+          </div>
+        </div>
+      `
+    }
+  ];
+
+  const slide = slides[biCarouselIndex];
+  container.innerHTML = `
+    <style>
+      .bi-dashboard-mockup {
+        background: #0f172a;
+        border: 1px solid #334155;
+        border-radius: 8px;
+        padding: 1.25rem;
+        box-sizing: border-box;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        color: #f8fafc;
+        width: 100%;
+        min-height: 52vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .bi-mockup-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #1e293b;
+        padding-bottom: 8px;
+        margin-bottom: 15px;
+      }
+      .bi-mockup-logo {
+        color: #facc15;
+        font-weight: 800;
+        font-size: 0.95rem;
+        letter-spacing: 0.5px;
+      }
+      .bi-mockup-page-title {
+        color: #94a3b8;
+        font-weight: 600;
+        font-size: 0.85rem;
+      }
+      .bi-mockup-kpi-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        margin-bottom: 15px;
+      }
+      @media (min-width: 600px) {
+        .bi-mockup-kpi-grid {
+          grid-template-columns: repeat(4, 1fr);
+        }
+      }
+      .bi-mockup-kpi-card {
+        background: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 6px;
+        padding: 10px;
+        text-align: left;
+        position: relative;
+      }
+      .bi-mockup-kpi-card.yellow-accent {
+        border-left: 3px solid #facc15;
+      }
+      .bi-mockup-kpi-card.green-accent {
+        border-left: 3px solid #10b981;
+      }
+      .kpi-label {
+        font-size: 0.62rem;
+        font-weight: 700;
+        color: #94a3b8;
+        letter-spacing: 0.3px;
+        margin-bottom: 4px;
+        text-transform: uppercase;
+      }
+      .kpi-val {
+        font-size: 1.25rem;
+        font-weight: bold;
+        color: #fff;
+      }
+      .bi-mockup-kpi-card.yellow-accent .kpi-val {
+        color: #facc15;
+      }
+      .kpi-subText {
+        font-size: 0.65rem;
+        color: #64748b;
+        margin-top: 2px;
+      }
+      .red-text { color: #ef4444; font-weight: 600; }
+      .green-text { color: #10b981; font-weight: 600; }
+      .bi-mockup-chart-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+      }
+      @media (min-width: 640px) {
+        .bi-mockup-chart-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      .bi-mockup-chart-card {
+        background: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 6px;
+        padding: 12px;
+        text-align: left;
+      }
+      .chart-title {
+        font-size: 0.72rem;
+        font-weight: bold;
+        color: #facc15;
+        letter-spacing: 0.5px;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+      }
+      .bar-chart-row {
+        display: flex;
+        align-items: center;
+        margin-bottom: 6px;
+        font-size: 0.7rem;
+      }
+      .bar-label {
+        width: 75px;
+        color: #cbd5e1;
+        font-weight: 500;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .bar-fill {
+        background: #facc15;
+        height: 12px;
+        border-radius: 2px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        padding-right: 5px;
+      }
+      .bar-fill.secondary {
+        background: #475569;
+      }
+      .bar-fill.locations {
+        background: #0d9488;
+      }
+      .bar-value {
+        color: #0f172a;
+        font-size: 0.6rem;
+        font-weight: bold;
+      }
+      .bar-fill.secondary .bar-value {
+        color: #fff;
+      }
+      .bi-caption {
+        line-height: 1.4;
+      }
+      .age-distribution-visual {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-around;
+        height: 70px;
+        border-bottom: 1px solid #475569;
+        padding-bottom: 4px;
+      }
+      .bar-indicator-age {
+        background: #facc15;
+        width: 10%;
+        border-radius: 2px 2px 0 0;
+        opacity: 0.85;
+      }
+      .bi-info-summary {
+        width: 100%;
+        text-align: left;
+      }
+      .summary-highlight-box {
+        background: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 6px;
+        padding: 12px;
+      }
+      .summary-highlight-box.red-accent {
+        border-left: 4px solid #ef4444;
+      }
+      .highlight-title {
+        font-size: 0.7rem;
+        font-weight: bold;
+        color: #ef4444;
+        margin-bottom: 6px;
+        letter-spacing: 0.5px;
+      }
+      .highlight-body {
+        font-size: 0.78rem;
+        color: #cbd5e1;
+        line-height: 1.5;
+      }
+      .comparison-bar {
+        margin-bottom: 8px;
+        font-size: 0.68rem;
+      }
+      .comp-bars {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+        margin-top: 3px;
+      }
+      .bar-2023 {
+        background: #38bdf8;
+        height: 8px;
+        border-radius: 1px;
+      }
+      .bar-2024 {
+        background: #facc15;
+        height: 8px;
+        border-radius: 1px;
+      }
+      .dax-logic-card {
+        background: #0f172a;
+        padding: 10px;
+        border-radius: 4px;
+        border: 1px solid #334155;
+      }
+      .schema-layout {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        background: #1e293b;
+        padding: 15px;
+        border-radius: 6px;
+        border: 1px solid #334155;
+        position: relative;
+      }
+      @media (min-width: 600px) {
+        .schema-layout {
+          grid-template-columns: 1fr 1.5fr 1fr;
+        }
+      }
+      .dim-box {
+        background: #0f766e;
+        color: #fff;
+        padding: 8px;
+        font-size: 0.72rem;
+        font-weight: bold;
+        border-radius: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid #0d9488;
+      }
+      .fact-box {
+        background: #b45309;
+        color: #fff;
+        padding: 8px;
+        font-size: 0.72rem;
+        border-radius: 4px;
+        grid-row: span 2;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        border: 1px solid #d97706;
+      }
+      @media (max-width: 599px) {
+        .fact-box {
+          grid-column: span 2;
+          grid-row: auto;
+        }
+      }
+      .dax-code-mock {
+        background: #020617;
+        font-family: monospace;
+        font-size: 0.7rem;
+        padding: 10px;
+        border-radius: 4px;
+        color: #e2e8f0;
+        line-height: 1.4;
+        text-align: left;
+        border: 1px solid #1e293b;
+        overflow-x: auto;
+      }
+      .dax-key { color: #facc15; font-weight: bold; }
+    </style>
+
+    <div style="display:flex; flex-direction:column; width:100%; max-width:850px; background:#fff; border-radius:8px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,0.5); font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; text-align:center; padding:20px; color:#333; margin:0 auto; box-sizing:border-box;">
+      
+      <!-- Header -->
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:15px; border-bottom:1px solid #e2e8f0; padding-bottom:12px;">
+        <h4 style="margin:0; font-weight:700; color:#1e293b; font-size:1.1rem; text-align:left;">${slide.title}</h4>
+        <span style="font-size:0.8rem; color:#64748b; font-weight:600;">${biCarouselIndex + 1} / ${slides.length}</span>
+      </div>
+
+      <!-- Slide Mockup Dashboard Content -->
+      <div style="flex-grow:1; display:flex; align-items:center; justify-content:center; min-height:52vh; overflow:hidden; background:#f8fafc; border-radius:6px; padding:15px; border:1px solid #e2e8f0; box-sizing:border-box; width:100%;">
+        ${slide.html}
+      </div>
+
+      <!-- Desc -->
+      <p style="margin:15px 0; font-size:0.85rem; color:#475569; line-height:1.5; font-weight:500; text-align:left;">
+        ${slide.desc}
+      </p>
+
+      <!-- Nav -->
+      <div style="display:flex; justify-content:space-between; border-top:1px solid #e2e8f0; padding-top:12px;">
+        <button onclick="prevBISlide()" style="background:#f1f5f9; border:1px solid #cbd5e1; padding:8px 16px; border-radius:4px; font-weight:600; cursor:pointer; color:#334155; font-size:0.8rem; transition: all 150ms;">
+          &larr; ${currentLanguage === 'en' ? 'Previous' : currentLanguage === 'pl' ? 'Poprzedni' : 'Forrige'}
+        </button>
+        <button onclick="nextBISlide()" style="background:#1e293b; border:1px solid #334155; padding:8px 16px; border-radius:4px; font-weight:600; cursor:pointer; color:#fff; font-size:0.8rem; transition: all 150ms;">
+          ${currentLanguage === 'en' ? 'Next' : currentLanguage === 'pl' ? 'Następny' : 'Neste'} &rarr;
+        </button>
+      </div>
+    </div>
+  `;
+};
+
+window.renderBICarousel = (container) => {
+  biCarouselIndex = 0;
+  container.innerHTML = `<div id="bi-carousel-container" style="width:100%;"></div>`;
+  drawBISlide();
+};
+
+let itStrategyCarouselIndex = 0;
+
+window.prevITStrategySlide = () => {
+  const slidesCount = 5;
+  itStrategyCarouselIndex = (itStrategyCarouselIndex - 1 + slidesCount) % slidesCount;
+  drawITStrategySlide();
+};
+
+window.nextITStrategySlide = () => {
+  const slidesCount = 5;
+  itStrategyCarouselIndex = (itStrategyCarouselIndex + 1) % slidesCount;
+  drawITStrategySlide();
+};
+
+const drawITStrategySlide = () => {
+  const container = document.getElementById("it-strategy-carousel-container");
+  if (!container) return;
+
+  const slides = [
+    {
+      title: getTranslation("it_slide_1_title"),
+      desc: getTranslation("it_slide_1_desc"),
+      html: `
+        <div class="it-mockup-slide light-theme">
+          <div style="display:flex; flex-direction:column; gap:10px; width:100%;">
+            <div class="it-frame-title">${currentLanguage === 'en' ? 'HIØ STRATEGIC PYRAMID MAPPING' : currentLanguage === 'pl' ? 'STRUKTURA PIRAMIDY STRATEGICZNEJ HIØ' : 'KARTLEGGING AV HIØS STRATEGIPYRAMIDE'}</div>
+            
+            <div class="pyramid-container">
+              <div class="pyramid-row py-teal-1"><span class="layer-name">Vision</span><span class="layer-val">${currentLanguage === 'en' ? 'Knowledge for human development and a sustainable society.' : currentLanguage === 'pl' ? 'Wiedza dla rozwoju ludzi i zrównoważonego społeczeństwa.' : '«Kunnskap for menneskers utvikling og et bærekraftig samfunn.»'}</span></div>
+              <div class="pyramid-row py-teal-2"><span class="layer-name">Mission</span><span class="layer-val">${currentLanguage === 'en' ? 'Education · Research & Artistic Development · Communication' : currentLanguage === 'pl' ? 'Edukacja · Badania i rozwój artystyczny · Upowszechnianie' : 'Utdanning · Forskning og kunstnerisk utviklingsarbeid · Formidling'}</span></div>
+              <div class="pyramid-row py-teal-3"><span class="layer-name">Values</span><span class="layer-val">${currentLanguage === 'en' ? 'Respectful · Critical and Free · Community Builder' : currentLanguage === 'pl' ? 'Szacunek i tolerancja · Krytyczność i wolność · Wpływ na społeczeństwo' : 'Respektfull og tolerant · Kritisk og fri · Samfunnsutviklende'}</span></div>
+              <div class="pyramid-row py-orange-1"><span class="layer-name">Drivers</span><span class="layer-val">${currentLanguage === 'en' ? 'Digital society · Active student role · Practical relevance' : currentLanguage === 'pl' ? 'Społeczeństwo cyfrowe · Aktywny student · Relewantność zawodowa' : 'Det digitale samfunn · Aktiv studentrolle · Arbeidslivsrelevans'}</span></div>
+              <div class="pyramid-row py-orange-2"><span class="layer-name">Strategic Intent</span><span class="layer-val">${currentLanguage === 'en' ? 'High-quality education and support services' : currentLanguage === 'pl' ? 'Wysoka jakość edukacji i usług wsparcia' : 'Utdanning av høy kvalitet, høykvalitets støttetjenester'}</span></div>
+              <div class="pyramid-row py-orange-3"><span class="layer-name">Enablers</span><span class="layer-val">${currentLanguage === 'en' ? 'Structured funding · Learning platforms · Infrastructure' : currentLanguage === 'pl' ? 'Finansowanie · Platformy edukacyjne · Infrastruktura' : 'Finansieringsmodell · Læringsplattformer · Infrastruktur'}</span></div>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      title: getTranslation("it_slide_2_title"),
+      desc: getTranslation("it_slide_2_desc"),
+      html: `
+        <div class="it-mockup-slide light-theme">
+          <div class="it-bmc-grid">
+            <div class="it-bmc-card header-card" style="grid-column: span 3; background: #0f766e; color:#fff;">
+              <strong>BUSINESS MODEL CANVAS (HIØ)</strong>
+            </div>
+            
+            <div class="it-bmc-card">
+              <div class="bmc-label">${currentLanguage === 'en' ? 'KEY PARTNERS' : currentLanguage === 'pl' ? 'KLUCZOWI PARTNERZY' : 'PARTNERE'}</div>
+              <ul class="bmc-list">
+                <li>Kunnskapsdep.</li>
+                <li>Næringsliv</li>
+                <li>SiØ (Studentsamskipnad)</li>
+                <li>Systemleverandører</li>
+              </ul>
+            </div>
+            
+            <div class="it-bmc-card">
+              <div class="bmc-label">${currentLanguage === 'en' ? 'VALUE PROPOSITIONS' : currentLanguage === 'pl' ? 'PROPOZYCJA WARTOŚCI' : 'VERDILØFTE'}</div>
+              <p class="bmc-text">
+                ${currentLanguage === 'en' ? 'Relevent studies with practical value, safe learning environment, low cost for students.' : currentLanguage === 'pl' ? 'Relewantne studia o wartości rynkowej, bezpieczne środowisko, niskie koszty.' : 'Relevante studier med arbeidslivsverdi, trygt læringsmiljø, lav kostnad for studentene.'}
+              </p>
+            </div>
+            
+            <div class="it-bmc-card">
+              <div class="bmc-label">${currentLanguage === 'en' ? 'CUSTOMER SEGMENTS' : currentLanguage === 'pl' ? 'SEGMENTY KLIENTÓW' : 'STUDENTSEGMENTER'}</div>
+              <ul class="bmc-list">
+                <li>Lokale studenter</li>
+                <li>Nasjonale studenter</li>
+                <li>Internasjonale</li>
+                <li>Yrkesaktive (Kurs)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      title: getTranslation("it_slide_3_title"),
+      desc: getTranslation("it_slide_3_desc"),
+      html: `
+        <div class="it-mockup-slide light-theme">
+          <div style="display:flex; flex-direction:column; gap:12px; width:100%;">
+            <div class="it-frame-title">${currentLanguage === 'en' ? 'STRATEGY-IT ALIGNMENT MATRIX' : currentLanguage === 'pl' ? 'MATRYCA DOPASOWANIA STRATEGICZNEGO' : 'MATRISE FOR STRATEGISK ALIGNMENT'}</div>
+            
+            <table class="it-alignment-table">
+              <thead>
+                <tr>
+                  <th>${currentLanguage === 'en' ? 'Strategic Goal (2030)' : currentLanguage === 'pl' ? 'Cel strategiczny' : 'Strategisk mål (2030)'}</th>
+                  <th>${currentLanguage === 'en' ? 'IT Capability' : currentLanguage === 'pl' ? 'Zasoby IT' : 'IT-kapabilitet'}</th>
+                  <th>${currentLanguage === 'en' ? 'Alignment' : currentLanguage === 'pl' ? 'Dopasowanie' : 'Alignment'}</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>${currentLanguage === 'en' ? 'High-Quality Education' : currentLanguage === 'pl' ? 'Edukacja wysokiej jakości' : 'Utdanning av høy kvalitet'}</strong></td>
+                  <td>Canvas, Teams, Hybrid rooms</td>
+                  <td><span class="badge badge-green">${currentLanguage === 'en' ? 'Strong' : currentLanguage === 'pl' ? 'Silne' : 'Sterk'}</span></td>
+                </tr>
+                <tr>
+                  <td><strong>${currentLanguage === 'en' ? 'Excellent Research' : currentLanguage === 'pl' ? 'Doskonałe badania naukowe' : 'Fremragende forskning'}</strong></td>
+                  <td>Secure storage, HPC, Cloud</td>
+                  <td><span class="badge badge-orange">${currentLanguage === 'en' ? 'Moderate' : currentLanguage === 'pl' ? 'Umiarkowane' : 'Moderat'}</span></td>
+                </tr>
+                <tr>
+                  <td><strong>${currentLanguage === 'en' ? 'Digital Society / Innovation' : currentLanguage === 'pl' ? 'Cyfryzacja / Innowacje' : 'Det digitale samfunn'}</strong></td>
+                  <td>Internal systems focus only</td>
+                  <td><span class="badge badge-red">${currentLanguage === 'en' ? 'Limited' : currentLanguage === 'pl' ? 'Ograniczone' : 'Begrenset'}</span></td>
+                </tr>
+                <tr>
+                  <td><strong>${currentLanguage === 'en' ? 'High-Quality Support Services' : currentLanguage === 'pl' ? 'Usługi wsparcia wysokiej jakości' : 'Høykvalitets støttetjenester'}</strong></td>
+                  <td>ITSM, ServiceNow, Security</td>
+                  <td><span class="badge badge-green">${currentLanguage === 'en' ? 'Strong' : currentLanguage === 'pl' ? 'Silne' : 'Sterk'}</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `
+    },
+    {
+      title: getTranslation("it_slide_4_title"),
+      desc: getTranslation("it_slide_4_desc"),
+      html: `
+        <div class="it-mockup-slide light-theme">
+          <div style="display:flex; flex-direction:column; gap:12px; width:100%;">
+            <div class="it-frame-title">${currentLanguage === 'en' ? 'DELCOR MATURITY MODEL ASSESSMENT' : currentLanguage === 'pl' ? 'DOJRZAŁOŚĆ IT W MODELU DELCOR' : 'DELCOR IT-MODENHETSVURDERING'}</div>
+            
+            <div class="score-grid-container">
+              <div class="score-box-detailed green-border">
+                <div class="sb-title">Management</div>
+                <div class="sb-score">2.6</div>
+                <div class="sb-label">${currentLanguage === 'en' ? 'Insight-Driven' : currentLanguage === 'pl' ? 'Sterowane analizą' : 'Innsiktsdrevet'}</div>
+              </div>
+              <div class="score-box-detailed red-border">
+                <div class="sb-title">Data</div>
+                <div class="sb-score">2.0</div>
+                <div class="sb-label">${currentLanguage === 'en' ? 'Siloed / Reports' : currentLanguage === 'pl' ? 'Silosowe / Raporty' : 'Strukturert Rapportering'}</div>
+              </div>
+              <div class="score-box-detailed">
+                <div class="sb-title">Digital</div>
+                <div class="sb-score">2.4</div>
+                <div class="sb-label">${currentLanguage === 'en' ? 'Structured' : currentLanguage === 'pl' ? 'Ustrukturyzowane' : 'Strukturert'}</div>
+              </div>
+              <div class="score-box-detailed green-border">
+                <div class="sb-title">Infrastructure</div>
+                <div class="sb-score">2.6</div>
+                <div class="sb-label">${currentLanguage === 'en' ? 'Insight-Driven' : currentLanguage === 'pl' ? 'Sterowane analizą' : 'Innsiktsdrevet'}</div>
+              </div>
+            </div>
+            
+            <div class="it-score-conclusion-banner">
+              <strong>${currentLanguage === 'en' ? 'Overall Maturity Rating:' : currentLanguage === 'pl' ? 'Ogólny poziom dojrzałości:' : 'Samlet modenhet:'} 2.4 / 4.0 (Functional)</strong>
+              <p style="margin:4px 0 0 0; font-size:0.72rem; color:#475569;">
+                ${currentLanguage === 'en' ? 'HiØ has a solid infrastructure and management framework, but suffers from isolated data silos (score 2.0) and lacks a unified enterprise data strategy.' : 
+                  currentLanguage === 'pl' ? 'HiØ posiada solidną infrastrukturę i zarządzanie, lecz cierpi na silosowość danych (wynik 2.0) oraz brak zintegrowanej strategii zarządzania informacją.' : 
+                  'HiØ har en solid teknisk grunnmur og ledelsesstyring, men er svak på data (score 2.0) grunnet datasiloer og manglende helhetlig informasjonsforvaltning.'}
+              </p>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      title: getTranslation("it_slide_5_title"),
+      desc: getTranslation("it_slide_5_desc"),
+      html: `
+        <div class="it-mockup-slide light-theme">
+          <div style="display:flex; flex-direction:column; gap:12px; width:100%;">
+            <div class="it-frame-title">${currentLanguage === 'en' ? 'BENCHMARK COMPARISON & STRATEGIC CONCLUSION' : currentLanguage === 'pl' ? 'PORÓWNANIE BENCHMARKOWE I WNIOSKI' : 'BENCHMARK-SAMMENLIGNING OG STRATEGISK KONKLUSJON'}</div>
+            
+            <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px; width:100%;">
+              <!-- HiØ Box -->
+              <div style="background:#fff; border:1px solid #cbd5e1; border-top:3px solid #64748b; border-radius:6px; padding:10px; text-align:left; font-size:0.72rem;">
+                <div style="font-weight:bold; color:#475569; margin-bottom:6px; font-size:0.75rem; text-transform:uppercase;">Høgskolen i Østfold (HiØ)</div>
+                <div style="display:flex; flex-direction:column; gap:4px; color:#334155;">
+                  <div><strong>Modell:</strong> Støtteorientert IT</div>
+                  <div><strong>Tilnærming:</strong> Operativ drift &amp; sikkerhet</div>
+                  <div><strong>Datamodenhet:</strong> Data-Aware (Score 2.0)</div>
+                  <div><strong>Alignment:</strong> Sterk på drift, svak på drivkraft</div>
+                </div>
+              </div>
+              
+              <!-- Borregaard Box -->
+              <div style="background:#fff; border:1px solid #cbd5e1; border-top:3px solid #0f766e; border-radius:6px; padding:10px; text-align:left; font-size:0.72rem;">
+                <div style="font-weight:bold; color:#0f766e; margin-bottom:6px; font-size:0.75rem; text-transform:uppercase;">Borregaard (Benchmark Best Practice)</div>
+                <div style="display:flex; flex-direction:column; gap:4px; color:#334155;">
+                  <div><strong>Modell:</strong> Forretningsdrevet IT</div>
+                  <div><strong>Tilnærming:</strong> Strategisk verdiskaping &amp; AI</div>
+                  <div><strong>Datamodenhet:</strong> Data-Driven (Sanntid &amp; sensorer)</div>
+                  <div><strong>Alignment:</strong> Tett integrert i virksomhetsstrategi</div>
+                </div>
+              </div>
+            </div>
+            
+            <div style="background:#e2f1ee; border:1px solid #9cd3c9; border-radius:6px; padding:10px 12px; text-align:left; font-size:0.75rem; color:#0f766e;">
+              <strong>${currentLanguage === 'en' ? 'Main Recommendation:' : currentLanguage === 'pl' ? 'Główna Rekomendacja:' : 'Hovedanbefaling:'}</strong>
+              <p style="margin:4px 0 0 0; font-size:0.72rem; color:#1e293b; line-height:1.4;">
+                ${currentLanguage === 'en' ? 'HiØ should shift from viewing IT as an isolated support department to establishing digital leadership in top management, developing an enterprise data governance model, and focusing on value realization.' :
+                  currentLanguage === 'pl' ? 'HiØ powinno przejść od traktowania IT jako odizolowanego działu wsparcia do ustanowienia przywództwa cyfrowego w zarządzie, budowy architektury danych i skupienia się na tworzeniu wartości.' :
+                  'HiØ bør gå fra å behandle IT som en isolert støtteavdeling til å forankre digitalt lederskap i toppledelsen, etablere helhetlig informasjonsforvaltning og fokusere på strategisk verdirealisering.'}
+              </p>
+            </div>
+          </div>
+        </div>
+      `
+    }
+  ];
+
+  const slide = slides[itStrategyCarouselIndex];
+  container.innerHTML = `
+    <style>
+      .it-mockup-slide {
+        background: #f8fafc;
+        border: 1px solid #cbd5e1;
+        border-radius: 8px;
+        padding: 1.25rem;
+        box-sizing: border-box;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        color: #334155;
+        width: 100%;
+        min-height: 52vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .it-frame-title {
+        font-size: 0.8rem;
+        font-weight: 700;
+        color: #0f766e;
+        letter-spacing: 0.5px;
+        text-align: left;
+        margin-bottom: 8px;
+      }
+      .pyramid-container {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        width: 100%;
+      }
+      .pyramid-row {
+        display: flex;
+        border-radius: 4px;
+        overflow: hidden;
+        border: 1px solid rgba(0,0,0,0.05);
+        font-size: 0.72rem;
+      }
+      .pyramid-row .layer-name {
+        width: 110px;
+        padding: 6px 10px;
+        font-weight: bold;
+        color: #fff;
+        text-align: left;
+        flex-shrink: 0;
+        text-transform: uppercase;
+        font-size: 0.65rem;
+        letter-spacing: 0.3px;
+      }
+      .pyramid-row .layer-val {
+        padding: 6px 12px;
+        background: #fff;
+        flex-grow: 1;
+        text-align: left;
+        color: #475569;
+        font-weight: 500;
+      }
+      .py-teal-1 .layer-name { background: #0f766e; }
+      .py-teal-2 .layer-name { background: #0d9488; }
+      .py-teal-3 .layer-name { background: #14b8a6; }
+      .py-orange-1 .layer-name { background: #d97706; }
+      .py-orange-2 .layer-name { background: #b45309; }
+      .py-orange-3 .layer-name { background: #64748b; }
+      
+      .it-bmc-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        width: 100%;
+        height: 100%;
+      }
+      .it-bmc-card {
+        background: #fff;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        padding: 10px;
+        text-align: left;
+        font-size: 0.72rem;
+      }
+      .it-bmc-card.header-card {
+        padding: 6px 10px;
+        font-size: 0.75rem;
+        text-align: center;
+      }
+      .bmc-label {
+        font-size: 0.62rem;
+        font-weight: bold;
+        color: #0f766e;
+        margin-bottom: 5px;
+        text-transform: uppercase;
+        letter-spacing: 0.3px;
+        border-bottom: 1px solid #e2e8f0;
+        padding-bottom: 3px;
+      }
+      .bmc-list {
+        margin: 0;
+        padding-left: 14px;
+        color: #475569;
+        line-height: 1.4;
+      }
+      .bmc-text {
+        margin: 0;
+        color: #475569;
+        line-height: 1.4;
+      }
+      
+      .it-alignment-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.72rem;
+        text-align: left;
+      }
+      .it-alignment-table th {
+        background: #f1f5f9;
+        border-bottom: 2px solid #cbd5e1;
+        padding: 8px 10px;
+        color: #475569;
+        font-weight: bold;
+      }
+      .it-alignment-table td {
+        border-bottom: 1px solid #e2e8f0;
+        padding: 8px 10px;
+        background: #fff;
+      }
+      .badge {
+        display: inline-block;
+        padding: 2px 8px;
+        border-radius: 10px;
+        font-weight: bold;
+        font-size: 0.62rem;
+        text-transform: uppercase;
+      }
+      .badge-green { background: #d1fae5; color: #065f46; }
+      .badge-orange { background: #ffedd5; color: #9a3412; }
+      .badge-red { background: #fee2e2; color: #991b1b; }
+      
+      .score-grid-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        width: 100%;
+      }
+      @media (min-width: 600px) {
+        .score-grid-container {
+          grid-template-columns: repeat(4, 1fr);
+        }
+      }
+      .score-box-detailed {
+        background: #fff;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        padding: 10px;
+        text-align: center;
+      }
+      .score-box-detailed.green-border {
+        border-top: 3px solid #0f766e;
+      }
+      .score-box-detailed.red-border {
+        border-top: 3px solid #be123c;
+      }
+      .sb-title {
+        font-size: 0.62rem;
+        font-weight: bold;
+        color: #64748b;
+        text-transform: uppercase;
+        margin-bottom: 4px;
+      }
+      .sb-score {
+        font-size: 1.5rem;
+        font-weight: 900;
+        color: #334155;
+      }
+      .score-box-detailed.green-border .sb-score { color: #0f766e; }
+      .score-box-detailed.red-border .sb-score { color: #be123c; }
+      .sb-label {
+        font-size: 0.6rem;
+        color: #94a3b8;
+        font-weight: bold;
+        margin-top: 2px;
+      }
+      .it-score-conclusion-banner {
+        background: #f1f5f9;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        padding: 10px 12px;
+        text-align: left;
+        font-size: 0.78rem;
+      }
+    </style>
+
+    <div style="display:flex; flex-direction:column; width:100%; max-width:850px; background:#fff; border-radius:8px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,0.5); font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; text-align:center; padding:20px; color:#333; margin:0 auto; box-sizing:border-box;">
+      
+      <!-- Header -->
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:15px; border-bottom:1px solid #e2e8f0; padding-bottom:12px;">
+        <h4 style="margin:0; font-weight:700; color:#1e293b; font-size:1.1rem; text-align:left;">${slide.title}</h4>
+        <span style="font-size:0.8rem; color:#64748b; font-weight:600;">${itStrategyCarouselIndex + 1} / ${slides.length}</span>
+      </div>
+
+      <!-- Slide Content -->
+      <div style="flex-grow:1; display:flex; align-items:center; justify-content:center; min-height:52vh; overflow:hidden; background:#f8fafc; border-radius:6px; padding:15px; border:1px solid #e2e8f0; box-sizing:border-box; width:100%;">
+        ${slide.html}
+      </div>
+
+      <!-- Desc -->
+      <p style="margin:15px 0; font-size:0.85rem; color:#475569; line-height:1.5; font-weight:500; text-align:left;">
+        ${slide.desc}
+      </p>
+
+      <!-- Nav -->
+      <div style="display:flex; justify-content:space-between; border-top:1px solid #e2e8f0; padding-top:12px;">
+        <button onclick="prevITStrategySlide()" style="background:#f1f5f9; border:1px solid #cbd5e1; padding:8px 16px; border-radius:4px; font-weight:600; cursor:pointer; color:#334155; font-size:0.8rem; transition: all 150ms;">
+          &larr; ${currentLanguage === 'en' ? 'Previous' : currentLanguage === 'pl' ? 'Poprzedni' : 'Forrige'}
+        </button>
+        <button onclick="nextITStrategySlide()" style="background:#0f766e; border:1px solid #0d9488; padding:8px 16px; border-radius:4px; font-weight:600; cursor:pointer; color:#fff; font-size:0.8rem; transition: all 150ms;">
+          ${currentLanguage === 'en' ? 'Next' : currentLanguage === 'pl' ? 'Następny' : 'Neste'} &rarr;
+        </button>
+      </div>
+    </div>
+  `;
+};
+
+window.renderITStrategyCarousel = (container) => {
+  itStrategyCarouselIndex = 0;
+  container.innerHTML = `<div id="it-strategy-carousel-container" style="width:100%;"></div>`;
+  drawITStrategySlide();
+};
+
+let dbSystemsCarouselIndex = 0;
+
+window.prevDBSystemsSlide = () => {
+  const slidesCount = 5;
+  dbSystemsCarouselIndex = (dbSystemsCarouselIndex - 1 + slidesCount) % slidesCount;
+  drawDBSystemsSlide();
+};
+
+window.nextDBSystemsSlide = () => {
+  const slidesCount = 5;
+  dbSystemsCarouselIndex = (dbSystemsCarouselIndex + 1) % slidesCount;
+  drawDBSystemsSlide();
+};
+
+const drawDBSystemsSlide = () => {
+  const container = document.getElementById("db-systems-carousel-container");
+  if (!container) return;
+
+  const slides = [
+    {
+      title: getTranslation("db_slide_1_title"),
+      desc: getTranslation("db_slide_1_desc"),
+      html: `
+        <div class="db-mockup-slide dark-theme">
+          <div style="display:flex; flex-direction:column; gap:10px; width:100%;">
+            <div class="db-frame-title">${currentLanguage === 'en' ? 'SYSTEM REQUIREMENTS & DATA MODEL SCOPE' : currentLanguage === 'pl' ? 'WYMAGANIA SYSTEMOWE I ZAKRES MODELU' : 'SYSTEMKRAV OG SYSTEMARKITEKTUR'}</div>
+            
+            <div class="db-req-grid">
+              <div class="db-req-card">
+                <div class="db-card-hdr">${currentLanguage === 'en' ? 'User Roles' : currentLanguage === 'pl' ? 'Role użytkowników' : 'Brukertyper'}</div>
+                <div class="db-card-body">• Trenere (Coaches)<br>• Utøvere (Athletes)<br>• Login &amp; Role-based Access</div>
+              </div>
+              <div class="db-req-card">
+                <div class="db-card-hdr">${currentLanguage === 'en' ? 'Training Plans' : currentLanguage === 'pl' ? 'Plany treningowe' : 'Treningsplaner'}</div>
+                <div class="db-card-body">• Multi-workout plans<br>• Custom start/end dates<br>• Coach-to-athlete assignment</div>
+              </div>
+              <div class="db-req-card">
+                <div class="db-card-hdr">${currentLanguage === 'en' ? 'Workout Types' : currentLanguage === 'pl' ? 'Typy sesji' : 'Økttyper'}</div>
+                <div class="db-card-body">• Styrke (Strength)<br>• Kondisjon (Cardio)<br>• Konkurranse (Competition)</div>
+              </div>
+              <div class="db-req-card">
+                <div class="db-card-hdr">${currentLanguage === 'en' ? 'Analytics & Logs' : currentLanguage === 'pl' ? 'Analityka i logi' : 'Progresjon &amp; Logg'}</div>
+                <div class="db-card-body">• Weights lifted (kg)<br>• Heart rate zones (Pulse)<br>• Athlete feedback &amp; notes</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      title: getTranslation("db_slide_2_title"),
+      desc: getTranslation("db_slide_2_desc"),
+      html: `
+        <div class="db-mockup-slide dark-theme">
+          <div style="display:flex; flex-direction:column; gap:10px; width:100%;">
+            <div class="db-frame-title">${currentLanguage === 'en' ? 'STEPWISE NORMALIZATION PROCESS (1NF ➔ 2NF ➔ 3NF/BCNF)' : currentLanguage === 'pl' ? 'PROCES NORMALIZACJI (1NF ➔ 2NF ➔ 3NF/BCNF)' : 'STEGVIS NORMALISERINGSPROSESS (1NF ➔ 2NF ➔ 3NF/BCNF)'}</div>
+            
+            <div class="norm-pipeline">
+              <div class="norm-step">
+                <div class="norm-title">Universal Relation</div>
+                <div class="norm-desc">Single un-normalized flat table with 50+ attributes (repeating data).</div>
+              </div>
+              <div class="norm-arrow">➔</div>
+              <div class="norm-step">
+                <div class="norm-title">1NF</div>
+                <div class="norm-desc">Atomic values, primary composite key ('Bruker_id') established.</div>
+              </div>
+              <div class="norm-arrow">➔</div>
+              <div class="norm-step">
+                <div class="norm-title">2NF</div>
+                <div class="norm-desc">Partial dependencies removed. Split into Brukere, Trenere, Utøvere, Økter, etc.</div>
+              </div>
+              <div class="norm-arrow">➔</div>
+              <div class="norm-step highlight">
+                <div class="norm-title">3NF / BCNF</div>
+                <div class="norm-desc">Transitive dependencies removed. 12 clean, normalized relational tables.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      title: getTranslation("db_slide_3_title"),
+      desc: getTranslation("db_slide_3_desc"),
+      html: `
+        <div class="db-mockup-slide dark-theme">
+          <div style="display:flex; flex-direction:column; gap:10px; width:100%;">
+            <div class="db-frame-title">${currentLanguage === 'en' ? 'MYSQL WORKBENCH ER DIAGRAM SCHEMA' : currentLanguage === 'pl' ? 'SCHEMAT ER W MYSQL WORKBENCH' : 'ER-DIAGRAM (MYSQL WORKBENCH)'}</div>
+            
+            <div class="er-diagram-mockup">
+              <div class="er-box">
+                <div class="er-hdr">brukere</div>
+                <div class="er-pk">🔑 Bruker_id (PK)</div>
+                <div class="er-fld">Brukertype (ENUM)</div>
+              </div>
+              <div class="er-link">1:1</div>
+              <div class="er-box">
+                <div class="er-hdr">utøvere</div>
+                <div class="er-pk">🔑 Utøver_id (PK/FK)</div>
+                <div class="er-fld">Alder, Kjønn, Mail</div>
+              </div>
+              <div class="er-link">1:N</div>
+              <div class="er-box">
+                <div class="er-hdr">treningsplaner</div>
+                <div class="er-pk">🔑 Plan_id (PK)</div>
+                <div class="er-fk">🔗 Utøver_id (FK)</div>
+                <div class="er-fk">🔗 Trener_id (FK)</div>
+              </div>
+              <div class="er-link">N:M</div>
+              <div class="er-box">
+                <div class="er-hdr">økter</div>
+                <div class="er-pk">🔑 Økt_id (PK)</div>
+                <div class="er-fld">Økt_type (ENUM)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      title: getTranslation("db_slide_4_title"),
+      desc: getTranslation("db_slide_4_desc"),
+      html: `
+        <div class="db-mockup-slide dark-theme">
+          <div style="display:flex; flex-direction:column; gap:10px; width:100%;">
+            <div class="db-frame-title">${currentLanguage === 'en' ? 'SQL DDL SCHEMA CREATION SCRIPTS' : currentLanguage === 'pl' ? 'SKRYPTY DEKLARATYWNE SQL DDL' : 'SQL DDL SKRIPT (TABELLOPPRETTELSE)'}</div>
+            
+            <div class="code-window">
+              <pre><code><span class="kw">CREATE TABLE</span> <span class="tbl">'økter'</span> (
+  <span class="col">'Økt_id'</span> <span class="typ">INT NOT NULL AUTO_INCREMENT</span>,
+  <span class="col">'Beskrivelse'</span> <span class="typ">VARCHAR(255) NOT NULL</span>,
+  <span class="col">'Økt_type'</span> <span class="typ">ENUM('kondisjon', 'styrke', 'konkurranse') NOT NULL</span>,
+  <span class="kw">PRIMARY KEY</span> (<span class="col">'Økt_id'</span>)
+);
+
+<span class="kw">CREATE TABLE</span> <span class="tbl">'styrkeokter'</span> (
+  <span class="col">'Utøverøkt_id'</span> <span class="typ">INT NOT NULL</span>,
+  <span class="col">'Vekt_dumbbells'</span> <span class="typ">DECIMAL(10,0)</span>,
+  <span class="col">'Vekt_stang'</span> <span class="typ">DECIMAL(10,0)</span>,
+  <span class="kw">CONSTRAINT</span> <span class="fk">'fk_styrke'</span> <span class="kw">FOREIGN KEY</span> ('Utøverøkt_id') <span class="kw">REFERENCES</span> 'utøverøkter' ('Utøverøkt_id')
+);</code></pre>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      title: getTranslation("db_slide_5_title"),
+      desc: getTranslation("db_slide_5_desc"),
+      html: `
+        <div class="db-mockup-slide dark-theme">
+          <div style="display:flex; flex-direction:column; gap:10px; width:100%;">
+            <div class="db-frame-title">${currentLanguage === 'en' ? 'ANALYTICAL SQL VIEWS & ATHLETE PROGRESS TRACKING' : currentLanguage === 'pl' ? 'WIDOKI ANALITYCZNE SQL I LOGI PROGRESJI' : 'ANALYTISKE SQL-VIEWS OG UTØVERPROGRESJON'}</div>
+            
+            <div class="code-window" style="max-height:100px; overflow:hidden;">
+              <pre><code><span class="kw">CREATE VIEW</span> <span class="tbl">'View_UtøverProgresjonStyrke'</span> <span class="kw">AS</span>
+<span class="kw">SELECT</span> uø.Utøver_id, u.Utøver_navn, s.Vekt_stang, uø.Dato
+<span class="kw">FROM</span> styrkeokter s <span class="kw">JOIN</span> utøverøkter uø <span class="kw">ON</span> s.Utøverøkt_id = uø.Utøverøkt_id
+<span class="kw">WHERE</span> uø.Utøver_id = 1 <span class="kw">ORDER BY</span> uø.Dato <span class="kw">ASC</span>;</code></pre>
+            </div>
+            
+            <div class="sql-result-grid">
+              <div class="srg-header">Query Result: View_UtøverProgresjonStyrke (Athlete: Hans)</div>
+              <table class="srg-table">
+                <thead>
+                  <tr><th>Utøver_id</th><th>Utøver_navn</th><th>Vekt_stang (kg)</th><th>Dato</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>1</td><td>Hans</td><td>40 kg</td><td>2024-02-27</td></tr>
+                  <tr><td>1</td><td>Hans</td><td>45 kg</td><td>2024-03-01</td></tr>
+                  <tr><td>1</td><td>Hans</td><td>60 kg</td><td>2024-03-09</td></tr>
+                  <tr><td>1</td><td>Hans</td><td>65 kg <span style="color:#38bdf8; font-weight:bold;">(PR!)</span></td><td>2024-03-22</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      `
+    }
+  ];
+
+  const slide = slides[dbSystemsCarouselIndex];
+  container.innerHTML = `
+    <style>
+      .db-mockup-slide {
+        background: #0f172a;
+        border: 1px solid #334155;
+        border-radius: 8px;
+        padding: 1.25rem;
+        box-sizing: border-box;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        color: #f8fafc;
+        width: 100%;
+        min-height: 52vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .db-frame-title {
+        font-size: 0.8rem;
+        font-weight: 700;
+        color: #38bdf8;
+        letter-spacing: 0.5px;
+        text-align: left;
+        margin-bottom: 8px;
+      }
+      .db-req-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        width: 100%;
+      }
+      .db-req-card {
+        background: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 6px;
+        padding: 10px;
+        text-align: left;
+      }
+      .db-card-hdr {
+        font-size: 0.72rem;
+        font-weight: bold;
+        color: #38bdf8;
+        margin-bottom: 4px;
+        text-transform: uppercase;
+      }
+      .db-card-body {
+        font-size: 0.7rem;
+        color: #94a3b8;
+        line-height: 1.4;
+      }
+      
+      .norm-pipeline {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        width: 100%;
+        overflow-x: auto;
+      }
+      .norm-step {
+        background: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 6px;
+        padding: 10px;
+        flex: 1;
+        min-width: 100px;
+        text-align: left;
+      }
+      .norm-step.highlight {
+        border-color: #38bdf8;
+        background: #0c4a6e;
+      }
+      .norm-title {
+        font-size: 0.72rem;
+        font-weight: bold;
+        color: #38bdf8;
+        margin-bottom: 4px;
+      }
+      .norm-desc {
+        font-size: 0.65rem;
+        color: #cbd5e1;
+        line-height: 1.3;
+      }
+      .norm-arrow {
+        color: #38bdf8;
+        font-weight: bold;
+      }
+      
+      .er-diagram-mockup {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 6px;
+        width: 100%;
+        overflow-x: auto;
+      }
+      .er-box {
+        background: #1e293b;
+        border: 1px solid #38bdf8;
+        border-radius: 6px;
+        padding: 8px;
+        text-align: left;
+        min-width: 110px;
+      }
+      .er-hdr {
+        font-size: 0.7rem;
+        font-weight: bold;
+        background: #0284c7;
+        color: #fff;
+        padding: 2px 4px;
+        border-radius: 3px;
+        margin-bottom: 4px;
+      }
+      .er-pk { font-size: 0.62rem; color: #38bdf8; font-family: monospace; }
+      .er-fk { font-size: 0.62rem; color: #f59e0b; font-family: monospace; }
+      .er-fld { font-size: 0.62rem; color: #94a3b8; font-family: monospace; }
+      .er-link { font-size: 0.65rem; font-weight: bold; color: #f59e0b; }
+      
+      .code-window {
+        background: #090d16;
+        border: 1px solid #334155;
+        border-radius: 6px;
+        padding: 10px;
+        text-align: left;
+        font-family: monospace;
+        font-size: 0.72rem;
+        line-height: 1.4;
+        color: #f8fafc;
+        overflow-x: auto;
+      }
+      .code-window .kw { color: #38bdf8; font-weight: bold; }
+      .code-window .tbl { color: #f8fafc; font-weight: bold; }
+      .code-window .col { color: #94a3b8; }
+      .code-window .typ { color: #34d399; }
+      .code-window .fk { color: #f59e0b; }
+      
+      .sql-result-grid {
+        background: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 6px;
+        overflow: hidden;
+        width: 100%;
+        text-align: left;
+      }
+      .srg-header {
+        background: #0f172a;
+        padding: 6px 10px;
+        font-size: 0.68rem;
+        font-weight: bold;
+        color: #38bdf8;
+        border-bottom: 1px solid #334155;
+      }
+      .srg-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.68rem;
+      }
+      .srg-table th {
+        background: #1e293b;
+        color: #94a3b8;
+        padding: 4px 8px;
+        border-bottom: 1px solid #334155;
+      }
+      .srg-table td {
+        padding: 4px 8px;
+        border-bottom: 1px solid #334155;
+        color: #cbd5e1;
+      }
+    </style>
+
+    <div style="display:flex; flex-direction:column; width:100%; max-width:850px; background:#0f172a; border-radius:8px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,0.8); font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; text-align:center; padding:20px; color:#fff; margin:0 auto; box-sizing:border-box;">
+      
+      <!-- Header -->
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:15px; border-bottom:1px solid #334155; padding-bottom:12px;">
+        <h4 style="margin:0; font-weight:700; color:#38bdf8; font-size:1.1rem; text-align:left;">${slide.title}</h4>
+        <span style="font-size:0.8rem; color:#94a3b8; font-weight:600;">${dbSystemsCarouselIndex + 1} / ${slides.length}</span>
+      </div>
+
+      <!-- Slide Content -->
+      <div style="flex-grow:1; display:flex; align-items:center; justify-content:center; min-height:52vh; overflow:hidden; background:#090d16; border-radius:6px; padding:15px; border:1px solid #334155; box-sizing:border-box; width:100%;">
+        ${slide.html}
+      </div>
+
+      <!-- Desc -->
+      <p style="margin:15px 0; font-size:0.85rem; color:#cbd5e1; line-height:1.5; font-weight:500; text-align:left;">
+        ${slide.desc}
+      </p>
+
+      <!-- Nav -->
+      <div style="display:flex; justify-content:space-between; border-top:1px solid #334155; padding-top:12px;">
+        <button onclick="prevDBSystemsSlide()" style="background:#1e293b; border:1px solid #334155; padding:8px 16px; border-radius:4px; font-weight:600; cursor:pointer; color:#f8fafc; font-size:0.8rem; transition: all 150ms;">
+          &larr; ${currentLanguage === 'en' ? 'Previous' : currentLanguage === 'pl' ? 'Poprzedni' : 'Forrige'}
+        </button>
+        <button onclick="nextDBSystemsSlide()" style="background:#0284c7; border:1px solid #0369a1; padding:8px 16px; border-radius:4px; font-weight:600; cursor:pointer; color:#fff; font-size:0.8rem; transition: all 150ms;">
+          ${currentLanguage === 'en' ? 'Next' : currentLanguage === 'pl' ? 'Następny' : 'Neste'} &rarr;
+        </button>
+      </div>
+    </div>
+  `;
+};
+
+window.renderDatabaseSystemsCarousel = (container) => {
+  dbSystemsCarouselIndex = 0;
+  container.innerHTML = `<div id="db-systems-carousel-container" style="width:100%;"></div>`;
+  drawDBSystemsSlide();
 };
 
 applyLanguage(localStorage.getItem(languageStorageKey) || "no");

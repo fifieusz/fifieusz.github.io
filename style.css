@@ -1340,6 +1340,18 @@ p {
   background: linear-gradient(135deg, #4b5563 0%, #111827 100%);
 }
 
+.project-media.bi-bg-fallback {
+  background: linear-gradient(135deg, #1e293b 0%, #78350f 100%);
+}
+
+.project-media.it-strategy-bg-fallback {
+  background: linear-gradient(135deg, #e2f1ee 0%, #b2dfdb 100%);
+}
+
+.project-media.db-systems-bg-fallback {
+  background: linear-gradient(135deg, #090d16 0%, #0284c7 100%);
+}
+
 .project-media-overlay {
   position: absolute;
   inset: 0;
