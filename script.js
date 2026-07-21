@@ -161,6 +161,23 @@ const translations = {
     db_slide_4_desc: "Opprettelse av tabeller i MySQL workbench med definerte primær- og fremmednøkler, sjekkrestriksjoner (Constraints), AUTO_INCREMENT og ENUM-typer.",
     db_slide_5_title: "5. SQL Analytics & Progresjons-Views",
     db_slide_5_desc: "Analytiske SQL-spørringer og Views (`CREATE VIEW`) som sporer utøveres styrkeprogresjon over tid (belastning i kg) og kondisjonsdata (puls-soner).",
+    devops_type: "DevOps / Sky · eksamensprosjekt",
+    devops_title: "DevOps: MyPower Cloud Platform",
+    devops_text: "Implementerte et komplett DevOps-rammeverk og Low-Code-skyløsning (MyPower) basert på en forretningsprosess (BPMN). Prosjektet etablerte en fullverdig ALM-pipeline (Application Lifecycle Management) fra utviklingsmiljø (Dev) til test og produksjon ved hjelp av GitHub Actions, automatisering med Power Automate og smidig prosjektstyring med Azure Boards. Inkluderer en integrert AI-Copilot og grundig systemovervåking.",
+    devops_tags_aria: "DevOps og Low-Code teknologier",
+    project_devops_environment: "ALM Pipelines & GitHub Actions",
+    devops_slide_video_title: "Videoshowcase & Demonstrasjon",
+    devops_slide_video_desc: "Denne videoen demonstrerer hele MyPOWER-applikasjonen og returprosessen i praksis.",
+    devops_slide_1_title: "1. BPMN & Prosesskartlegging",
+    devops_slide_1_desc: "Mapping av forretningsprosesser (BPMN) og kravspesifikasjon direkte til systemflyt, brukerhistorier og datastrukturer i skyløsningen.",
+    devops_slide_2_title: "2. Azure Boards & Smidig planlegging",
+    devops_slide_2_desc: "Definering av Work Items, Epic, Features, Tasks og Sprint-styring (Sprint 1 & 2) i Azure Boards for tverrfaglig smidig prosjektstyring.",
+    devops_slide_3_title: "3. Power Apps & Dataverse Prototyp",
+    devops_slide_3_desc: "Den funksjonelle skybaserte applikasjonen (MyPower) bygd på Power Platform med Microsoft Dataverse som datalagringslag.",
+    devops_slide_4_title: "4. GitHub Actions & ALM Pipelines (CI/CD)",
+    devops_slide_4_desc: "Automatisert CI/CD-utrulling (Build & Release) som flytter løsningen sikkert fra utviklingsmiljø (Development) via QA/Test til Produksjon.",
+    devops_slide_5_title: "5. Custom AI Copilot & Telemetri",
+    devops_slide_5_desc: "Integrasjon av en egenutviklet Copilot for intelligent brukerstøtte, samt automatisert testing og logging/overvåking av systemhelse i produksjon.",
     tag_ai_services: "AI-tjenester",
     tag_budget: "Budsjett",
     tag_responsive_layout: "Responsivt oppsett",
@@ -382,6 +399,23 @@ const translations = {
     db_slide_4_desc: "DDL SQL table creation queries (`CREATE TABLE`) specifying AUTO_INCREMENT primary keys, foreign key constraints, and ENUM data types.",
     db_slide_5_title: "5. SQL Analytics & Progress Views",
     db_slide_5_desc: "Analytical SQL `CREATE VIEW` queries tracking athlete strength progression (weight lifted over time) and cardiovascular metrics (heart rate zones).",
+    devops_type: "DevOps / Cloud · Exam Project",
+    devops_title: "DevOps: MyPower Cloud Platform",
+    devops_text: "Implemented a comprehensive DevOps framework and Low-Code cloud solution (MyPower) based on business process modeling (BPMN). The project established a complete ALM (Application Lifecycle Management) pipeline from development (Dev) to QA/Test and production using GitHub Actions, workflow automation via Power Automate, and agile management using Azure Boards. Features a custom AI Copilot and telemetry monitoring.",
+    devops_tags_aria: "DevOps and Low-code technologies",
+    project_devops_environment: "ALM Pipelines & GitHub Actions",
+    devops_slide_video_title: "Video Showcase & Demonstration",
+    devops_slide_video_desc: "This video demonstrates the entire MyPOWER application and return process in practice.",
+    devops_slide_1_title: "1. BPMN & Process Mapping",
+    devops_slide_1_desc: "Mapping of core business processes (BPMN) and requirement specifications directly to system flows, user stories, and data schemas.",
+    devops_slide_2_title: "2. Azure Boards & Agile Governance",
+    devops_slide_2_desc: "Agile project governance in Azure Boards, structuring Epic, Features, User Stories, Tasks, and managing Sprints 1 & 2 workflows.",
+    devops_slide_3_title: "3. Power Apps & Dataverse Prototype",
+    devops_slide_3_desc: "The functional cloud-based application (MyPower) built on Power Platform with Microsoft Dataverse as the relational database layer.",
+    devops_slide_4_title: "4. GitHub Actions & CI/CD ALM Pipelines",
+    devops_slide_4_desc: "Automated CI/CD build and deployment pipelines moving solutions securely from Development to QA/Test and Production environments.",
+    devops_slide_5_title: "5. Custom AI Copilot & Telemetry",
+    devops_slide_5_desc: "Embedded custom AI Copilot for user support, automated unit/integration testing, and system health logging in production.",
     tag_ai_services: "AI services",
     tag_budget: "Budget",
     tag_responsive_layout: "Responsive layout",
@@ -603,6 +637,23 @@ const translations = {
     db_slide_4_desc: "Zapytania DDL tworzące tabele (`CREATE TABLE`) z kluczami głównymi, obcymi, więzami integralności oraz typami ENUM.",
     db_slide_5_title: "5. Analityka SQL i widoki progresji",
     db_slide_5_desc: "Analityczne widoki SQL (`CREATE VIEW`) śledzące progresję siłową zawodników (podnoszony ciężar w czasie) oraz wskaźniki kardiologiczne (strefy tętna).",
+    devops_type: "DevOps / Chmura · projekt egzaminacyjny",
+    devops_title: "DevOps: Platforma Chmurowa MyPower",
+    devops_text: "Wdrożono kompletne środowisko DevOps oraz niskokodowe (Low-Code) rozwiązanie chmurowe (MyPower) oparte na mapowaniu procesów biznesowych (BPMN). Projekt ustanowił pełny potok ALM (Application Lifecycle Management) od środowiska deweloperskiego (Dev) przez testowe (QA/Test) do produkcyjnego przy użyciu GitHub Actions, automatyzacji z Power Automate i zwinnego zarządzania w Azure Boards. Zawiera wbudowanego AI Copilota i telemetrię.",
+    devops_tags_aria: "Technologie DevOps i Low-Code",
+    project_devops_environment: "ALM Pipelines & GitHub Actions",
+    devops_slide_video_title: "Prezentacja wideo i demonstracja",
+    devops_slide_video_desc: "Ten film demonstruje działanie całej aplikacji MyPOWER i proces zwrotów w praktyce.",
+    devops_slide_1_title: "1. Mapowanie procesów BPMN",
+    devops_slide_1_desc: "Odwzorowanie procesów biznesowych (BPMN) i specyfikacji wymagań bezpośrednio na przepływy systemowe, historyjki użytkowników i schematy danych.",
+    devops_slide_2_title: "2. Azure Boards i zwinne zarządzanie",
+    devops_slide_2_desc: "Zwinne zarządzanie projektem w Azure Boards: strukturyzacja epików, funkcji, zadań oraz organizacja pracy w ramach Sprintów 1 i 2.",
+    devops_slide_3_title: "3. Prototyp Power Apps i Dataverse",
+    devops_slide_3_desc: "Funkcjonalna aplikacja chmurowa (MyPower) zbudowana na platformie Power Platform z Microsoft Dataverse jako relacyjną warstwą danych.",
+    devops_slide_4_title: "4. GitHub Actions i potoki CI/CD (ALM)",
+    devops_slide_4_desc: "Zautomatyzowane potoki budowania i wdrażania (CI/CD) bezpiecznie przenoszące rozwiązanie ze środowiska Dev, przez QA/Test, do Produkcji.",
+    devops_slide_5_title: "5. Własny AI Copilot i telemetria",
+    devops_slide_5_desc: "Integracja dedykowanego asystenta AI Copilot do wsparcia użytkowników, testy jednostkowe oraz logowanie i monitorowanie stanu systemu.",
     tag_ai_services: "Usługi AI",
     tag_budget: "Budżet",
     tag_responsive_layout: "Responsywny układ",
@@ -1329,6 +1380,8 @@ const openLightbox = (type, src, triggerEl) => {
     renderITStrategyCarousel(lightboxContent);
   } else if (type === "db_systems") {
     renderDatabaseSystemsCarousel(lightboxContent);
+  } else if (type === "devops") {
+    renderDevOpsCarousel(lightboxContent);
   } else {
     const img = document.createElement("img");
     img.src = src;
@@ -3485,6 +3538,384 @@ window.renderDatabaseSystemsCarousel = (container) => {
   dbSystemsCarouselIndex = 0;
   container.innerHTML = `<div id="db-systems-carousel-container" style="width:100%;"></div>`;
   drawDBSystemsSlide();
+};
+
+let devopsCarouselIndex = 0;
+
+window.prevDevOpsSlide = () => {
+  const slidesCount = 6;
+  devopsCarouselIndex = (devopsCarouselIndex - 1 + slidesCount) % slidesCount;
+  drawDevOpsSlide();
+};
+
+window.nextDevOpsSlide = () => {
+  const slidesCount = 6;
+  devopsCarouselIndex = (devopsCarouselIndex + 1) % slidesCount;
+  drawDevOpsSlide();
+};
+
+const drawDevOpsSlide = () => {
+  const container = document.getElementById("devops-carousel-container");
+  if (!container) return;
+
+  const slides = [
+    {
+      title: getTranslation("devops_slide_video_title"),
+      desc: getTranslation("devops_slide_video_desc"),
+      html: `
+        <div class="devops-mockup-slide dark-theme">
+          <div style="display:flex; flex-direction:column; gap:10px; width:100%; height:100%;">
+            <div class="devops-frame-title">${currentLanguage === 'en' ? 'MYPOWER APPLICATION DEMO & WALKTHROUGH' : currentLanguage === 'pl' ? 'DEMO APLIKACJI MYPOWER - PREZENTACJA' : 'MYPOWER APPLIKASJONSDEMONSTRASJON &amp; WALKTHROUGH'}</div>
+            <div style="flex-grow:1; display:flex; align-items:center; justify-content:center; background:#020617; border-radius:6px; border:1px solid #1e293b; padding:10px;">
+              <video src="assets/DevOps_Video.mp4" controls style="max-width:100%; max-height:36vh; border-radius:4px; box-shadow:0 4px 20px rgba(0,0,0,0.8);"></video>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      title: getTranslation("devops_slide_1_title"),
+      desc: getTranslation("devops_slide_1_desc"),
+      html: `
+        <div class="devops-mockup-slide dark-theme">
+          <div style="display:flex; flex-direction:column; gap:10px; width:100%;">
+            <div class="devops-frame-title">${currentLanguage === 'en' ? 'BPMN PROCESS MAPPING & REQUIREMENT ANALYSIS' : currentLanguage === 'pl' ? 'MAPOWANIE PROCESÓW BIZNESOWYCH BPMN' : 'BPMN PROSESSKARTLEGGING &amp; KRAVSPESIFIKASJON'}</div>
+            
+            <div class="bpmn-container">
+              <div class="bpmn-pool">
+                <div class="bpmn-lane-title">User / Client</div>
+                <div class="bpmn-lane-content">
+                  <div class="bpmn-node start-node">Start</div>
+                  <div class="bpmn-arrow">➔</div>
+                  <div class="bpmn-node task-node">Request Access / Submit Case</div>
+                  <div class="bpmn-arrow">➔</div>
+                  <div class="bpmn-node gateway-node">Approved?</div>
+                </div>
+              </div>
+              <div class="bpmn-pool">
+                <div class="bpmn-lane-title">System / App</div>
+                <div class="bpmn-lane-content" style="background:#1e293b;">
+                  <div class="bpmn-node task-node" style="border-color:#10b981;">Create Dataverse Record</div>
+                  <div class="bpmn-arrow">➔</div>
+                  <div class="bpmn-node task-node" style="border-color:#8b5cf6;">Trigger Power Automate</div>
+                  <div class="bpmn-arrow">➔</div>
+                  <div class="bpmn-node end-node">Notify</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      title: getTranslation("devops_slide_2_title"),
+      desc: getTranslation("devops_slide_2_desc"),
+      html: `
+        <div class="devops-mockup-slide dark-theme">
+          <div style="display:flex; flex-direction:column; gap:10px; width:100%;">
+            <div class="devops-frame-title">${currentLanguage === 'en' ? 'AZURE BOARDS - AGILE KANBAN SCRUM MANAGEMENT' : currentLanguage === 'pl' ? 'AZURE BOARDS - ZWINNE ZARZĄDZANIE KANBAN' : 'AZURE BOARDS - SMIDIG KANBAN &amp; PROSJEKTSTYRING'}</div>
+            
+            <div class="azure-board">
+              <div class="azure-column">
+                <div class="azure-col-header">To Do</div>
+                <div class="azure-card epic">Epic: Cloud Security</div>
+                <div class="azure-card user-story">Story: Role-based view</div>
+              </div>
+              <div class="azure-column">
+                <div class="azure-col-header">In Progress</div>
+                <div class="azure-card feature">Feature: Copilot Integration</div>
+                <div class="azure-card task">Task: Unit Tests Setup</div>
+              </div>
+              <div class="azure-column">
+                <div class="azure-col-header">Done</div>
+                <div class="azure-card user-story">Story: BPMN mapping</div>
+                <div class="azure-card task">Task: Dataverse tables</div>
+                <div class="azure-card task">Task: Pipeline trigger</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      title: getTranslation("devops_slide_3_title"),
+      desc: getTranslation("devops_slide_3_desc"),
+      html: `
+        <div class="devops-mockup-slide dark-theme">
+          <div style="display:flex; flex-direction:column; gap:10px; width:100%;">
+            <div class="devops-frame-title">${currentLanguage === 'en' ? 'POWER APPS SYSTEM PROTOTYPE & DATAVERSE RELATIONS' : currentLanguage === 'pl' ? 'PROTOTYP POWER APPS I PROJEKT DATAVERSE' : 'POWER APPS APPLIKASJONSPROTOTYP &amp; DATAVERSE'}</div>
+            
+            <div style="display:grid; grid-template-columns:1fr 2fr; gap:10px; width:100%;">
+              <div style="background:#1e293b; border:1px solid #334155; border-radius:6px; padding:10px; text-align:left; font-size:0.7rem;">
+                <strong style="color:#a855f7;">Dataverse Tables</strong>
+                <ul style="margin:5px 0 0 0; padding-left:14px; color:#cbd5e1; line-height:1.4;">
+                  <li>tbl_Users</li>
+                  <li>tbl_Requests</li>
+                  <li>tbl_LogActivities</li>
+                  <li>tbl_CopilotKnowledge</li>
+                </ul>
+              </div>
+              <div style="background:#1e1b4b; border:2px solid #4c1d95; border-radius:6px; padding:10px; text-align:left; font-size:0.7rem; position:relative; min-height:120px;">
+                <div style="background:#4c1d95; color:#fff; padding:4px 8px; border-radius:4px; font-weight:bold; margin-bottom:10px;">MyPower Application</div>
+                <div style="color:#cbd5e1;">Active User: Ali (Athlete)</div>
+                <div style="background:#312e81; border:1px solid #4c1d95; padding:6px; margin-top:8px; border-radius:4px; font-size:0.65rem;">
+                  "Submit new request: 20 kg strength training plan."
+                </div>
+                <button style="position:absolute; bottom:10px; right:10px; background:#10b981; border:none; color:#fff; padding:4px 8px; border-radius:3px; font-weight:bold; font-size:0.6rem; cursor:pointer;">SUBMIT</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      title: getTranslation("devops_slide_4_title"),
+      desc: getTranslation("devops_slide_4_desc"),
+      html: `
+        <div class="devops-mockup-slide dark-theme">
+          <div style="display:flex; flex-direction:column; gap:10px; width:100%;">
+            <div class="devops-frame-title">${currentLanguage === 'en' ? 'GITHUB ACTIONS ALM PIPELINE AUTOMATION (CI/CD)' : currentLanguage === 'pl' ? 'AUTOMATYZACJA ALM GITHUB ACTIONS (CI/CD)' : 'GITHUB ACTIONS ALM PIPELINE AUTOMATISERING (CI/CD)'}</div>
+            
+            <div class="actions-pipeline">
+              <div class="pipeline-node active">
+                <div class="pn-icon">⚙</div>
+                <div class="pn-label">Checkout Code</div>
+              </div>
+              <div class="pipeline-connector active">➔</div>
+              <div class="pipeline-node active">
+                <div class="pn-icon">🔨</div>
+                <div class="pn-label">Build &amp; Export</div>
+              </div>
+              <div class="pipeline-connector active">➔</div>
+              <div class="pipeline-node active">
+                <div class="pn-icon">🧪</div>
+                <div class="pn-label">Run Tests</div>
+              </div>
+              <div class="pipeline-connector active">➔</div>
+              <div class="pipeline-node release">
+                <div class="pn-icon">🚀</div>
+                <div class="pn-label">Deploy to Prod</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `
+    },
+    {
+      title: getTranslation("devops_slide_5_title"),
+      desc: getTranslation("devops_slide_5_desc"),
+      html: `
+        <div class="devops-mockup-slide dark-theme">
+          <div style="display:flex; flex-direction:column; gap:10px; width:100%;">
+            <div class="devops-frame-title">${currentLanguage === 'en' ? 'CUSTOM AI COPILOT & TELEMETRY MONITORING' : currentLanguage === 'pl' ? 'INTEGRACJA AI COPILOT I TELEMETRIA' : 'CUSTOM AI COPILOT OG TELEMETRI OVERVÅKING'}</div>
+            
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; width:100%;">
+              <div style="background:#1e293b; border:1px solid #334155; border-radius:6px; padding:10px; text-align:left; font-size:0.7rem;">
+                <strong style="color:#06b6d4;">Embedded Copilot Chat</strong>
+                <div style="background:#090d16; padding:6px; margin-top:5px; border-radius:4px; font-size:0.62rem; color:#94a3b8; height:70px; overflow:hidden;">
+                  <strong>User:</strong> How do I perform Burpees?<br>
+                  <strong style="color:#06b6d4;">Copilot:</strong> "Jump as high as you can, drop to push-up position..."
+                </div>
+              </div>
+              <div style="background:#1e293b; border:1px solid #334155; border-radius:6px; padding:10px; text-align:left; font-size:0.7rem;">
+                <strong style="color:#10b981;">Telemetry &amp; Logging</strong>
+                <div style="background:#090d16; padding:6px; margin-top:5px; border-radius:4px; font-family:monospace; font-size:0.62rem; color:#10b981; height:70px; overflow:hidden;">
+                  [INFO] 12:44:01 Pipeline Triggered<br>
+                  [SUCCESS] Exported solution zip<br>
+                  [INFO] User Session active: Ali<br>
+                  [WARNING] API response delay: 200ms
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `
+    }
+  ];
+
+  const slide = slides[devopsCarouselIndex];
+  container.innerHTML = `
+    <style>
+      .devops-mockup-slide {
+        background: #0f172a;
+        border: 1px solid #334155;
+        border-radius: 8px;
+        padding: 1.25rem;
+        box-sizing: border-box;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        color: #f8fafc;
+        width: 100%;
+        min-height: 52vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .devops-frame-title {
+        font-size: 0.8rem;
+        font-weight: 700;
+        color: #38bdf8;
+        letter-spacing: 0.5px;
+        text-align: left;
+        margin-bottom: 8px;
+      }
+      .bpmn-container {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+      }
+      .bpmn-pool {
+        display: flex;
+        border: 1px solid #334155;
+        background: #111827;
+        border-radius: 6px;
+        overflow: hidden;
+      }
+      .bpmn-lane-title {
+        width: 80px;
+        background: #1f2937;
+        color: #fff;
+        font-size: 0.65rem;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        border-right: 1px solid #334155;
+        padding: 4px;
+        flex-shrink: 0;
+      }
+      .bpmn-lane-content {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        padding: 8px 10px;
+        flex-grow: 1;
+        overflow-x: auto;
+      }
+      .bpmn-node {
+        padding: 4px 8px;
+        border-radius: 4px;
+        font-size: 0.65rem;
+        font-weight: 600;
+        text-align: center;
+        white-space: nowrap;
+      }
+      .bpmn-node.start-node { background: #065f46; color: #34d399; border: 1px solid #059669; }
+      .bpmn-node.end-node { background: #991b1b; color: #fca5a5; border: 1px solid #b91c1c; }
+      .bpmn-node.task-node { background: #1e3a8a; color: #93c5fd; border: 1px solid #2563eb; }
+      .bpmn-node.gateway-node { background: #78350f; color: #fde047; border: 1px solid #d97706; transform: rotate(0deg); }
+      .bpmn-arrow { color: #38bdf8; font-size: 0.65rem; font-weight: bold; }
+      
+      .azure-board {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+        width: 100%;
+      }
+      .azure-column {
+        background: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 6px;
+        padding: 8px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        min-height: 120px;
+      }
+      .azure-col-header {
+        font-size: 0.7rem;
+        font-weight: bold;
+        color: #38bdf8;
+        border-bottom: 1px solid #334155;
+        padding-bottom: 4px;
+        text-align: left;
+      }
+      .azure-card {
+        padding: 6px;
+        border-radius: 4px;
+        font-size: 0.62rem;
+        text-align: left;
+        border-left: 3px solid #cbd5e1;
+        background: #0f172a;
+        color: #cbd5e1;
+        line-height: 1.3;
+      }
+      .azure-card.epic { border-left-color: #ef4444; }
+      .azure-card.feature { border-left-color: #3b82f6; }
+      .azure-card.user-story { border-left-color: #10b981; }
+      .azure-card.task { border-left-color: #f59e0b; }
+      
+      .actions-pipeline {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        overflow-x: auto;
+        padding: 10px 0;
+      }
+      .pipeline-node {
+        background: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 6px;
+        padding: 10px;
+        text-align: center;
+        flex: 1;
+        min-width: 80px;
+      }
+      .pipeline-node.active {
+        border-color: #10b981;
+        background: #065f46;
+      }
+      .pipeline-node.release {
+        border-color: #8b5cf6;
+        background: #4c1d95;
+      }
+      .pn-icon { font-size: 1.25rem; margin-bottom: 4px; }
+      .pn-label { font-size: 0.62rem; font-weight: bold; }
+      .pipeline-connector {
+        font-size: 0.75rem;
+        font-weight: bold;
+        color: #94a3b8;
+      }
+      .pipeline-connector.active { color: #10b981; }
+    </style>
+
+    <div style="display:flex; flex-direction:column; width:100%; max-width:850px; background:#0f172a; border-radius:8px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,0.8); font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; text-align:center; padding:20px; color:#fff; margin:0 auto; box-sizing:border-box;">
+      
+      <!-- Header -->
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:15px; border-bottom:1px solid #334155; padding-bottom:12px;">
+        <h4 style="margin:0; font-weight:700; color:#38bdf8; font-size:1.1rem; text-align:left;">${slide.title}</h4>
+        <span style="font-size:0.8rem; color:#94a3b8; font-weight:600;">${devopsCarouselIndex + 1} / ${slides.length}</span>
+      </div>
+
+      <!-- Slide Content -->
+      <div style="flex-grow:1; display:flex; align-items:center; justify-content:center; min-height:52vh; overflow:hidden; background:#090d16; border-radius:6px; padding:15px; border:1px solid #334155; box-sizing:border-box; width:100%;">
+        ${slide.html}
+      </div>
+
+      <!-- Desc -->
+      <p style="margin:15px 0; font-size:0.85rem; color:#cbd5e1; line-height:1.5; font-weight:500; text-align:left;">
+        ${slide.desc}
+      </p>
+
+      <!-- Nav -->
+      <div style="display:flex; justify-content:space-between; border-top:1px solid #334155; padding-top:12px;">
+        <button onclick="prevDevOpsSlide()" style="background:#1e293b; border:1px solid #334155; padding:8px 16px; border-radius:4px; font-weight:600; cursor:pointer; color:#f8fafc; font-size:0.8rem; transition: all 150ms;">
+          &larr; ${currentLanguage === 'en' ? 'Previous' : currentLanguage === 'pl' ? 'Poprzedni' : 'Forrige'}
+        </button>
+        <button onclick="nextDevOpsSlide()" style="background:#a855f7; border:1px solid #8b5cf6; padding:8px 16px; border-radius:4px; font-weight:600; cursor:pointer; color:#fff; font-size:0.8rem; transition: all 150ms;">
+          ${currentLanguage === 'en' ? 'Next' : currentLanguage === 'pl' ? 'Następny' : 'Neste'} &rarr;
+        </button>
+      </div>
+    </div>
+  `;
+};
+
+window.renderDevOpsCarousel = (container) => {
+  devopsCarouselIndex = 0;
+  container.innerHTML = `<div id="devops-carousel-container" style="width:100%;"></div>`;
+  drawDevOpsSlide();
 };
 
 applyLanguage(localStorage.getItem(languageStorageKey) || "no");

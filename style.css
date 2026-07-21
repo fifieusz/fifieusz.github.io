@@ -1352,6 +1352,10 @@ p {
   background: linear-gradient(135deg, #090d16 0%, #0284c7 100%);
 }
 
+.project-media.devops-bg-fallback {
+  background: linear-gradient(135deg, #1e1b4b 0%, #4c1d95 100%);
+}
+
 .project-media-overlay {
   position: absolute;
   inset: 0;

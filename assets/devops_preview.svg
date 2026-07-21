@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgDevOps" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090514" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+
+    <!-- Infinity Loop Colors -->
+    <linearGradient id="loopGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+
+    <!-- Status Badge Card -->
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#312e81" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bgDevOps)" />
+
+  <!-- Top Banner Header -->
+  <rect x="0" y="0" width="800" height="65" fill="#1e1b4b" />
+  <rect x="0" y="60" width="800" height="5" fill="url(#loopGrad)" />
+  <circle cx="40" cy="30" r="15" fill="#a855f7" />
+  <!-- Simple infinite loop logo representation -->
+  <path d="M35 30 C30 25 25 35 35 30 C45 25 50 35 45 30 Z" stroke="#ffffff" stroke-width="2.5" fill="none" />
+  <text x="70" y="38" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="900" fill="#ffffff">DEVOPS &amp; CLOUD ALM</text>
+  <text x="590" y="36" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="bold" fill="#38bdf8">CI/CD PIPELINES</text>
+
+  <!-- Left Panel: Glowing DevOps Loop -->
+  <g transform="translate(100, 110)">
+    <!-- Main loop path (infinity curve) -->
+    <!-- Built using a cubic bezier path representation of infinity loop -->
+    <path d="M 120 120 C 70 50, 20 190, 120 120 C 220 50, 170 190, 120 120 Z" 
+          fill="none" stroke="url(#loopGrad)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+    <path d="M 120 120 C 70 50, 20 190, 120 120 C 220 50, 170 190, 120 120 Z" 
+          fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.6" />
+    
+    <!-- Labels around the loop -->
+    <text x="25" y="65" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold" fill="#38bdf8">PLAN</text>
+    <text x="20" y="195" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold" fill="#06b6d4">CODE</text>
+    <text x="100" y="60" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold" fill="#60a5fa">BUILD</text>
+    <text x="100" y="200" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold" fill="#818cf8">TEST</text>
+    <text x="180" y="65" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold" fill="#a78bfa">RELEASE</text>
+    <text x="180" y="195" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold" fill="#c084fc">DEPLOY</text>
+  </g>
+
+  <!-- Right Panel: ALM Pipeline Status Cards -->
+  <g transform="translate(420, 100)">
+    <!-- Azure Boards Card -->
+    <rect x="0" y="0" width="330" height="95" rx="6" fill="url(#cardGrad)" stroke="#312e81" stroke-width="1.5" />
+    <text x="20" y="30" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="900" fill="#a78bfa">AZURE BOARDS · AGILE PLANNING</text>
+    <text x="20" y="55" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#e2e8f0">• Sprint 1 &amp; 2 Backlog Governance</text>
+    <text x="20" y="75" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#e2e8f0">• BPMN mapping to cloud features</text>
+    <rect x="235" y="18" width="80" height="18" rx="9" fill="#1e1b4b" stroke="#a78bfa" stroke-width="0.5" />
+    <text x="275" y="30" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="8" font-weight="bold" fill="#a78bfa" text-anchor="middle">ACTIVE</text>
+
+    <!-- GitHub Actions Pipeline Card -->
+    <rect x="0" y="115" width="330" height="95" rx="6" fill="url(#cardGrad)" stroke="#1e3a8a" stroke-width="1.5" />
+    <text x="20" y="145" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="900" fill="#60a5fa">GITHUB ACTIONS · ALM PIPELINE</text>
+    <text x="20" y="170" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#e2e8f0">• Dev ➔ Test ➔ Production Pipeline</text>
+    <text x="20" y="190" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#e2e8f0">• Power Platform ALM Automation</text>
+    <rect x="235" y="133" width="80" height="18" rx="9" fill="#065f46" />
+    <text x="275" y="145" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="8" font-weight="bold" fill="#34d399" text-anchor="middle">✔ SUCCESS</text>
+
+    <!-- Bottom Tech Tags -->
+    <rect x="0" y="230" width="330" height="80" rx="6" fill="#1e1b4b" opacity="0.6" stroke="#4c1d95" stroke-width="1" />
+    <text x="165" y="255" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold" fill="#60a5fa" text-anchor="middle">Low-Code (Power Apps) &amp; Cloud (Azure)</text>
+    <text x="165" y="275" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold" fill="#c084fc" text-anchor="middle">CI/CD automation, custom AI Copilot</text>
+    <text x="165" y="295" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="bold" fill="#06b6d4" text-anchor="middle">telemetry and logging dashboard</text>
+  </g>
+</svg>
