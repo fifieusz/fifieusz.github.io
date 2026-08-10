@@ -313,7 +313,7 @@ p {
 .eyebrow {
   margin: 0 0 0.8rem;
   color: var(--accent-dark);
-  font-size: 0.78rem;
+  font-size: 1.78rem;
   font-weight: 900;
   letter-spacing: 0;
   text-transform: uppercase;
@@ -522,7 +522,7 @@ p {
   background: var(--surface);
 }
 
-.section-muted > * {
+.section-muted>* {
   width: min(calc(100% - 2rem), var(--container));
   margin-right: auto;
   margin-left: auto;
@@ -535,10 +535,10 @@ p {
   align-items: start;
 }
 
-.section-grid > *,
-.bridge-panel > *,
-.academic-section > *,
-.contact-card > *,
+.section-grid>*,
+.bridge-panel>*,
+.academic-section>*,
+.contact-card>*,
 .timeline,
 .timeline-item,
 .timeline-content {
@@ -592,6 +592,20 @@ p {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
   margin-top: 2rem;
+}
+
+.interests-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.75rem;
+}
+
+.interests-grid .personal-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem;
 }
 
 .personal-card,
@@ -677,7 +691,7 @@ p {
   padding: 1.5rem;
 }
 
-.timeline-content p + p {
+.timeline-content p+p {
   margin-top: 0.45rem;
 }
 
@@ -855,7 +869,7 @@ p {
   color: var(--text);
 }
 
-.project-card p + p {
+.project-card p+p {
   margin-top: 0.85rem;
 }
 
@@ -1072,6 +1086,7 @@ p {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   *,
   *::before,
   *::after {
@@ -1186,7 +1201,8 @@ p {
     gap: 1.7rem;
   }
 
-  .personal-grid {
+  .personal-grid,
+  .interests-grid {
     grid-template-columns: 1fr;
   }
 
@@ -1205,7 +1221,7 @@ p {
   .contact-section,
   .site-footer,
   .nav,
-  .section-muted > * {
+  .section-muted>* {
     width: min(calc(100% - 1.25rem), var(--container));
   }
 
@@ -1465,6 +1481,7 @@ body.lightbox-open {
   .media-lightbox {
     padding: 1rem;
   }
+
   .lightbox-close {
     top: 1rem;
     right: 1rem;
