@@ -32,7 +32,16 @@ const translations = {
     button_cv: "Åpne / Skriv ut CV",
     button_contact: "Kontakt meg",
     hero_card_aria: "Profilbilde og kontaktinformasjon",
-    availability_text: "Åpen for relevante roller innen programvare, data, BI, DevOps, testing og IT-support.",
+    availability_text: "Åpen for relevante stillinger office, hybrid eller remote",
+    quick_stats_aria: "Hurtigoversikt for rekrutterere",
+    stat_1_title: "Bachelor i IT (HiØ)",
+    stat_1_text: "180 stp · Software Eng. & BI",
+    stat_2_title: "Fullstack & Data/BI",
+    stat_2_text: "Python, TypeScript, SQL, Power BI, Docker",
+    stat_3_title: "Toppkarakterer (A)",
+    stat_3_text: "Webutvikling, Prosjektledelse & AI",
+    stat_4_title: "Østfold / Oslo / Remote",
+    stat_4_text: "Klar for snarlig oppstart",
     profile_eyebrow: "Profil",
     profile_title: "Praktisk IT-profil med tydelige faglige styrker",
     profile_text:
@@ -43,16 +52,14 @@ const translations = {
     personal_background_text:
       "Oppvokst i Norge med polsk familiebakgrunn. Med morsmålskompetanse i både norsk og polsk samt flytende engelsk i tale og skrift, har jeg opparbeidet meg sterk evne til tydelig kommunikasjon og relasjonsbygging. Denne flerspråklige bakgrunnen gjør det naturlig for meg å samarbeide effektivt i tverrfaglige, internasjonale eller mangfoldige team, samt å bygge god forståelse på tvers av organisatoriske roller.",
     interests_eyebrow: "Om meg",
-    interests_title: "Kreativt arbeid & fritidsinteresser",
+    interests_title: "Hvem er jeg på privaten?",
     rail_interests: "Om meg",
-    personal_creative_kicker: "Visuell formidling",
-    personal_creative_title: "Videoredigering, innholdsproduksjon & UX-formidling",
-    personal_creative_text:
-      "Jeg har opparbeidet meg solid erfaring med videoredigering, visuelle effekter og bildebehandling gjennom profesjonelle verktøy som DaVinci Resolve, Adobe Premiere Pro, After Effects og Photoshop. Innen IT-prosjekter bruker jeg denne kompetansen aktivt til å utarbeide engasjerende videodemonstrasjoner, brukervennlig dokumentasjon og visuelt strukturerte grensesnitt – noe som bidrar til å gjøre teknisk komplekse løsninger lett forståelige for både sluttbrukere og beslutningstakere.",
-    personal_discipline_kicker: "Arbeidsmetodikk",
-    personal_discipline_title: "Struktur, fokus og kontinuerlig egenutvikling",
-    personal_discipline_text:
-      "Gjennom mangeårig engasjement innen styrketrening og pianospill har jeg utviklet en strukturert og disiplinert tilnærming til oppgaveløsning. Pianospillet krever tålmodighet, oppmerksomhet på detaljer og evne til å bryte ned komplekse stykker steg-for-steg – egenskaper som har direkte overføringsverdi til programvareutvikling og feilsøking i kode. Styrketreningen har bygd opp god egendisiplin, utholdenhet og en målinnrettet mentalitet som jeg tar med meg inn i krevende prosjekthverdager.",
+    interests_text:
+      "Utenfor studier og teknologi er jeg en person som liker å holde meg aktiv og ha en god balanse i hverdagen. På fritiden er jeg glad i å trene styrke – det gir meg overskudd, mental klarhet og en fast rutine som holder hodet skjerpet. Når jeg kobler helt av, liker jeg å spille dataspill, være med venner og utforske nye ting.",
+    skills_media_kicker: "Praktiske & selvlærte ferdigheter",
+    skills_media_title: "Videoredigering, visuelle effekter & medieproduksjon",
+    skills_media_text:
+      "Utover det rent IT-faglige har jeg på egen hånd opparbeidet meg solid erfaring med videoredigering, visuelle effekter og bildebehandling gjennom profesjonelle verktøy som DaVinci Resolve, Adobe Premiere Pro, After Effects og Photoshop. Innen IT-prosjekter bruker jeg denne kompetansen aktivt til å utarbeide engasjerende videodemonstrasjoner av systemer, brukervennlig dokumentasjon og visuelt strukturerte grensesnitt.",
     contact_info_aria: "Kontaktinformasjon",
     linkedin_profile: "LinkedIn-profil",
     education_eyebrow: "Utdanning",
@@ -188,25 +195,133 @@ const translations = {
     tag_data_processing: "Databehandling",
     tag_weather_data: "Værdata",
     tag_traffic_accidents: "Trafikkulykker",
-    tag_large_datasets: "Store datasett",
-    tag_strength_training: "Styrketrening",
-    tag_piano: "Pianospill",
-    tag_discipline: "Egendisiplin",
-    tag_continuous_learning: "Kontinuerlig læring",
-    tag_visual_comm: "Visuell kommunikasjon",
-    tag_ux_docs: "UX / Dokumentasjon",
+    tag_strength_training: "Styrketrening & Mental klarhet",
+    tag_gaming: "Gaming & Spill",
+    tag_daily_routines: "Daglige rutiner",
+    tag_active_lifestyle: "Aktiv livsstil",
+    tag_content_creation: "Innholdsproduksjon",
+    tag_visual_presentation: "Visuell formidling",
     tag_problem_solving: "Strukturert problemløsning",
-    skills_eyebrow: "Ferdigheter",
-    skills_title: "Teknisk og profesjonell kompetanse",
-    skills_programming: "Programmering og web",
-    skills_data: "Data og BI",
-    skill_databases: "Databaser",
-    skills_tools: "Utviklingsverktøy",
-    skills_other: "Andre IT-områder",
-    skill_it_strategy: "IT-strategi",
-    skill_project_management: "Prosjektledelse",
-    skill_digital_marketing: "Digital markedsføring",
+    course_view_aria: "Visningsmodus for emner",
+    view_cards: "Kort",
+    view_list: "Kompakt liste",
+    skills_eyebrow: "Fagkompetanse & Ferdigheter",
+    skills_title: "Fag ved Høgskolen i Østfold & Lærte Ferdigheter",
+    skills_intro:
+      "Oversikt over alle gjennomførte emner i bachelorgraden ved HiØ, fordelt på obligatoriske emner, fordypning, valgemner og bacheloroppgaven, med konkrete teknologier og ferdigheter opparbeidet i hvert fag.",
+    course_tabs_aria: "Filtrer fagkategorier",
+    course_filter_all: "Alle emner",
+    course_filter_compulsory: "Obligatoriske",
+    course_filter_specialization: "Fordypning: SE & BI",
+    course_filter_elective: "Valgemner",
+    course_filter_thesis: "Bacheloroppgave",
+    course_search_placeholder: "Søk etter ferdighet, teknologi eller fag...",
+    course_search_aria: "Søk etter ferdigheter eller fag",
+    course_empty_text: "Ingen emner matchet søket ditt.",
+    skills_learned_label: "Lærte ferdigheter:",
+    category_tag_compulsory: "Obligatorisk emne",
+    category_tag_specialization: "Fordypning",
+    category_tag_elective: "Valgemne",
+    category_tag_thesis: "Bacheloroppgave",
+    meta_itf10511: "2023 Høst • 10 stp",
+    meta_itf14022: "2023 Høst • 10 stp",
+    meta_itf10319: "2024 Vår • 10 stp",
+    meta_itf15019: "2024 Vår • 10 stp",
+    meta_itm31019: "2024 Høst • 10 stp",
+    meta_itl22519: "2025 Vår • 10 stp",
+    meta_itf31314: "2025 Høst • 10 stp",
+    meta_itf10219: "2023 Høst • 10 stp",
+    meta_itf10619: "2024 Vår • 10 stp",
+    meta_itf20319: "2024 Høst • 10 stp",
+    meta_itl31019: "2025 Vår • 10 stp",
+    meta_itl25019: "2025 Høst • 10 stp",
+    meta_itl28019: "2026 Vår • 10 stp",
+    meta_itf31824: "2024 Høst • 10 stp",
+    meta_itf20219: "2025 Vår • 10 stp",
+    meta_itl24524: "2025 Høst • 10 stp",
+    meta_itf32012: "2026 Vår • 20 stp",
+    course_itf10511_title: "Webutvikling",
+    course_itf14022_title: "Innføring i design av digitale produkter",
+    course_itf10319_title: "Databasesystemer",
+    course_itf15019_title: "Innføring i datasikkerhet",
+    course_itm31019_title: "Digital markedsføring",
+    course_itl22519_title: "Forretningssystemer",
+    course_itf31314_title: "Prosjektledelse",
+    course_itf10219_title: "Programmering 1",
+    course_itf10619_title: "Programmering 2",
+    course_itf20319_title: "Software Engineering og testing",
+    course_itl31019_title: "Business intelligence",
+    course_itl25019_title: "Big Data: lagring og bearbeiding",
+    course_itl28019_title: "IT-strategi",
+    course_itf31824_title: "Innføring Generative AI",
+    course_itf20219_title: "Datanettverk",
+    course_itl24524_title: "DevOps and Low-code Development",
+    course_itf32012_title: "Bacheloroppgave – CoachAI",
+    skill_responsive: "Responsivt design",
+    skill_wcag: "Webstandarder (WCAG)",
+    skill_wireframing: "Wireframing & Prototyping",
+    skill_user_centered: "Brukersentrert design",
+    skill_usability_testing: "Brukertesting",
+    skill_relational_db: "Relasjonsdatabaser",
+    skill_er_modeling: "ER-modellering",
+    skill_normalization: "Normalisering (1NF–3NF)",
+    skill_data_integrity: "Dataintegritet",
+    skill_query_opt: "Spørringsoptimalisering",
     skill_security: "Informasjonssikkerhet",
+    skill_threat_modeling: "Trusselmodellering",
+    skill_crypto_auth: "Kryptografi & Autentisering",
+    skill_network_security: "Nettverkssikkerhet",
+    skill_risk_analysis: "Risikoanalyse",
+    skill_seo: "Søkemotoroptimalisering (SEO)",
+    skill_digital_strategy: "Digital strategi",
+    skill_conversion_opt: "Konverteringsoptimalisering",
+    skill_content_marketing: "Innholdsmarkedsføring",
+    skill_kpi: "KPI- og webanalyse",
+    skill_erp: "ERP-systemer",
+    skill_biz_processes: "Forretningsprosesser",
+    skill_value_chain: "Verdikjedeanalyse",
+    skill_sys_integration: "Systemintegrasjon",
+    skill_bpmn: "BPMN-prosessmodellering",
+    skill_project_planning: "Prosjektplanlegging",
+    skill_risk_mgmt: "Risikostyring",
+    skill_budget_mgmt: "Budsjett & Ressurser",
+    skill_algo_ds: "Algoritmer & Datastrukturer",
+    skill_struct_prog: "Strukturert programmering",
+    skill_problem_solving: "Problemløsning",
+    skill_debugging: "Feilsøking & Debugging",
+    skill_oop: "Objektorientert programmering (OOP)",
+    skill_classes_poly: "Klasser, Arv & Polymorfisme",
+    skill_modular_code: "Modulær arkitektur",
+    skill_file_io: "Filhåndtering & Unntak",
+    skill_unit_testing: "Enhetstesting & TDD",
+    skill_refactoring: "Kodekvalitet & Refactoring",
+    skill_data_warehouse: "Datavarehus (Data Warehousing)",
+    skill_star_schema: "Dimensjonell modellering (Star Schema)",
+    skill_dax: "DAX-kalkuleringer",
+    skill_interactive_dashboards: "Interaktive Dashboards",
+    skill_bigdata_analysis: "Big Data-analyse",
+    skill_large_datasets_proc: "Store datasett-prosessering",
+    skill_data_cleaning: "Datarensing & Transformasjon",
+    skill_dist_data: "Distribuerte datastrukturer",
+    skill_stats_analysis: "Statistisk analyse",
+    skill_strat_it_mgmt: "Strategisk IT-ledelse",
+    skill_digital_trans: "Digital transformasjon",
+    skill_it_governance: "IT-Governance & Rammeverk",
+    skill_benefits_realization: "Gevinstrealisering",
+    skill_api_integrations: "API-integrasjoner (OpenAI / Claude / Gemini)",
+    skill_ai_workflow: "AI i utviklingsarbeidsflyt",
+    skill_ai_ethics: "AI-etikk",
+    skill_net_protocols: "Nettverksprotokoller (HTTP, DNS, DHCP)",
+    skill_routing_subnet: "Subnetting & Ruting",
+    skill_switch_config: "Switche-konfigurasjon",
+    skill_net_troubleshoot: "Nettverksfeilsøking & Wireshark",
+    skill_docker_container: "Docker & Containerisering",
+    skill_lowcode_dev: "Low-code apputvikling",
+    skill_automation: "Automatisering",
+    skill_fullstack_ai: "Fullstack AI-utvikling",
+    skill_agile_product: "Smidig produktutvikling (Agile)",
+    skill_user_reqs: "Brukertesting & Kravspesifikasjon",
+    skill_client_mgmt: "Kundesamarbeid",
     experience_eyebrow: "Erfaring",
     experience_title: "Pålitelig arbeidserfaring ved siden av studier",
     experience_period: "2022-nå",
@@ -280,7 +395,16 @@ const translations = {
     button_cv: "Open / Print CV",
     button_contact: "Contact me",
     hero_card_aria: "Profile photo and contact details",
-    availability_text: "Open to relevant roles in software, data, BI, DevOps, testing and IT support.",
+    availability_text: "Open to relevant positions office, hybrid or remote",
+    quick_stats_aria: "Key recruiter highlights",
+    stat_1_title: "Bachelor in IT (HiØ)",
+    stat_1_text: "180 ECTS · Software Eng. & BI",
+    stat_2_title: "Fullstack & Data/BI",
+    stat_2_text: "Python, TypeScript, SQL, Power BI, Docker",
+    stat_3_title: "Top Grades (A)",
+    stat_3_text: "Web Dev, Project Mgmt & Gen AI",
+    stat_4_title: "Østfold / Oslo / Remote",
+    stat_4_text: "Ready for immediate start",
     profile_eyebrow: "Profile",
     profile_title: "Practical IT profile with selected academic strengths",
     profile_text:
@@ -291,16 +415,14 @@ const translations = {
     personal_background_text:
       "Raised in Norway with a Polish background. Native-level proficiency in Norwegian and Polish, along with fluent written and spoken English, enables effective communication and relationship building. This multilingual foundation makes it natural for me to collaborate smoothly across cross-functional and international teams, bridging gaps between business and technical roles.",
     interests_eyebrow: "About me",
-    interests_title: "Creative work & personal interests",
+    interests_title: "Who am I outside of work?",
     rail_interests: "About me",
-    personal_creative_kicker: "Visual Communication",
-    personal_creative_title: "Video Editing, Content Creation & UX Presentation",
-    personal_creative_text:
-      "I have acquired solid experience with video editing, visual effects, and image editing using industry-standard tools like DaVinci Resolve, Adobe Premiere Pro, After Effects, and Photoshop. In IT projects, I actively apply these media skills to craft engaging video demonstrations, accessible documentation, and clear user interface layouts – ensuring complex technical concepts are easily understood by users and stakeholders.",
-    personal_discipline_kicker: "Work Methodology",
-    personal_discipline_title: "Structure, Focus & Continuous Self-Development",
-    personal_discipline_text:
-      "Through years of dedication to strength training and playing piano, I have developed a disciplined and structured approach to problem solving. Piano playing demands patience, fine detail accuracy, and step-by-step breakdown of complex arrangements – skills with direct transferability to software engineering and code debugging. Strength training instills self-discipline, perseverance, and a goal-oriented mindset for demanding projects.",
+    interests_text:
+      "Outside of tech and studies, I am someone who values staying active and keeping a good balance in life. In my spare time, I enjoy strength training — it gives me mental clarity, energy, and a solid daily routine that keeps me sharp. When it's time to unwind, I like playing video games, hanging out with friends, and discovering new things.",
+    skills_media_kicker: "Practical & Self-Taught Skills",
+    skills_media_title: "Video Editing, Visual Effects & Media Production",
+    skills_media_text:
+      "Beyond core IT subjects, I have independently acquired solid experience in video editing, visual effects, and image editing using professional tools like DaVinci Resolve, Adobe Premiere Pro, After Effects, and Photoshop. In tech projects, I actively apply these skills to craft engaging system video demos, user-friendly documentation, and polished visual interfaces.",
     contact_info_aria: "Contact information",
     linkedin_profile: "LinkedIn profile",
     education_eyebrow: "Education",
@@ -436,25 +558,133 @@ const translations = {
     tag_data_processing: "Data processing",
     tag_weather_data: "Weather data",
     tag_traffic_accidents: "Road accidents",
-    tag_large_datasets: "Large datasets",
-    tag_strength_training: "Strength training",
-    tag_piano: "Piano",
-    tag_discipline: "Self-discipline",
-    tag_continuous_learning: "Continuous learning",
-    tag_visual_comm: "Visual communication",
-    tag_ux_docs: "UX / Documentation",
+    tag_strength_training: "Strength Training & Focus",
+    tag_gaming: "Gaming",
+    tag_daily_routines: "Daily Routines",
+    tag_active_lifestyle: "Active Lifestyle",
+    tag_content_creation: "Content Creation",
+    tag_visual_presentation: "Visual Presentation",
     tag_problem_solving: "Structured problem solving",
-    skills_eyebrow: "Skills",
-    skills_title: "Technical and professional competence",
-    skills_programming: "Programming and web",
-    skills_data: "Data and BI",
-    skill_databases: "Databases",
-    skills_tools: "Development tools",
-    skills_other: "Other IT areas",
-    skill_it_strategy: "IT strategy",
-    skill_project_management: "Project management",
-    skill_digital_marketing: "Digital marketing",
-    skill_security: "Information security",
+    course_view_aria: "Course view mode",
+    view_cards: "Cards",
+    view_list: "Compact list",
+    skills_eyebrow: "Course Competence & Skills",
+    skills_title: "Courses at Østfold University College & Acquired Skills",
+    skills_intro:
+      "Overview of all completed courses in the bachelor degree at HiØ, spanning compulsory subjects, specialization, electives, and the bachelor thesis, with concrete technologies and skills acquired in each course.",
+    course_tabs_aria: "Filter course categories",
+    course_filter_all: "All courses",
+    course_filter_compulsory: "Compulsory",
+    course_filter_specialization: "Specialization: SE & BI",
+    course_filter_elective: "Electives",
+    course_filter_thesis: "Bachelor thesis",
+    course_search_placeholder: "Search for skill, technology or course...",
+    course_search_aria: "Search for skills or courses",
+    course_empty_text: "No courses matched your search.",
+    skills_learned_label: "Acquired skills:",
+    category_tag_compulsory: "Compulsory course",
+    category_tag_specialization: "Specialization",
+    category_tag_elective: "Elective",
+    category_tag_thesis: "Bachelor thesis",
+    meta_itf10511: "Autumn 2023 • 10 ECTS",
+    meta_itf14022: "Autumn 2023 • 10 ECTS",
+    meta_itf10319: "Spring 2024 • 10 ECTS",
+    meta_itf15019: "Spring 2024 • 10 ECTS",
+    meta_itm31019: "Autumn 2024 • 10 ECTS",
+    meta_itl22519: "Spring 2025 • 10 ECTS",
+    meta_itf31314: "Autumn 2025 • 10 ECTS",
+    meta_itf10219: "Autumn 2023 • 10 ECTS",
+    meta_itf10619: "Spring 2024 • 10 ECTS",
+    meta_itf20319: "Autumn 2024 • 10 ECTS",
+    meta_itl31019: "Spring 2025 • 10 ECTS",
+    meta_itl25019: "Autumn 2025 • 10 ECTS",
+    meta_itl28019: "Spring 2026 • 10 ECTS",
+    meta_itf31824: "Autumn 2024 • 10 ECTS",
+    meta_itf20219: "Spring 2025 • 10 ECTS",
+    meta_itl24524: "Autumn 2025 • 10 ECTS",
+    meta_itf32012: "Spring 2026 • 20 ECTS",
+    course_itf10511_title: "Web Development",
+    course_itf14022_title: "Intro to Digital Product Design",
+    course_itf10319_title: "Database Systems",
+    course_itf15019_title: "Intro to Information Security",
+    course_itm31019_title: "Digital Marketing",
+    course_itl22519_title: "Business Systems (ERP)",
+    course_itf31314_title: "Project Management",
+    course_itf10219_title: "Programming 1",
+    course_itf10619_title: "Programming 2",
+    course_itf20319_title: "Software Engineering & Testing",
+    course_itl31019_title: "Business Intelligence",
+    course_itl25019_title: "Big Data: Storage and Processing",
+    course_itl28019_title: "IT Strategy",
+    course_itf31824_title: "Introduction to Generative AI",
+    course_itf20219_title: "Computer Networks",
+    course_itl24524_title: "DevOps & Low-code Development",
+    course_itf32012_title: "Bachelor Thesis – CoachAI",
+    skill_responsive: "Responsive Design",
+    skill_wcag: "Web Standards (WCAG)",
+    skill_wireframing: "Wireframing & Prototyping",
+    skill_user_centered: "User-Centered Design",
+    skill_usability_testing: "Usability Testing",
+    skill_relational_db: "Relational Databases",
+    skill_er_modeling: "ER Modeling",
+    skill_normalization: "Normalization (1NF–3NF)",
+    skill_data_integrity: "Data Integrity",
+    skill_query_opt: "Query Optimization",
+    skill_security: "Information Security",
+    skill_threat_modeling: "Threat Modeling",
+    skill_crypto_auth: "Cryptography & Auth",
+    skill_network_security: "Network Security",
+    skill_risk_analysis: "Risk Analysis",
+    skill_seo: "Search Engine Optimization (SEO)",
+    skill_digital_strategy: "Digital Strategy",
+    skill_conversion_opt: "Conversion Optimization",
+    skill_content_marketing: "Content Marketing",
+    skill_kpi: "KPI & Web Analytics",
+    skill_erp: "ERP Systems",
+    skill_biz_processes: "Business Processes",
+    skill_value_chain: "Value Chain Analysis",
+    skill_sys_integration: "System Integration",
+    skill_bpmn: "BPMN Process Modeling",
+    skill_project_planning: "Project Planning",
+    skill_risk_mgmt: "Risk Management",
+    skill_budget_mgmt: "Budget & Resource Allocation",
+    skill_algo_ds: "Algorithms & Data Structures",
+    skill_struct_prog: "Structured Programming",
+    skill_problem_solving: "Problem Solving",
+    skill_debugging: "Troubleshooting & Debugging",
+    skill_oop: "Object-Oriented Programming (OOP)",
+    skill_classes_poly: "Classes, Inheritance & Polymorphism",
+    skill_modular_code: "Modular Architecture",
+    skill_file_io: "File I/O & Exceptions",
+    skill_unit_testing: "Unit Testing & TDD",
+    skill_refactoring: "Code Quality & Refactoring",
+    skill_data_warehouse: "Data Warehousing",
+    skill_star_schema: "Dimensional Modeling (Star Schema)",
+    skill_dax: "DAX Calculations",
+    skill_interactive_dashboards: "Interactive Dashboards",
+    skill_bigdata_analysis: "Big Data Analysis",
+    skill_large_datasets_proc: "Large Dataset Processing",
+    skill_data_cleaning: "Data Cleaning & Transformation",
+    skill_dist_data: "Distributed Data Structures",
+    skill_stats_analysis: "Statistical Analysis",
+    skill_strat_it_mgmt: "Strategic IT Management",
+    skill_digital_trans: "Digital Transformation",
+    skill_it_governance: "IT Governance & Frameworks",
+    skill_benefits_realization: "Benefits Realization",
+    skill_api_integrations: "API Integrations (OpenAI / Claude / Gemini)",
+    skill_ai_workflow: "AI in Dev Workflows",
+    skill_ai_ethics: "AI Ethics",
+    skill_net_protocols: "Network Protocols (HTTP, DNS, DHCP)",
+    skill_routing_subnet: "Subnetting & Routing",
+    skill_switch_config: "Switch Configuration",
+    skill_net_troubleshoot: "Network Troubleshooting & Wireshark",
+    skill_docker_container: "Docker & Containerization",
+    skill_lowcode_dev: "Low-code App Development",
+    skill_automation: "Automation",
+    skill_fullstack_ai: "Fullstack AI Development",
+    skill_agile_product: "Agile Product Delivery",
+    skill_user_reqs: "Usability Testing & Requirements",
+    skill_client_mgmt: "Client Collaboration",
     experience_eyebrow: "Experience",
     experience_title: "Reliable work experience beside studies",
     experience_period: "2022-present",
@@ -528,7 +758,16 @@ const translations = {
     button_cv: "Otwórz / Drukuj CV",
     button_contact: "Kontakt",
     hero_card_aria: "Zdjęcie profilowe i dane kontaktowe",
-    availability_text: "Otwarty na odpowiednie role w software, danych, BI, DevOps, testowaniu i wsparciu IT.",
+    availability_text: "Otwarty na odpowiednie stanowiska stacjonarnie, hybrydowo lub zdalnie",
+    quick_stats_aria: "Kluczowe informacje dla rekruterów",
+    stat_1_title: "Licencjat IT (HiØ)",
+    stat_1_text: "180 ECTS · Software Eng. & BI",
+    stat_2_title: "Fullstack & Data/BI",
+    stat_2_text: "Python, TypeScript, SQL, Power BI, Docker",
+    stat_3_title: "Najwyższe oceny (A)",
+    stat_3_text: "Web Dev, Zarządzanie projektami & AI",
+    stat_4_title: "Østfold / Oslo / Zdalnie",
+    stat_4_text: "Gotowy do szybkiego startu",
     profile_eyebrow: "Profil",
     profile_title: "Praktyczny profil IT z wybranymi mocnymi obszarami",
     profile_text:
@@ -539,16 +778,14 @@ const translations = {
     personal_background_text:
       "Wychowany w Norwegii z polskimi korzeniami. Biegłość na poziomie ojczystym w języku norweskim i polskim oraz płynny angielski w mowie i piśmie pozwalają mi na skuteczną komunikację i budowanie relacji. Ta wielojęzyczność pozwala mi na swobodną współpracę w zespołach interdyscyplinarnych i międzynarodowych oraz łączenie perspektywy biznesowej i technicznej.",
     interests_eyebrow: "O mnie",
-    interests_title: "Twórczość & zainteresowania",
+    interests_title: "Kim jestem poza pracą?",
     rail_interests: "O mnie",
-    personal_creative_kicker: "Komunikacja wizualna",
-    personal_creative_title: "Montaż wideo, tworzenie treści i prezentacja UX",
-    personal_creative_text:
-      "Posiadam solidne doświadczenie w edycji wideo, efektach wizualnych i obróbce graficznej w profesjonalnych programach takich jak DaVinci Resolve, Adobe Premiere Pro, After Effects i Photoshop. W projektach IT wykorzystuję te umiejętności do tworzenia angażujących prezentacji wideo, przejrzystej dokumentacji i estetycznych interfejsów – ułatwiając zrozumienie złożonych rozwiązań technicznych.",
-    personal_discipline_kicker: "Metodyka pracy",
-    personal_discipline_title: "Struktura, skupienie i ciągły rozwój osobisty",
-    personal_discipline_text:
-      "Dzięki wieloletniemu zaangażowaniu w trening siłowy i grę na pianinie wypracowałem ustrukturyzowane i zdyscyplinowane podejście do rozwiązywania problemów. Gra na pianinie wymaga cierpliwości, dbałości o detale i krokowej analizy złożonych utworów – co przekłada się bezpośrednio na programowanie i debugowanie kodu. Trening siłowy buduje konsekwencję i nastawienie na cel.",
+    interests_text:
+      "Poza studiami i technologią jestem osobą, która stawia na aktywność i dobrą równowagę w życiu. W wolnym czasie regularnie trenuję na siłowni – daje mi to czysty umysł, energię i solidną codzienną rutynę, która pomaga zachować świeżość myślenia. Kiedy chcę całkowicie odpocząć, lubię pograć w gry komputerowe, spędzić czas ze znajomymi i odkrywać nowe rzeczy.",
+    skills_media_kicker: "Praktyczne umiejętności samouka",
+    skills_media_title: "Montaż wideo, efekty wizualne i produkcja multimediów",
+    skills_media_text:
+      "Poza wiedzą akademicką IT, samodzielnie zdobyłem solidne doświadczenie w montażu wideo, efektach wizualnych i obróbce graficznej w profesjonalnych programach takich jak DaVinci Resolve, Adobe Premiere Pro, After Effects oraz Photoshop. W projektach IT wykorzystuję te umiejętności do tworzenia demonstracji wideo systemów, przejrzystej dokumentacji i estetycznych interfejsów.",
     contact_info_aria: "Informacje kontaktowe",
     linkedin_profile: "Profil LinkedIn",
     education_eyebrow: "Edukacja",
@@ -684,25 +921,133 @@ const translations = {
     tag_data_processing: "Przetwarzanie danych",
     tag_weather_data: "Dane pogodowe",
     tag_traffic_accidents: "Wypadki drogowe",
-    tag_large_datasets: "Duże zbiory danych",
-    tag_strength_training: "Trening siłowy",
-    tag_piano: "Gra na pianinie",
-    tag_discipline: "Samodyscyplina",
-    tag_continuous_learning: "Ciągły rozwój",
-    tag_visual_comm: "Komunikacja wizualna",
-    tag_ux_docs: "UX / Dokumentacja",
+    tag_strength_training: "Trening siłowy & Czysty umysł",
+    tag_gaming: "Gaming & Gry",
+    tag_daily_routines: "Codzienna rutyna",
+    tag_active_lifestyle: "Aktywny styl życia",
+    tag_content_creation: "Tworzenie treści",
+    tag_visual_presentation: "Prezentacja wizualna",
     tag_problem_solving: "Ustrukturyzowane rozwiązywanie problemów",
-    skills_eyebrow: "Umiejętności",
-    skills_title: "Kompetencje techniczne i profesjonalne",
-    skills_programming: "Programowanie i web",
-    skills_data: "Dane i BI",
-    skill_databases: "Bazy danych",
-    skills_tools: "Narzędzia developerskie",
-    skills_other: "Inne obszary IT",
-    skill_it_strategy: "Strategia IT",
-    skill_project_management: "Zarządzanie projektami",
-    skill_digital_marketing: "Marketing cyfrowy",
+    course_view_aria: "Tryb widoku przedmiotów",
+    view_cards: "Karty",
+    view_list: "Kompaktowa lista",
+    skills_eyebrow: "Kompetencje przedmiotowe & Umiejętności",
+    skills_title: "Przedmioty w Høgskolen i Østfold & Zdobyte Umiejętności",
+    skills_intro:
+      "Przegląd wszystkich zrealizowanych przedmiotów na studiach licencjackich w HiØ, z podziałem na przedmioty obowiązkowe, specjalizacyjne, obieralne i pracę licencjacką, wraz z konkretnymi technologiami i umiejętnościami zdobytymi w każdym przedmiocie.",
+    course_tabs_aria: "Filtruj kategorie przedmiotów",
+    course_filter_all: "Wszystkie przedmioty",
+    course_filter_compulsory: "Obowiązkowe",
+    course_filter_specialization: "Specjalizacja: SE & BI",
+    course_filter_elective: "Obieralne",
+    course_filter_thesis: "Praca licencjacka",
+    course_search_placeholder: "Szukaj umiejętności, technologii lub przedmiotu...",
+    course_search_aria: "Szukaj umiejętności lub przedmiotów",
+    course_empty_text: "Brak przedmiotów pasujących do Twojego wyszukiwania.",
+    skills_learned_label: "Zdobyte umiejętności:",
+    category_tag_compulsory: "Przedmiot obowiązkowy",
+    category_tag_specialization: "Specjalizacja",
+    category_tag_elective: "Przedmiot obieralny",
+    category_tag_thesis: "Praca licencjacka",
+    meta_itf10511: "Jesień 2023 • 10 ECTS",
+    meta_itf14022: "Jesień 2023 • 10 ECTS",
+    meta_itf10319: "Wiosna 2024 • 10 ECTS",
+    meta_itf15019: "Wiosna 2024 • 10 ECTS",
+    meta_itm31019: "Jesień 2024 • 10 ECTS",
+    meta_itl22519: "Wiosna 2025 • 10 ECTS",
+    meta_itf31314: "Jesień 2025 • 10 ECTS",
+    meta_itf10219: "Jesień 2023 • 10 ECTS",
+    meta_itf10619: "Wiosna 2024 • 10 ECTS",
+    meta_itf20319: "Jesień 2024 • 10 ECTS",
+    meta_itl31019: "Wiosna 2025 • 10 ECTS",
+    meta_itl25019: "Jesień 2025 • 10 ECTS",
+    meta_itl28019: "Wiosna 2026 • 10 ECTS",
+    meta_itf31824: "Jesień 2024 • 10 ECTS",
+    meta_itf20219: "Wiosna 2025 • 10 ECTS",
+    meta_itl24524: "Jesień 2025 • 10 ECTS",
+    meta_itf32012: "Wiosna 2026 • 20 ECTS",
+    course_itf10511_title: "Tworzenie stron WWW",
+    course_itf14022_title: "Projektowanie produktów cyfrowych",
+    course_itf10319_title: "Systemy baz danych",
+    course_itf15019_title: "Wprowadzenie do cyberbezpieczeństwa",
+    course_itm31019_title: "Marketing cyfrowy",
+    course_itl22519_title: "Systemy biznesowe (ERP)",
+    course_itf31314_title: "Zarządzanie projektami",
+    course_itf10219_title: "Programowanie 1",
+    course_itf10619_title: "Programowanie 2",
+    course_itf20319_title: "Inżynieria oprogramowania i testowanie",
+    course_itl31019_title: "Business intelligence",
+    course_itl25019_title: "Big Data: przechowywanie i przetwarzanie",
+    course_itl28019_title: "Strategia IT",
+    course_itf31824_title: "Wprowadzenie do Generatywnej AI",
+    course_itf20219_title: "Sieci komputerowe",
+    course_itl24524_title: "DevOps i rozwój Low-code",
+    course_itf32012_title: "Praca licencjacka – CoachAI",
+    skill_responsive: "Responsywny design",
+    skill_wcag: "Standardy webowe (WCAG)",
+    skill_wireframing: "Wireframing & Prototyping",
+    skill_user_centered: "Projektowanie user-centered",
+    skill_usability_testing: "Testy użyteczności",
+    skill_relational_db: "Relacyjne bazy danych",
+    skill_er_modeling: "Modelowanie ER",
+    skill_normalization: "Normalizacja (1NF–3NF)",
+    skill_data_integrity: "Integralność danych",
+    skill_query_opt: "Optymalizacja zapytań",
     skill_security: "Bezpieczeństwo informacji",
+    skill_threat_modeling: "Modelowanie zagrożeń",
+    skill_crypto_auth: "Kryptografia i uwierzytelnianie",
+    skill_network_security: "Bezpieczeństwo sieci",
+    skill_risk_analysis: "Analiza ryzyka",
+    skill_seo: "Pozycjonowanie (SEO)",
+    skill_digital_strategy: "Strategia cyfrowa",
+    skill_conversion_opt: "Optymalizacja konwersji",
+    skill_content_marketing: "Marketing treści",
+    skill_kpi: "Analityka KPI i stron WWW",
+    skill_erp: "Systemy ERP",
+    skill_biz_processes: "Procesy biznesowe",
+    skill_value_chain: "Analiza łańcucha wartości",
+    skill_sys_integration: "Integracja systemów",
+    skill_bpmn: "Modelowanie procesów BPMN",
+    skill_project_planning: "Planowanie projektów",
+    skill_risk_mgmt: "Zarządzanie ryzykiem",
+    skill_budget_mgmt: "Budżet i alokacja zasobów",
+    skill_algo_ds: "Algorytmy i struktury danych",
+    skill_struct_prog: "Programowanie strukturalne",
+    skill_problem_solving: "Rozwiązywanie problemów",
+    skill_debugging: "Diagnostyka i debugowanie",
+    skill_oop: "Programowanie obiektowe (OOP)",
+    skill_classes_poly: "Klasy, dziedziczenie i polimorfizm",
+    skill_modular_code: "Architektura modułowa",
+    skill_file_io: "Obsługa plików i wyjątków",
+    skill_unit_testing: "Testy jednostkowe i TDD",
+    skill_refactoring: "Jakość kodu i refaktoryzacja",
+    skill_data_warehouse: "Hurtownie danych",
+    skill_star_schema: "Modelowanie wymiarowe (Star Schema)",
+    skill_dax: "Kalkulacje DAX",
+    skill_interactive_dashboards: "Interaktywne panele / dashboardy",
+    skill_bigdata_analysis: "Analiza Big Data",
+    skill_large_datasets_proc: "Przetwarzanie dużych zbiorów danych",
+    skill_data_cleaning: "Czyszczenie i transformacja danych",
+    skill_dist_data: "Rozproszone struktury danych",
+    skill_stats_analysis: "Analiza statystyczna",
+    skill_strat_it_mgmt: "Strategiczne zarządzanie IT",
+    skill_digital_trans: "Transformacja cyfrowa",
+    skill_it_governance: "IT Governance i standardy",
+    skill_benefits_realization: "Realizacja korzyści biznesowych",
+    skill_api_integrations: "Integracje API (OpenAI / Claude / Gemini)",
+    skill_ai_workflow: "AI w środowisku deweloperskim",
+    skill_ai_ethics: "Etyka sztucznej inteligencji",
+    skill_net_protocols: "Protokoły sieciowe (HTTP, DNS, DHCP)",
+    skill_routing_subnet: "Podsieci i routing",
+    skill_switch_config: "Konfiguracja przełączników",
+    skill_net_troubleshoot: "Diagnostyka sieci i Wireshark",
+    skill_docker_container: "Docker i konteneryzacja",
+    skill_lowcode_dev: "Tworzenie aplikacji Low-code",
+    skill_automation: "Automatyzacja",
+    skill_fullstack_ai: "Fullstack AI Development",
+    skill_agile_product: "Zwinny rozwój produktu (Agile)",
+    skill_user_reqs: "Testy z użytkownikami i specyfikacja",
+    skill_client_mgmt: "Współpraca z klientem",
     experience_eyebrow: "Doświadczenie",
     experience_title: "Rzetelne doświadczenie zawodowe obok studiów",
     experience_period: "2022-obecnie",
@@ -800,6 +1145,7 @@ const applyLanguage = (language) => {
 
   localStorage.setItem(languageStorageKey, currentLanguage);
   updateNavToggleLabel();
+  if (typeof filterCourses === "function") filterCourses();
 };
 
 const closeMobileNav = () => {
@@ -929,6 +1275,129 @@ projectTabs.forEach((tab) => {
   });
 });
 
+// Course Category Filtering and Skill Search Logic
+const courseTabs = document.querySelectorAll("[data-course-filter]");
+const courseCards = document.querySelectorAll(".course-card");
+const courseSearchInput = document.getElementById("course-skill-search");
+const courseSearchClear = document.getElementById("course-search-clear");
+const courseEmptyState = document.getElementById("course-empty-state");
+
+let activeCourseFilter = "all";
+let currentSearchQuery = "";
+
+const filterCourses = () => {
+  const query = currentSearchQuery.trim().toLowerCase();
+  let visibleCount = 0;
+
+  courseCards.forEach((card) => {
+    const category = card.dataset.courseCategory;
+    const categoryMatch = activeCourseFilter === "all" || category === activeCourseFilter;
+
+    let searchMatch = true;
+    if (query) {
+      const textContent = card.textContent.toLowerCase();
+      const code = (card.dataset.courseCode || "").toLowerCase();
+      searchMatch = textContent.includes(query) || code.includes(query);
+
+      // Highlight matching chips
+      const chips = card.querySelectorAll(".chip-list span");
+      chips.forEach((chip) => {
+        const isMatch = chip.textContent.toLowerCase().includes(query);
+        chip.classList.toggle("chip-highlight", isMatch && query.length > 1);
+      });
+    } else {
+      const chips = card.querySelectorAll(".chip-list span");
+      chips.forEach((chip) => chip.classList.remove("chip-highlight"));
+    }
+
+    const shouldShow = categoryMatch && searchMatch;
+
+    if (shouldShow) {
+      visibleCount++;
+      card.hidden = false;
+      card.classList.add("is-visible");
+      requestAnimationFrame(() => card.classList.remove("is-hiding"));
+    } else {
+      card.classList.add("is-hiding");
+      window.setTimeout(() => {
+        if (card.classList.contains("is-hiding")) card.hidden = true;
+      }, 180);
+    }
+  });
+
+  if (courseEmptyState) {
+    courseEmptyState.hidden = visibleCount > 0;
+  }
+};
+
+if (courseTabs.length) {
+  courseTabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      activeCourseFilter = tab.dataset.courseFilter;
+
+      courseTabs.forEach((btn) => {
+        const isActive = btn === tab;
+        btn.classList.toggle("is-active", isActive);
+        btn.setAttribute("aria-pressed", String(isActive));
+      });
+
+      filterCourses();
+    });
+  });
+}
+
+if (courseSearchInput) {
+  courseSearchInput.addEventListener("input", () => {
+    currentSearchQuery = courseSearchInput.value;
+    if (courseSearchClear) {
+      courseSearchClear.hidden = !currentSearchQuery;
+    }
+    filterCourses();
+  });
+}
+
+if (courseSearchClear) {
+  courseSearchClear.addEventListener("click", () => {
+    courseSearchInput.value = "";
+    currentSearchQuery = "";
+    courseSearchClear.hidden = true;
+    courseSearchInput.focus();
+    filterCourses();
+  });
+}
+
+const courseViewBtns = document.querySelectorAll(".course-view-btn");
+const courseGridEl = document.querySelector("[data-course-grid]");
+
+if (courseViewBtns.length && courseGridEl) {
+  courseViewBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const mode = btn.dataset.view;
+      courseViewBtns.forEach((b) => {
+        const isActive = b === btn;
+        b.classList.toggle("is-active", isActive);
+        b.setAttribute("aria-pressed", String(isActive));
+      });
+      if (mode === "list") {
+        courseGridEl.classList.add("is-list-view");
+      } else {
+        courseGridEl.classList.remove("is-list-view");
+      }
+      try {
+        localStorage.setItem("course_view_mode", mode);
+      } catch (e) {}
+    });
+  });
+
+  try {
+    const savedMode = localStorage.getItem("course_view_mode");
+    if (savedMode === "list") {
+      const listBtn = document.querySelector('.course-view-btn[data-view="list"]');
+      if (listBtn) listBtn.click();
+    }
+  } catch (e) {}
+}
+
 if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   document.body.classList.add("motion-ready");
 }
@@ -973,13 +1442,18 @@ const translateBdModalHeaders = () => {
   if (currentLanguage === "en") {
     if (title) title.textContent = "Big Data: Weather & Traffic Accidents in USA";
     if (subtitle) subtitle.textContent = "Analysis results and query codebase (2016–2022)";
-    if (btnResults) btnResults.textContent = "📊 Results";
-    if (btnCode) btnCode.textContent = "💻 Codebase";
+    if (btnResults) btnResults.textContent = "Results";
+    if (btnCode) btnCode.textContent = "Codebase";
   } else if (currentLanguage === "pl") {
     if (title) title.textContent = "Big Data: Pogoda a Wypadki Drogowe w USA";
     if (subtitle) subtitle.textContent = "Wyniki analizy i kod źródłowy (2016–2022)";
-    if (btnResults) btnResults.textContent = "📊 Wyniki";
-    if (btnCode) btnCode.textContent = "💻 Kod źródłowy";
+    if (btnResults) btnResults.textContent = "Wyniki";
+    if (btnCode) btnCode.textContent = "Kod źródłowy";
+  } else {
+    if (title) title.textContent = "Big Data: Værforhold & Trafikkulykker i USA";
+    if (subtitle) subtitle.textContent = "Analyseresultater og kildekode (2016–2022)";
+    if (btnResults) btnResults.textContent = "Resultater";
+    if (btnCode) btnCode.textContent = "Kildekode";
   }
 };
 
@@ -1010,9 +1484,9 @@ const drawBdModalCharts = () => {
     new Chart(riskCtx, {
       type: "bar",
       data: {
-        labels: currentLanguage === "en" ? ["Clear", "Cloudy", "Fog", "Snow", "Rain"] : 
-                currentLanguage === "pl" ? ["Jasno", "Pochmurno", "Mgła", "Śnieg", "Deszcz"] :
-                ["Klart", "Skyet", "Tåke", "Snø", "Regn"],
+        labels: currentLanguage === "en" ? ["Clear", "Cloudy", "Fog", "Snow", "Rain"] :
+          currentLanguage === "pl" ? ["Jasno", "Pochmurno", "Mgła", "Śnieg", "Deszcz"] :
+            ["Klart", "Skyet", "Tåke", "Snø", "Regn"],
         datasets: [{
           data: [3.96, 4.00, 10.00, 12.00, 20.50],
           backgroundColor: [
@@ -1059,11 +1533,11 @@ const drawBdModalCharts = () => {
         maintainAspectRatio: false,
         scales: {
           x: { grid: { display: false }, ticks: { color: "#94a3b8", font: { size: 9 } } },
-          y: { 
-            min: 2.0, 
-            max: 2.6, 
-            grid: { color: "rgba(255,255,255,0.05)" }, 
-            ticks: { color: "#94a3b8", font: { size: 9 } } 
+          y: {
+            min: 2.0,
+            max: 2.6,
+            grid: { color: "rgba(255,255,255,0.05)" },
+            ticks: { color: "#94a3b8", font: { size: 9 } }
           }
         },
         plugins: {
@@ -1223,8 +1697,8 @@ const renderBigDataDashboard = (container) => {
     
     <div class="bd-body">
       <div class="bd-tabs">
-        <button class="bd-tab-btn is-active" id="btn-tab-results" onclick="switchBdTab('results')">📊 Resultater</button>
-        <button class="bd-tab-btn" id="btn-tab-code" onclick="switchBdTab('code')">💻 Kildekode</button>
+        <button class="bd-tab-btn is-active" id="btn-tab-results" onclick="switchBdTab('results')">Resultater</button>
+        <button class="bd-tab-btn" id="btn-tab-code" onclick="switchBdTab('code')">Kildekode</button>
       </div>
       
       <div id="bd-tab-content-results" class="bd-tab-content">
@@ -1594,7 +2068,7 @@ const drawParagraphChart = (canvasId, headers, rows) => {
         scales: { x: { stacked: true }, y: { stacked: true } }
       }
     });
-  } 
+  }
   else if (headers.includes("severity") && headers.includes("event_count") && headers.includes("month")) {
     const months = [...new Set(rows.map(d => d.month))].sort();
     const severities = [...new Set(rows.map(d => d.severity))];
@@ -1629,7 +2103,7 @@ const drawParagraphChart = (canvasId, headers, rows) => {
     });
   }
   else if (headers.includes("weather_bucket") && headers.includes("climate_adjusted_risk")) {
-    const sorted = [...rows].sort((a,b) => b.climate_adjusted_risk - a.climate_adjusted_risk);
+    const sorted = [...rows].sort((a, b) => b.climate_adjusted_risk - a.climate_adjusted_risk);
     new Chart(ctx, {
       type: 'bar',
       data: {
@@ -1649,7 +2123,7 @@ const drawParagraphChart = (canvasId, headers, rows) => {
     });
   }
   else if (headers.includes("Month") && (headers.includes("average severity") || headers.includes("average_severity"))) {
-    const sorted = [...rows].sort((a,b) => a.Month.localeCompare(b.Month));
+    const sorted = [...rows].sort((a, b) => a.Month.localeCompare(b.Month));
     const valKey = headers.includes("average severity") ? "average severity" : "average_severity";
     new Chart(ctx, {
       type: 'line',
@@ -1671,7 +2145,7 @@ const drawParagraphChart = (canvasId, headers, rows) => {
     });
   }
   else if (headers.includes("State") && headers.includes("Accidents_per_Million_VMT")) {
-    const top15 = [...rows].sort((a,b) => b.Accidents_per_Million_VMT - a.Accidents_per_Million_VMT).slice(0, 15);
+    const top15 = [...rows].sort((a, b) => b.Accidents_per_Million_VMT - a.Accidents_per_Million_VMT).slice(0, 15);
     new Chart(ctx, {
       type: 'bar',
       data: {
@@ -1698,8 +2172,8 @@ window.toggleZpChart = (chartWrapId, tableId, button, canvasId, headersStr, rows
   if (chartWrap.classList.contains("hidden")) {
     chartWrap.classList.remove("hidden");
     table.classList.add("hidden");
-    button.innerHTML = "🗂️ Vis Tabell";
-    
+    button.textContent = "Vis tabell";
+
     const canvas = document.getElementById(canvasId);
     if (canvas && !canvas.classList.contains("rendered")) {
       try {
@@ -1714,7 +2188,7 @@ window.toggleZpChart = (chartWrapId, tableId, button, canvasId, headersStr, rows
   } else {
     chartWrap.classList.add("hidden");
     table.classList.remove("hidden");
-    button.innerHTML = "📊 Vis Graf";
+    button.textContent = "Vis graf";
   }
 };
 
@@ -1999,7 +2473,7 @@ const renderNotebookHTML = (container, notebook, notebookName) => {
     paraCard.className = "zp-paragraph";
     const isFinished = p.status === "FINISHED";
     const statusClass = isFinished ? "finished" : (p.status === "RUNNING" ? "running" : "");
-    
+
     let title = p.title || "";
     if (!title && interpreter === "markdown") {
       const headingMatch = code.match(/^#+\s+(.+)$/m);
@@ -2049,7 +2523,7 @@ const renderNotebookHTML = (container, notebook, notebookName) => {
             if (hasChart) {
               const headersStr = encodeURIComponent(JSON.stringify(parsed.headers));
               const rowsStr = encodeURIComponent(JSON.stringify(parsed.rows));
-              chartToggleBtn = `<button class="zp-chart-btn" onclick="toggleZpChart('${chartWrapperId}', '${tableId}', this, '${chartCanvasId}', '${headersStr}', '${rowsStr}')">📊 Vis Graf</button>`;
+              chartToggleBtn = `<button class="zp-chart-btn" onclick="toggleZpChart('${chartWrapperId}', '${tableId}', this, '${chartCanvasId}', '${headersStr}', '${rowsStr}')">Vis graf</button>`;
               chartViewHtml = `
                 <div class="zp-chart-wrapper hidden" id="${chartWrapperId}">
                   <canvas id="${chartCanvasId}"></canvas>
@@ -2068,12 +2542,12 @@ const renderNotebookHTML = (container, notebook, notebookName) => {
                     ${parsed.rows.map(row => `
                       <tr>
                         ${parsed.headers.map(h => {
-                          let val = row[h];
-                          if (typeof val === 'number' && !Number.isInteger(val)) {
-                            val = val.toFixed(4);
-                          }
-                          return `<td>${val}</td>`;
-                        }).join("")}
+              let val = row[h];
+              if (typeof val === 'number' && !Number.isInteger(val)) {
+                val = val.toFixed(4);
+              }
+              return `<td>${val}</td>`;
+            }).join("")}
                       </tr>
                     `).join("")}
                   </tbody>
@@ -2144,10 +2618,10 @@ const renderZeppelinNotebook = async (container, notebookName) => {
     const res = await fetch(filename);
     if (!res.ok) throw new Error("Kunne ikke laste filen");
     const notebook = await res.json();
-    
+
     // Automatically cache it locally for future offline usage
     localStorage.setItem(`zp_notebook_${notebookName}`, JSON.stringify(notebook));
-    
+
     renderNotebookHTML(container, notebook, notebookName);
   } catch (err) {
     container.innerHTML = `
@@ -2376,9 +2850,9 @@ const drawBISlide = () => {
             <div class="summary-highlight-box red-accent">
               <div class="highlight-title">${currentLanguage === 'en' ? 'PRIMARY DRIVER OF REVENUE DECLINE' : currentLanguage === 'pl' ? 'GŁÓWNY CZYNNIK SPADKU PRZYCHODÓW' : 'HOVEDÅRSAK TIL OMSETNINGSFALL'}</div>
               <div class="highlight-body">
-                ${currentLanguage === 'en' ? 'Sales of <strong>Laptops</strong> dropped from 1250 units in 2023 to 817 units in 2024. This represents a <strong>35% volume decline</strong>, accounting for <strong>over 7 million NOK</strong> in lost value, which is <strong>54% of Kompletts total revenue loss</strong>.' : 
-                  currentLanguage === 'pl' ? 'Sprzedaż <strong>Laptopów</strong> spadła z 1250 sztuk w 2023 r. do 817 sztuk w 2024 r. Stanowi to <strong>spadek wolumenu o 35%</strong> i stratę <strong>ponad 7 milionów NOK</strong> wartości, co odpowiada za <strong>54% całkowitego spadku przychodów Komplett</strong>.' : 
-                  'Salget av <strong>Laptops (bærbare datamaskiner)</strong> falt fra 1250 enheter i 2023 til 817 enheter i 2024. Dette utgjorde et fall på <strong>35% i volum</strong> og <strong>over 7 millioner NOK</strong> i verdi, noe som representerer <strong>54% av Kompletts totale omsetningsnedgang</strong>.'}
+                ${currentLanguage === 'en' ? 'Sales of <strong>Laptops</strong> dropped from 1250 units in 2023 to 817 units in 2024. This represents a <strong>35% volume decline</strong>, accounting for <strong>over 7 million NOK</strong> in lost value, which is <strong>54% of Kompletts total revenue loss</strong>.' :
+          currentLanguage === 'pl' ? 'Sprzedaż <strong>Laptopów</strong> spadła z 1250 sztuk w 2023 r. do 817 sztuk w 2024 r. Stanowi to <strong>spadek wolumenu o 35%</strong> i stratę <strong>ponad 7 milionów NOK</strong> wartości, co odpowiada za <strong>54% całkowitego spadku przychodów Komplett</strong>.' :
+            'Salget av <strong>Laptops (bærbare datamaskiner)</strong> falt fra 1250 enheter i 2023 til 817 enheter i 2024. Dette utgjorde et fall på <strong>35% i volum</strong> og <strong>over 7 millioner NOK</strong> i verdi, noe som representerer <strong>54% av Kompletts totale omsetningsnedgang</strong>.'}
               </div>
             </div>
           </div>
@@ -2900,9 +3374,9 @@ const drawITStrategySlide = () => {
             <div class="it-score-conclusion-banner">
               <strong>${currentLanguage === 'en' ? 'Overall Maturity Rating:' : currentLanguage === 'pl' ? 'Ogólny poziom dojrzałości:' : 'Samlet modenhet:'} 2.4 / 4.0 (Functional)</strong>
               <p style="margin:4px 0 0 0; font-size:0.72rem; color:#475569;">
-                ${currentLanguage === 'en' ? 'HiØ has a solid infrastructure and management framework, but suffers from isolated data silos (score 2.0) and lacks a unified enterprise data strategy.' : 
-                  currentLanguage === 'pl' ? 'HiØ posiada solidną infrastrukturę i zarządzanie, lecz cierpi na silosowość danych (wynik 2.0) oraz brak zintegrowanej strategii zarządzania informacją.' : 
-                  'HiØ har en solid teknisk grunnmur og ledelsesstyring, men er svak på data (score 2.0) grunnet datasiloer og manglende helhetlig informasjonsforvaltning.'}
+                ${currentLanguage === 'en' ? 'HiØ has a solid infrastructure and management framework, but suffers from isolated data silos (score 2.0) and lacks a unified enterprise data strategy.' :
+          currentLanguage === 'pl' ? 'HiØ posiada solidną infrastrukturę i zarządzanie, lecz cierpi na silosowość danych (wynik 2.0) oraz brak zintegrowanej strategii zarządzania informacją.' :
+            'HiØ har en solid teknisk grunnmur og ledelsesstyring, men er svak på data (score 2.0) grunnet datasiloer og manglende helhetlig informasjonsforvaltning.'}
               </p>
             </div>
           </div>
@@ -2945,8 +3419,8 @@ const drawITStrategySlide = () => {
               <strong>${currentLanguage === 'en' ? 'Main Recommendation:' : currentLanguage === 'pl' ? 'Główna Rekomendacja:' : 'Hovedanbefaling:'}</strong>
               <p style="margin:4px 0 0 0; font-size:0.72rem; color:#1e293b; line-height:1.4;">
                 ${currentLanguage === 'en' ? 'HiØ should shift from viewing IT as an isolated support department to establishing digital leadership in top management, developing an enterprise data governance model, and focusing on value realization.' :
-                  currentLanguage === 'pl' ? 'HiØ powinno przejść od traktowania IT jako odizolowanego działu wsparcia do ustanowienia przywództwa cyfrowego w zarządzie, budowy architektury danych i skupienia się na tworzeniu wartości.' :
-                  'HiØ bør gå fra å behandle IT som en isolert støtteavdeling til å forankre digitalt lederskap i toppledelsen, etablere helhetlig informasjonsforvaltning og fokusere på strategisk verdirealisering.'}
+          currentLanguage === 'pl' ? 'HiØ powinno przejść od traktowania IT jako odizolowanego działu wsparcia do ustanowienia przywództwa cyfrowego w zarządzie, budowy architektury danych i skupienia się na tworzeniu wartości.' :
+            'HiØ bør gå fra å behandle IT som en isolert støtteavdeling til å forankre digitalt lederskap i toppledelsen, etablere helhetlig informasjonsforvaltning og fokusere på strategisk verdirealisering.'}
               </p>
             </div>
           </div>
@@ -3708,22 +4182,22 @@ const drawDevOpsSlide = () => {
             
             <div class="actions-pipeline">
               <div class="pipeline-node active">
-                <div class="pn-icon">⚙</div>
+                <div class="pn-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg></div>
                 <div class="pn-label">Checkout Code</div>
               </div>
               <div class="pipeline-connector active">➔</div>
               <div class="pipeline-node active">
-                <div class="pn-icon">🔨</div>
+                <div class="pn-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg></div>
                 <div class="pn-label">Build &amp; Export</div>
               </div>
               <div class="pipeline-connector active">➔</div>
               <div class="pipeline-node active">
-                <div class="pn-icon">🧪</div>
+                <div class="pn-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg></div>
                 <div class="pn-label">Run Tests</div>
               </div>
               <div class="pipeline-connector active">➔</div>
               <div class="pipeline-node release">
-                <div class="pn-icon">🚀</div>
+                <div class="pn-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg></div>
                 <div class="pn-label">Deploy to Prod</div>
               </div>
             </div>
@@ -3947,6 +4421,18 @@ window.renderDevOpsCarousel = (container) => {
   container.innerHTML = `<div id="devops-carousel-container" style="width:100%;"></div>`;
   drawDevOpsSlide();
 };
+
+// Keyboard shortcut '/' to search course skills
+window.addEventListener("keydown", (e) => {
+  if (e.key === "/" && !["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement?.tagName)) {
+    const searchInput = document.getElementById("course-skill-search");
+    if (searchInput) {
+      e.preventDefault();
+      searchInput.scrollIntoView({ behavior: "smooth", block: "center" });
+      searchInput.focus();
+    }
+  }
+});
 
 applyLanguage(localStorage.getItem(languageStorageKey) || "no");
 updateScrollState();

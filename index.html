@@ -38,12 +38,36 @@
           <a href="#skills" data-section-link="skills" data-i18n="nav_skills">Ferdigheter</a>
           <a href="#experience" data-section-link="experience" data-i18n="nav_experience">Erfaring</a>
           <a href="#contact" data-section-link="contact" data-i18n="nav_contact">Kontakt</a>
+          <a href="cv.html" target="_blank" class="nav-cv-pill" data-i18n="nav_cv">CV (PDF)</a>
         </div>
-
         <div class="language-switcher" aria-label="Velg språk" data-i18n-attr="aria-label:language_aria">
-          <button class="language-button is-active" type="button" data-lang="no" aria-pressed="true">NO</button>
-          <button class="language-button" type="button" data-lang="en" aria-pressed="false">EN</button>
-          <button class="language-button" type="button" data-lang="pl" aria-pressed="false">PL</button>
+          <button class="language-button is-active" type="button" data-lang="no" aria-pressed="true" title="Norsk">
+            <svg class="lang-flag" viewBox="0 0 640 480" width="18" height="13.5" aria-hidden="true">
+              <path fill="#ba0c2f" d="M0 0h640v480H0z" />
+              <path fill="#fff" d="M180 0h120v480H180zM0 180h640v120H0z" />
+              <path fill="#00205b" d="M210 0h60v480h-60zM0 210h640v60H0z" />
+            </svg>
+            <span>NO</span>
+          </button>
+          <button class="language-button" type="button" data-lang="en" aria-pressed="false" title="English">
+            <svg class="lang-flag" viewBox="0 0 640 480" width="18" height="13.5" aria-hidden="true">
+              <path fill="#012169" d="M0 0h640v480H0z" />
+              <path fill="#FFF"
+                d="m75 0 245 180L565 0h75v60L435 240l205 180v60h-75L320 300 75 480H0v-60l205-180L0 60V0h75z" />
+              <path fill="#C8102E"
+                d="m424 288 216 158v34h-46L378 322zm-208 0L0 446v34h46l216-158zm0-96L0 34V0h46l216 158zm208 0L640 34V0h-46L378 158z" />
+              <path fill="#FFF" d="M240 0h160v480H240zM0 160h640v160H0z" />
+              <path fill="#C8102E" d="M272 0h96v480h-96zM0 192h640v96H0z" />
+            </svg>
+            <span>EN</span>
+          </button>
+          <button class="language-button" type="button" data-lang="pl" aria-pressed="false" title="Polski">
+            <svg class="lang-flag" viewBox="0 0 640 480" width="18" height="13.5" aria-hidden="true">
+              <path fill="#fff" d="M0 0h640v240H0z" />
+              <path fill="#dc143c" d="M0 240h640v240H0z" />
+            </svg>
+            <span>PL</span>
+          </button>
         </div>
       </div>
     </nav>
@@ -73,19 +97,36 @@
           utdanningen min.
         </p>
 
-        <div class="hero-meta" aria-label="Lokasjon og arbeidsform" data-i18n-attr="aria-label:hero_meta_aria">
-          <span>Sarpsborg</span>
-          <span>Fredrikstad</span>
-          <span>Halden</span>
-          <span data-i18n="hero_work_mode">Åpen for kontor, hybrid og remote</span>
-        </div>
-
         <div class="hero-actions" aria-label="Primære handlinger" data-i18n-attr="aria-label:hero_actions_aria">
-          <a class="button button-primary" href="cv.html" target="_blank" data-i18n="button_cv">Åpne / Skriv ut CV</a>
+          <a class="button button-primary" href="cv.html" target="_blank">
+            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+              <polyline points="10 9 9 9 8 9"></polyline>
+            </svg>
+            <span data-i18n="button_cv">Åpne / Skriv ut CV</span>
+          </a>
           <a class="button button-secondary" href="https://www.linkedin.com/in/filip-niewiadomski-450096417/"
-            target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a class="button button-ghost" href="mailto:filipos123.91@gmail.com" data-i18n="button_contact">Kontakt
-            meg</a>
+            target="_blank" rel="noopener noreferrer">
+            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+            <span>LinkedIn</span>
+          </a>
+          <a class="button button-ghost" href="mailto:filipos123.91@gmail.com">
+            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <span data-i18n="button_contact">Kontakt meg</span>
+          </a>
         </div>
       </div>
 
@@ -97,10 +138,53 @@
         </div>
         <div class="availability-card">
           <span class="status-dot" aria-hidden="true"></span>
-          <p data-i18n="availability_text">Åpen for relevante roller innen programvare, data, BI, DevOps, testing og
-            IT-support.</p>
+          <p data-i18n="availability_text">Åpen for relevante stillinger office, hybrid eller remote</p>
         </div>
       </aside>
+    </section>
+
+    <!-- Quick Recruiter Highlights Bar -->
+    <section class="quick-stats-section" aria-label="Hurtigoversikt" data-i18n-attr="aria-label:quick_stats_aria">
+      <div class="quick-stats-grid reveal">
+        <div class="stat-card">
+          <div class="stat-icon-wrap" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+          </div>
+          <div class="stat-content">
+            <strong data-i18n="stat_1_title">Bachelor i IT (HiØ)</strong>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon-wrap" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </div>
+          <div class="stat-content">
+            <strong data-i18n="stat_2_title">Fullstack &amp; Data/BI</strong>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon-wrap" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </div>
+          <div class="stat-content">
+            <strong data-i18n="stat_title">Sarpsborg</strong>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section class="section section-muted" id="profile" aria-labelledby="profile-title">
@@ -116,10 +200,33 @@
             brukere og interessenter.
           </p>
           <div class="contact-strip" aria-label="Kontaktinformasjon" data-i18n-attr="aria-label:contact_info_aria">
-            <a href="mailto:filipos123.91@gmail.com">filipos123.91@gmail.com</a>
-            <a href="tel:+4748510268">+47 485 10 268</a>
+            <a href="mailto:filipos123.91@gmail.com">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span>filipos123.91@gmail.com</span>
+            </a>
+            <a href="tel:+4748510268">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                </path>
+              </svg>
+              <span>+47 485 10 268</span>
+            </a>
             <a href="https://www.linkedin.com/in/filip-niewiadomski-450096417/" target="_blank"
-              rel="noopener noreferrer" data-i18n="linkedin_profile">LinkedIn-profil</a>
+              rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              <span data-i18n="linkedin_profile">LinkedIn-profil</span>
+            </a>
           </div>
         </div>
       </div>
@@ -130,7 +237,10 @@
           <span class="personal-kicker" data-i18n="personal_background_kicker">Språk &amp; Kultur</span>
           <h3 data-i18n="personal_background_title">Flerspråklig kommunikasjon &amp; tverrkulturell forståelse</h3>
           <p data-i18n="personal_background_text">
-            Oppvokst i Norge med polsk familiebakgrunn. Med morsmålskompetanse i både norsk og polsk samt flytende engelsk i tale og skrift, har jeg opparbeidet meg sterk evne til tydelig kommunikasjon og relasjonsbygging. Denne flerspråklige bakgrunnen gjør det naturlig for meg å samarbeide effektivt i tverrfaglige, internasjonale eller mangfoldige team, samt å bygge god forståelse på tvers av organisatoriske roller.
+            Oppvokst i Norge med polsk familiebakgrunn. Med morsmålskompetanse i både norsk og polsk samt flytende
+            engelsk i tale og skrift, har jeg opparbeidet meg sterk evne til tydelig kommunikasjon og relasjonsbygging.
+            Denne flerspråklige bakgrunnen gjør det naturlig for meg å samarbeide effektivt i tverrfaglige,
+            internasjonale eller mangfoldige team, samt å bygge god forståelse på tvers av organisatoriske roller.
           </p>
         </article>
       </div>
@@ -252,7 +362,11 @@
             <video class="project-media-asset" src="assets/coachai_demo.mp4#t=0.5" preload="metadata" muted
               playsinline></video>
             <div class="project-media-overlay">
-              <span class="media-icon" aria-hidden="true">▶</span>
+              <span class="media-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+              </span>
               <span class="media-btn-text" data-i18n="watch_video">Se video</span>
             </div>
           </div>
@@ -280,12 +394,21 @@
           <div class="project-actions">
             <a class="project-action-link" href="assets/coachai_bacheloroppgave.pdf" target="_blank"
               rel="noopener noreferrer">
-              <span aria-hidden="true">📄</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
               <span data-i18n="view_thesis">Les bacheloroppgaven</span>
             </a>
             <a class="project-action-link" href="assets/coachai_tilbakemelding.pdf" target="_blank"
               rel="noopener noreferrer">
-              <span aria-hidden="true">💬</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
               <span data-i18n="view_feedback">Les tilbakemelding</span>
             </a>
           </div>
@@ -298,7 +421,11 @@
             <video class="project-media-asset" src="assets/matsmart_demo.mp4#t=0.5" preload="metadata" muted
               playsinline></video>
             <div class="project-media-overlay">
-              <span class="media-icon" aria-hidden="true">▶</span>
+              <span class="media-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+              </span>
               <span class="media-btn-text" data-i18n="watch_video">Se video</span>
             </div>
           </div>
@@ -325,7 +452,13 @@
           </div>
           <div class="project-actions">
             <a class="project-action-link" href="assets/matsmart_eksamen.pdf" target="_blank" rel="noopener noreferrer">
-              <span aria-hidden="true">📄</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
               <span data-i18n="view_report">Les eksamensrapport</span>
             </a>
           </div>
@@ -338,7 +471,14 @@
             <img class="project-media-asset" src="assets/software_exam_preview.png" alt="Software exam preview"
               loading="lazy" onerror="this.style.display='none'" />
             <div class="project-media-overlay">
-              <span class="media-icon" aria-hidden="true">🌐</span>
+              <span class="media-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </span>
               <span class="media-btn-text" data-i18n="view_prototype">Åpne prototype</span>
             </div>
           </div>
@@ -364,20 +504,40 @@
           <div class="project-actions">
             <a class="project-action-link" href="https://github.com/lolofg/software_engineering" target="_blank"
               rel="noopener noreferrer">
-              <span aria-hidden="true">💻</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
               <span data-i18n="view_code">Se kildekode</span>
             </a>
             <a class="project-action-link" href="javascript:void(0)" data-open-lightbox data-media-type="iframe"
               data-media-src="SmartHus/index.html">
-              <span aria-hidden="true">🌐</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
               <span data-i18n="view_prototype">Åpne prototype</span>
             </a>
             <a class="project-action-link" href="javascript:void(0)" data-open-lightbox data-media-type="software">
-              <span aria-hidden="true">📊</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
               <span data-i18n="view_diagrams">Se diagrammer</span>
             </a>
             <a class="project-action-link" href="assets/Software_Report.pdf" target="_blank" rel="noopener noreferrer">
-              <span aria-hidden="true">📄</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
               <span data-i18n="view_report">Les eksamensrapport</span>
             </a>
           </div>
@@ -390,7 +550,14 @@
             <img class="project-media-asset" src="assets/web_exam_preview.png" alt="Web exam preview" loading="lazy"
               onerror="this.style.display='none'" />
             <div class="project-media-overlay">
-              <span class="media-icon" aria-hidden="true">🌐</span>
+              <span class="media-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </span>
               <span class="media-btn-text" data-i18n="view_live">Åpne live-versjon</span>
             </div>
           </div>
@@ -413,11 +580,20 @@
           <div class="project-actions">
             <a class="project-action-link" href="https://github.com/Fifi987/Eksamen" target="_blank"
               rel="noopener noreferrer">
-              <span aria-hidden="true">💻</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
               <span data-i18n="view_code">Se kildekode</span>
             </a>
             <a class="project-action-link" href="Eksamen/index.html" target="_blank" rel="noopener noreferrer">
-              <span aria-hidden="true">🌐</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
               <span data-i18n="view_live">Åpne live-versjon</span>
             </a>
           </div>
@@ -429,7 +605,14 @@
             <img class="project-media-asset" src="assets/bigdata_preview.png" alt="Big data project preview"
               loading="lazy" onerror="this.style.display='none'" />
             <div class="project-media-overlay">
-              <span class="media-icon" aria-hidden="true">📊</span>
+              <span class="media-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10"></line>
+                  <line x1="12" y1="20" x2="12" y2="4"></line>
+                  <line x1="6" y1="20" x2="6" y2="14"></line>
+                </svg>
+              </span>
               <span class="media-btn-text" data-i18n="view_results">Se resultater</span>
             </div>
           </div>
@@ -455,15 +638,30 @@
           <div class="project-actions">
             <a class="project-action-link" href="https://github.com/fifieusz/Bigdata" target="_blank"
               rel="noopener noreferrer">
-              <span aria-hidden="true">💻</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
               <span data-i18n="view_code">Se kildekode</span>
             </a>
             <a class="project-action-link" href="javascript:void(0)" data-open-lightbox data-media-type="bigdata">
-              <span aria-hidden="true">📊</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
               <span data-i18n="view_notebook">Åpne notatblokk</span>
             </a>
             <a class="project-action-link" href="assets/BigData_Report.pdf" target="_blank" rel="noopener noreferrer">
-              <span aria-hidden="true">📄</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
               <span data-i18n="view_report">Les rapport (PDF)</span>
             </a>
           </div>
@@ -475,7 +673,14 @@
             <img class="project-media-asset" src="assets/bi_preview.svg" alt="Business Intelligence project preview"
               loading="lazy" />
             <div class="project-media-overlay">
-              <span class="media-icon" aria-hidden="true">📊</span>
+              <span class="media-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10"></line>
+                  <line x1="12" y1="20" x2="12" y2="4"></line>
+                  <line x1="6" y1="20" x2="6" y2="14"></line>
+                </svg>
+              </span>
               <span class="media-btn-text" data-i18n="view_dashboard">Åpne dashbord</span>
             </div>
           </div>
@@ -499,12 +704,23 @@
           </div>
           <div class="project-actions">
             <a class="project-action-link" href="javascript:void(0)" data-open-lightbox data-media-type="bi">
-              <span aria-hidden="true">📊</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
               <span data-i18n="view_dashboard">Åpne dashbord</span>
             </a>
             <a class="project-action-link" href="assets/Business_Intelligence_Report.pdf" target="_blank"
               rel="noopener noreferrer">
-              <span aria-hidden="true">📄</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
               <span data-i18n="view_report">Les rapport (PDF)</span>
             </a>
           </div>
@@ -516,7 +732,14 @@
             <img class="project-media-asset" src="assets/it_strategy_preview.svg" alt="IT Strategy project preview"
               loading="lazy" />
             <div class="project-media-overlay">
-              <span class="media-icon" aria-hidden="true">📊</span>
+              <span class="media-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10"></line>
+                  <line x1="12" y1="20" x2="12" y2="4"></line>
+                  <line x1="6" y1="20" x2="6" y2="14"></line>
+                </svg>
+              </span>
               <span class="media-btn-text" data-i18n="view_dashboard">Åpne dashbord</span>
             </div>
           </div>
@@ -542,12 +765,23 @@
           </div>
           <div class="project-actions">
             <a class="project-action-link" href="javascript:void(0)" data-open-lightbox data-media-type="it_strategy">
-              <span aria-hidden="true">📊</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
               <span data-i18n="view_dashboard">Åpne dashbord</span>
             </a>
             <a class="project-action-link" href="assets/IT_Strategy_Report.pdf" target="_blank"
               rel="noopener noreferrer">
-              <span aria-hidden="true">📄</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
               <span data-i18n="view_report">Les rapport (PDF)</span>
             </a>
           </div>
@@ -559,7 +793,14 @@
             <img class="project-media-asset" src="assets/db_systems_preview.svg" alt="Database Systems project preview"
               loading="lazy" />
             <div class="project-media-overlay">
-              <span class="media-icon" aria-hidden="true">📊</span>
+              <span class="media-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </span>
               <span class="media-btn-text" data-i18n="view_dashboard">Åpne databasestruktur</span>
             </div>
           </div>
@@ -585,12 +826,23 @@
           </div>
           <div class="project-actions">
             <a class="project-action-link" href="javascript:void(0)" data-open-lightbox data-media-type="db_systems">
-              <span aria-hidden="true">📊</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
               <span data-i18n="view_dashboard">Åpne databasestruktur</span>
             </a>
             <a class="project-action-link" href="assets/Database_Systems_Report.pdf" target="_blank"
               rel="noopener noreferrer">
-              <span aria-hidden="true">📄</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
               <span data-i18n="view_report">Les rapport (PDF)</span>
             </a>
           </div>
@@ -602,7 +854,15 @@
             <img class="project-media-asset" src="assets/devops_preview.png" alt="DevOps project preview"
               loading="lazy" />
             <div class="project-media-overlay">
-              <span class="media-icon" aria-hidden="true">⚙</span>
+              <span class="media-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="6" y1="3" x2="6" y2="15"></line>
+                  <circle cx="18" cy="6" r="3"></circle>
+                  <circle cx="6" cy="18" r="3"></circle>
+                  <path d="M18 9a9 9 0 0 1-9 9"></path>
+                </svg>
+              </span>
               <span class="media-btn-text" data-i18n="view_images">Åpne pipeline-plan</span>
             </div>
           </div>
@@ -628,16 +888,31 @@
           </div>
           <div class="project-actions">
             <a class="project-action-link" href="javascript:void(0)" data-open-lightbox data-media-type="devops">
-              <span aria-hidden="true">⚙</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="6" y1="3" x2="6" y2="15"></line>
+                <circle cx="18" cy="6" r="3"></circle>
+                <circle cx="6" cy="18" r="3"></circle>
+                <path d="M18 9a9 9 0 0 1-9 9"></path>
+              </svg>
               <span data-i18n="view_images">Åpne pipeline-plan</span>
             </a>
             <a class="project-action-link" href="assets/DevOps_Report.pdf" target="_blank" rel="noopener noreferrer">
-              <span aria-hidden="true">📄</span>
-              <span data-i18n="view_report">Les rapport (PDF)</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              <span data-i18n="view_report">Les eksamensrapport</span>
             </a>
             <a class="project-action-link" href="assets/DevOps_Video.mp4" target="_blank" rel="noopener noreferrer">
-              <span aria-hidden="true">🎥</span>
-              <span data-i18n="watch_video">Obejrzyj wideo</span>
+              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+              </svg>
+              <span data-i18n="watch_video">Se video</span>
             </a>
           </div>
         </article>
@@ -646,99 +921,504 @@
 
     <section class="section" id="skills" aria-labelledby="skills-title">
       <div class="section-header reveal">
-        <p class="eyebrow" data-i18n="skills_eyebrow">Ferdigheter</p>
-        <h2 id="skills-title" data-i18n="skills_title">Teknisk og profesjonell kompetanse</h2>
+        <p class="eyebrow" data-i18n="skills_eyebrow">Fagkompetanse &amp; Ferdigheter</p>
+        <h2 id="skills-title" data-i18n="skills_title">Fag ved Høgskolen i Østfold &amp; Lærte Ferdigheter</h2>
+        <p class="skills-intro" data-i18n="skills_intro">
+          Oversikt over alle gjennomførte emner i bachelorgraden ved HiØ, fordelt på obligatoriske emner, fordypning,
+          valgemner og bacheloroppgaven, med konkrete teknologier og ferdigheter opparbeidet i hvert fag.
+        </p>
       </div>
 
-      <div class="skills-grid">
-        <article class="skill-card reveal">
-          <h3 data-i18n="skills_programming">Programmering og web</h3>
-          <div class="chip-list">
-            <span>Python</span>
-            <span>JavaScript</span>
-            <span>TypeScript</span>
-            <span>HTML</span>
-            <span>CSS</span>
+      <!-- Controls: Category filter tabs + Quick Skill Search -->
+      <div class="course-controls reveal">
+        <div class="course-tabs" role="tablist" aria-label="Filtrer fagkategorier"
+          data-i18n-attr="aria-label:course_tabs_aria">
+          <button class="course-tab is-active" type="button" data-course-filter="all" aria-pressed="true">
+            <span data-i18n="course_filter_all">Alle emner</span> <span class="course-count">17</span>
+          </button>
+          <button class="course-tab" type="button" data-course-filter="compulsory" aria-pressed="false">
+            <span data-i18n="course_filter_compulsory">Obligatoriske</span> <span class="course-count">7</span>
+          </button>
+          <button class="course-tab" type="button" data-course-filter="specialization" aria-pressed="false">
+            <span data-i18n="course_filter_specialization">Fordypning: SE &amp; BI</span> <span
+              class="course-count">6</span>
+          </button>
+          <button class="course-tab" type="button" data-course-filter="elective" aria-pressed="false">
+            <span data-i18n="course_filter_elective">Valgemner</span> <span class="course-count">3</span>
+          </button>
+          <button class="course-tab" type="button" data-course-filter="thesis" aria-pressed="false">
+            <span data-i18n="course_filter_thesis">Bacheloroppgave</span> <span class="course-count">1</span>
+          </button>
+        </div>
+
+        <div class="course-search-box">
+          <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="course-skill-search" class="course-search-input"
+            placeholder="Søk etter ferdighet, teknologi eller fag..."
+            data-i18n-attr="placeholder:course_search_placeholder,aria-label:course_search_aria"
+            aria-label="Søk etter ferdigheter eller fag">
+          <button type="button" id="course-search-clear" class="course-search-clear" aria-label="Tøm søk"
+            hidden>&times;</button>
+        </div>
+
+        <div class="course-view-toggle" role="group" aria-label="Visningsmodus for emner" data-i18n-attr="aria-label:course_view_aria">
+          <button type="button" class="course-view-btn is-active" data-view="grid" title="Kortvisning" aria-pressed="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+            <span data-i18n="view_cards">Kort</span>
+          </button>
+          <button type="button" class="course-view-btn" data-view="list" title="Kompakt listevisning" aria-pressed="false">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="8" y1="6" x2="21" y2="6"></line>
+              <line x1="8" y1="12" x2="21" y2="12"></line>
+              <line x1="8" y1="18" x2="21" y2="18"></line>
+              <line x1="3" y1="6" x2="3.01" y2="6"></line>
+              <line x1="3" y1="12" x2="3.01" y2="12"></line>
+              <line x1="3" y1="18" x2="3.01" y2="18"></line>
+            </svg>
+            <span data-i18n="view_list">Kompakt liste</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="course-empty-state" class="course-empty-state" hidden aria-live="polite">
+        <p data-i18n="course_empty_text">Ingen emner matchet søket ditt.</p>
+      </div>
+
+      <div class="course-skills-grid" data-course-grid>
+        <!-- 1. Obligatoriske emner -->
+        <article class="course-card reveal" data-course-category="compulsory" data-course-code="ITF10511">
+          <div class="course-card-header">
+            <div class="course-card-top">
+              <span class="course-code">ITF10511</span>
+              <span class="course-category-tag tag-compulsory" data-i18n="category_tag_compulsory">Obligatorisk
+                emne</span>
+              <span class="course-meta" data-i18n="meta_itf10511">2023 Høst &bull; 10 stp</span>
+            </div>
+            <h3 class="course-title" data-i18n="course_itf10511_title">Webutvikling</h3>
+          </div>
+          <div class="course-card-body">
+            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
+            <div class="chip-list">
+              <span>HTML5</span>
+              <span>CSS3 / Flexbox / Grid</span>
+              <span>JavaScript (ES6+)</span>
+              <span data-i18n="skill_responsive">Responsivt design</span>
+              <span>DOM-manipulasjon</span>
+              <span data-i18n="skill_wcag">Webstandarder (WCAG)</span>
+            </div>
           </div>
         </article>
 
-        <article class="skill-card reveal">
-          <h3 data-i18n="skills_data">Data og BI</h3>
-          <div class="chip-list">
-            <span>SQL</span>
-            <span data-i18n="skill_databases">Databaser</span>
-            <span>Business Intelligence</span>
-            <span>Power BI</span>
-            <span>Big Data</span>
+        <article class="course-card reveal" data-course-category="compulsory" data-course-code="ITF14022">
+          <div class="course-card-header">
+            <div class="course-card-top">
+              <span class="course-code">ITF14022</span>
+              <span class="course-category-tag tag-compulsory" data-i18n="category_tag_compulsory">Obligatorisk
+                emne</span>
+              <span class="course-meta" data-i18n="meta_itf14022">2023 Høst &bull; 10 stp</span>
+            </div>
+            <h3 class="course-title" data-i18n="course_itf14022_title">Innføring i design av digitale produkter</h3>
+          </div>
+          <div class="course-card-body">
+            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
+            <div class="chip-list">
+              <span>UI/UX-design</span>
+              <span>Figma</span>
+              <span data-i18n="skill_wireframing">Wireframing &amp; Prototyping</span>
+              <span data-i18n="skill_user_centered">Brukersentrert design</span>
+              <span data-i18n="skill_usability_testing">Brukertesting</span>
+              <span>Design Thinking</span>
+            </div>
           </div>
         </article>
 
-        <article class="skill-card reveal">
-          <h3 data-i18n="skills_tools">Utviklingsverktøy</h3>
-          <div class="chip-list">
-            <span>Git</span>
-            <span>GitHub</span>
-            <span>Docker</span>
-            <span>DevOps</span>
-            <span>Low-code</span>
-            <span>Testing</span>
+        <article class="course-card reveal" data-course-category="compulsory" data-course-code="ITF10319">
+          <div class="course-card-header">
+            <div class="course-card-top">
+              <span class="course-code">ITF10319</span>
+              <span class="course-category-tag tag-compulsory" data-i18n="category_tag_compulsory">Obligatorisk
+                emne</span>
+              <span class="course-meta" data-i18n="meta_itf10319">2024 Vår &bull; 10 stp</span>
+            </div>
+            <h3 class="course-title" data-i18n="course_itf10319_title">Databasesystemer</h3>
+          </div>
+          <div class="course-card-body">
+            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
+            <div class="chip-list">
+              <span>SQL</span>
+              <span data-i18n="skill_relational_db">Relasjonsdatabaser</span>
+              <span data-i18n="skill_er_modeling">ER-modellering</span>
+              <span data-i18n="skill_normalization">Normalisering (1NF–3NF)</span>
+              <span data-i18n="skill_data_integrity">Dataintegritet</span>
+              <span data-i18n="skill_query_opt">Spørringsoptimalisering</span>
+            </div>
           </div>
         </article>
 
-        <article class="skill-card reveal">
-          <h3 data-i18n="skills_other">Andre IT-områder</h3>
-          <div class="chip-list">
-            <span>Generative AI</span>
-            <span data-i18n="skill_it_strategy">IT-strategi</span>
-            <span data-i18n="skill_project_management">Prosjektledelse</span>
-            <span data-i18n="skill_digital_marketing">Digital markedsføring</span>
-            <span data-i18n="skill_security">Informasjonssikkerhet</span>
+        <article class="course-card reveal" data-course-category="compulsory" data-course-code="ITF15019">
+          <div class="course-card-header">
+            <div class="course-card-top">
+              <span class="course-code">ITF15019</span>
+              <span class="course-category-tag tag-compulsory" data-i18n="category_tag_compulsory">Obligatorisk
+                emne</span>
+              <span class="course-meta" data-i18n="meta_itf15019">2024 Vår &bull; 10 stp</span>
+            </div>
+            <h3 class="course-title" data-i18n="course_itf15019_title">Innføring i datasikkerhet</h3>
+          </div>
+          <div class="course-card-body">
+            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
+            <div class="chip-list">
+              <span data-i18n="skill_security">Informasjonssikkerhet</span>
+              <span data-i18n="skill_threat_modeling">Trusselmodellering</span>
+              <span data-i18n="skill_crypto_auth">Kryptografi &amp; Autentisering</span>
+              <span data-i18n="skill_network_security">Nettverkssikkerhet</span>
+              <span data-i18n="skill_risk_analysis">Risikoanalyse</span>
+              <span>GDPR</span>
+            </div>
           </div>
         </article>
+
+        <article class="course-card reveal" data-course-category="compulsory" data-course-code="ITM31019">
+          <div class="course-card-header">
+            <div class="course-card-top">
+              <span class="course-code">ITM31019</span>
+              <span class="course-category-tag tag-compulsory" data-i18n="category_tag_compulsory">Obligatorisk
+                emne</span>
+              <span class="course-meta" data-i18n="meta_itm31019">2024 Høst &bull; 10 stp</span>
+            </div>
+            <h3 class="course-title" data-i18n="course_itm31019_title">Digital markedsføring</h3>
+          </div>
+          <div class="course-card-body">
+            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
+            <div class="chip-list">
+              <span data-i18n="skill_seo">Søkemotoroptimalisering (SEO)</span>
+              <span>Google Analytics</span>
+              <span data-i18n="skill_digital_strategy">Digital strategi</span>
+              <span data-i18n="skill_conversion_opt">Konverteringsoptimalisering</span>
+              <span data-i18n="skill_content_marketing">Innholdsmarkedsføring</span>
+              <span data-i18n="skill_kpi">KPI- og webanalyse</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card reveal" data-course-category="compulsory" data-course-code="ITL22519">
+          <div class="course-card-header">
+            <div class="course-card-top">
+              <span class="course-code">ITL22519</span>
+              <span class="course-category-tag tag-compulsory" data-i18n="category_tag_compulsory">Obligatorisk
+                emne</span>
+              <span class="course-meta" data-i18n="meta_itl22519">2025 Vår &bull; 10 stp</span>
+            </div>
+            <h3 class="course-title" data-i18n="course_itl22519_title">Forretningssystemer</h3>
+          </div>
+          <div class="course-card-body">
+            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
+            <div class="chip-list">
+              <span data-i18n="skill_erp">ERP-systemer</span>
+              <span data-i18n="skill_biz_processes">Forretningsprosesser</span>
+              <span data-i18n="skill_value_chain">Verdikjedeanalyse</span>
+              <span data-i18n="skill_sys_integration">Systemintegrasjon</span>
+              <span data-i18n="skill_bpmn">BPMN-prosessmodellering</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card reveal" data-course-category="compulsory" data-course-code="ITF31314">
+          <div class="course-card-header">
+            <div class="course-card-top">
+              <span class="course-code">ITF31314</span>
+              <span class="course-category-tag tag-compulsory" data-i18n="category_tag_compulsory">Obligatorisk
+                emne</span>
+              <span class="course-meta" data-i18n="meta_itf31314">2025 Høst &bull; 10 stp</span>
+            </div>
+            <h3 class="course-title" data-i18n="course_itf31314_title">Prosjektledelse</h3>
+          </div>
+          <div class="course-card-body">
+            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
+            <div class="chip-list">
+              <span>Scrum &amp; Agile</span>
+              <span data-i18n="skill_project_planning">Prosjektplanlegging</span>
+              <span>WBS (Work Breakdown Structure)</span>
+              <span>PERT &amp; Gantt</span>
+              <span data-i18n="skill_risk_mgmt">Risikostyring</span>
+              <span data-i18n="skill_budget_mgmt">Budsjett &amp; Ressurser</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Fordypning i Software Engineering og Business Intelligence -->
+        <article class="course-card reveal" data-course-category="specialization" data-course-code="ITF10219">
+          <div class="course-card-header">
+            <div class="course-card-top">
+              <span class="course-code">ITF10219</span>
+              <span class="course-category-tag tag-specialization"
+                data-i18n="category_tag_specialization">Fordypning</span>
+              <span class="course-meta" data-i18n="meta_itf10219">2023 Høst &bull; 10 stp</span>
+            </div>
+            <h3 class="course-title" data-i18n="course_itf10219_title">Programmering 1</h3>
+          </div>
+          <div class="course-card-body">
+            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
+            <div class="chip-list">
+              <span>Python</span>
+              <span data-i18n="skill_algo_ds">Algoritmer &amp; Datastrukturer</span>
+              <span data-i18n="skill_struct_prog">Strukturert programmering</span>
+              <span data-i18n="skill_problem_solving">Problemløsning</span>
+              <span data-i18n="skill_debugging">Feilsøking &amp; Debugging</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card reveal" data-course-category="specialization" data-course-code="ITF10619">
+          <div class="course-card-header">
+            <div class="course-card-top">
+              <span class="course-code">ITF10619</span>
+              <span class="course-category-tag tag-specialization"
+                data-i18n="category_tag_specialization">Fordypning</span>
+              <span class="course-meta" data-i18n="meta_itf10619">2024 Vår &bull; 10 stp</span>
+            </div>
+            <h3 class="course-title" data-i18n="course_itf10619_title">Programmering 2</h3>
+          </div>
+          <div class="course-card-body">
+            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
+            <div class="chip-list">
+              <span data-i18n="skill_oop">Objektorientert programmering (OOP)</span>
+              <span>Java</span>
+              <span data-i18n="skill_classes_poly">Klasser, Arv &amp; Polymorfisme</span>
+              <span data-i18n="skill_modular_code">Modulær arkitektur</span>
+              <span data-i18n="skill_file_io">Filhåndtering &amp; Unntak</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card reveal" data-course-category="specialization" data-course-code="ITF20319">
+          <div class="course-card-header">
+            <div class="course-card-top">
+              <span class="course-code">ITF20319</span>
+              <span class="course-category-tag tag-specialization"
+                data-i18n="category_tag_specialization">Fordypning</span>
+              <span class="course-meta" data-i18n="meta_itf20319">2024 Høst &bull; 10 stp</span>
+            </div>
+            <h3 class="course-title" data-i18n="course_itf20319_title">Software Engineering og testing</h3>
+          </div>
+          <div class="course-card-body">
+            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
+            <div class="chip-list">
+              <span>Software Architecture</span>
+              <span data-i18n="skill_unit_testing">Enhetstesting &amp; TDD</span>
+              <span>Git &amp; GitHub</span>
+              <span>CI/CD Pipelines</span>
+              <span data-i18n="skill_refactoring">Kodekvalitet &amp; Refactoring</span>
+              <span>Agile / Scrum</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card reveal" data-course-category="specialization" data-course-code="ITL31019">
+          <div class="course-card-header">
+            <div class="course-card-top">
+              <span class="course-code">ITL31019</span>
+              <span class="course-category-tag tag-specialization"
+                data-i18n="category_tag_specialization">Fordypning</span>
+              <span class="course-meta" data-i18n="meta_itl31019">2025 Vår &bull; 10 stp</span>
+            </div>
+            <h3 class="course-title" data-i18n="course_itl31019_title">Business intelligence</h3>
+          </div>
+          <div class="course-card-body">
+            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
+            <div class="chip-list">
+              <span>Power BI</span>
+              <span data-i18n="skill_data_warehouse">Datavarehus (Data Warehousing)</span>
+              <span>ETL &amp; Power Query</span>
+              <span data-i18n="skill_star_schema">Dimensjonell modellering (Star Schema)</span>
+              <span data-i18n="skill_dax">DAX-kalkuleringer</span>
+              <span data-i18n="skill_interactive_dashboards">Interaktive Dashboards</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card reveal" data-course-category="specialization" data-course-code="ITL25019">
+          <div class="course-card-header">
+            <div class="course-card-top">
+              <span class="course-code">ITL25019</span>
+              <span class="course-category-tag tag-specialization"
+                data-i18n="category_tag_specialization">Fordypning</span>
+              <span class="course-meta" data-i18n="meta_itl25019">2025 Høst &bull; 10 stp</span>
+            </div>
+            <h3 class="course-title" data-i18n="course_itl25019_title">Big Data: lagring og bearbeiding</h3>
+          </div>
+          <div class="course-card-body">
+            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
+            <div class="chip-list">
+              <span data-i18n="skill_bigdata_analysis">Big Data-analyse</span>
+              <span>Python (Pandas, Polars, DuckDB)</span>
+              <span data-i18n="skill_large_datasets_proc">Store datasett-prosessering</span>
+              <span data-i18n="skill_data_cleaning">Datarensing &amp; Transformasjon</span>
+              <span data-i18n="skill_dist_data">Distribuerte datastrukturer</span>
+              <span data-i18n="skill_stats_analysis">Statistisk analyse</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card reveal" data-course-category="specialization" data-course-code="ITL28019">
+          <div class="course-card-header">
+            <div class="course-card-top">
+              <span class="course-code">ITL28019</span>
+              <span class="course-category-tag tag-specialization"
+                data-i18n="category_tag_specialization">Fordypning</span>
+              <span class="course-meta" data-i18n="meta_itl28019">2026 Vår &bull; 10 stp</span>
+            </div>
+            <h3 class="course-title" data-i18n="course_itl28019_title">IT-strategi</h3>
+          </div>
+          <div class="course-card-body">
+            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
+            <div class="chip-list">
+              <span data-i18n="skill_strat_it_mgmt">Strategisk IT-ledelse</span>
+              <span data-i18n="skill_digital_trans">Digital transformasjon</span>
+              <span>Enterprise Architecture</span>
+              <span data-i18n="skill_it_governance">IT-Governance &amp; Rammeverk</span>
+              <span data-i18n="skill_benefits_realization">Gevinstrealisering</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Valgfrie emner -->
+        <article class="course-card reveal" data-course-category="elective" data-course-code="ITF31824">
+          <div class="course-card-header">
+            <div class="course-card-top">
+              <span class="course-code">ITF31824</span>
+              <span class="course-category-tag tag-elective" data-i18n="category_tag_elective">Valgemne</span>
+              <span class="course-meta" data-i18n="meta_itf31824">2024 Høst &bull; 10 stp</span>
+            </div>
+            <h3 class="course-title" data-i18n="course_itf31824_title">Innføring Generative AI</h3>
+          </div>
+          <div class="course-card-body">
+            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
+            <div class="chip-list">
+              <span>Generativ AI &amp; LLM</span>
+              <span>Prompt Engineering</span>
+              <span data-i18n="skill_api_integrations">API-integrasjoner (OpenAI / Claude / Gemini)</span>
+              <span>RAG-konsepter</span>
+              <span data-i18n="skill_ai_workflow">AI i utviklingsarbeidsflyt</span>
+              <span data-i18n="skill_ai_ethics">AI-etikk</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card reveal" data-course-category="elective" data-course-code="ITF20219">
+          <div class="course-card-header">
+            <div class="course-card-top">
+              <span class="course-code">ITF20219</span>
+              <span class="course-category-tag tag-elective" data-i18n="category_tag_elective">Valgemne</span>
+              <span class="course-meta" data-i18n="meta_itf20219">2025 Vår &bull; 10 stp</span>
+            </div>
+            <h3 class="course-title" data-i18n="course_itf20219_title">Datanettverk</h3>
+          </div>
+          <div class="course-card-body">
+            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
+            <div class="chip-list">
+              <span>TCP/IP &amp; OSI-modellen</span>
+              <span data-i18n="skill_net_protocols">Nettverksprotokoller (HTTP, DNS, DHCP)</span>
+              <span data-i18n="skill_routing_subnet">Subnetting &amp; Ruting</span>
+              <span data-i18n="skill_switch_config">Switche-konfigurasjon</span>
+              <span data-i18n="skill_net_troubleshoot">Nettverksfeilsøking &amp; Wireshark</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card reveal" data-course-category="elective" data-course-code="ITL24524">
+          <div class="course-card-header">
+            <div class="course-card-top">
+              <span class="course-code">ITL24524</span>
+              <span class="course-category-tag tag-elective" data-i18n="category_tag_elective">Valgemne</span>
+              <span class="course-meta" data-i18n="meta_itl24524">2025 Høst &bull; 10 stp</span>
+            </div>
+            <h3 class="course-title" data-i18n="course_itl24524_title">DevOps and Low-code Development</h3>
+          </div>
+          <div class="course-card-body">
+            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
+            <div class="chip-list">
+              <span data-i18n="skill_docker_container">Docker &amp; Containerisering</span>
+              <span>GitHub Actions &amp; CI/CD</span>
+              <span>Microsoft Power Platform</span>
+              <span data-i18n="skill_lowcode_dev">Low-code apputvikling</span>
+              <span>Azure Boards</span>
+              <span data-i18n="skill_automation">Automatisering</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Bacheloroppgave -->
+        <article class="course-card reveal" data-course-category="thesis" data-course-code="ITF32012">
+          <div class="course-card-header">
+            <div class="course-card-top">
+              <span class="course-code">ITF32012</span>
+              <span class="course-category-tag tag-thesis" data-i18n="category_tag_thesis">Bacheloroppgave</span>
+              <span class="course-meta" data-i18n="meta_itf32012">2026 Vår &bull; 20 stp</span>
+            </div>
+            <h3 class="course-title" data-i18n="course_itf32012_title">Bacheloroppgave – CoachAI</h3>
+          </div>
+          <div class="course-card-body">
+            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
+            <div class="chip-list">
+              <span data-i18n="skill_fullstack_ai">Fullstack AI-utvikling</span>
+              <span>TypeScript &amp; Python backend</span>
+              <span>Docker deployment</span>
+              <span data-i18n="skill_agile_product">Smidig produktutvikling (Agile)</span>
+              <span data-i18n="skill_user_reqs">Brukertesting &amp; Kravspesifikasjon</span>
+              <span data-i18n="skill_client_mgmt">Kundesamarbeid</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Practical & Self-Taught Skills Highlight Card -->
+      <div class="practical-skills-card reveal" style="margin-top: 1.5rem;">
+        <div class="practical-skills-header">
+          <div class="practical-skills-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+            <span data-i18n="skills_media_kicker">Praktiske &amp; selvlærte ferdigheter</span>
+          </div>
+          <h3 class="practical-skills-title" data-i18n="skills_media_title">Videoredigering, visuelle effekter &amp; medieproduksjon</h3>
+        </div>
+        <p class="practical-skills-text" data-i18n="skills_media_text">
+          Utover det rent IT-faglige har jeg på egen hånd opparbeidet meg solid erfaring med videoredigering, visuelle effekter og bildebehandling gjennom profesjonelle verktøy som DaVinci Resolve, Adobe Premiere Pro, After Effects og Photoshop. Innen IT-prosjekter bruker jeg denne kompetansen aktivt til å utarbeide engasjerende videodemonstrasjoner av systemer, brukervennlig dokumentasjon og visuelt strukturerte grensesnitt.
+        </p>
+        <div class="chip-list" style="margin-top: 1rem;">
+          <span>DaVinci Resolve</span>
+          <span>Adobe Premiere Pro</span>
+          <span>After Effects</span>
+          <span>Photoshop</span>
+          <span data-i18n="tag_content_creation">Innholdsproduksjon</span>
+          <span data-i18n="tag_visual_presentation">Visuell formidling</span>
+        </div>
       </div>
     </section>
 
     <section class="section section-muted" id="interests" aria-labelledby="interests-title">
-      <div class="section-header reveal">
-        <p class="eyebrow" data-i18n="interests_eyebrow">Om meg</p>
-        <h2 id="interests-title" data-i18n="interests_title">Kreativt arbeid &amp; fritidsinteresser</h2>
-      </div>
-
-      <div class="interests-grid reveal">
-        <article class="personal-card">
-          <div>
-            <span class="personal-kicker" data-i18n="personal_creative_kicker">Visuell formidling</span>
-            <h3 data-i18n="personal_creative_title">Videoredigering, innholdsproduksjon &amp; UX-formidling</h3>
-            <p data-i18n="personal_creative_text">
-              Jeg har opparbeidet meg solid erfaring med videoredigering, visuelle effekter og bildebehandling gjennom profesjonelle verktøy som DaVinci Resolve, Adobe Premiere Pro, After Effects og Photoshop. Innen IT-prosjekter bruker jeg denne kompetansen aktivt til å utarbeide engasjerende videodemonstrasjoner, brukervennlig dokumentasjon og visuelt strukturerte grensesnitt – noe som bidrar til å gjøre teknisk komplekse løsninger lett forståelige for både sluttbrukere og beslutningstakere.
+      <div class="section-grid">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="interests_eyebrow">Om meg</p>
+          <h2 id="interests-title" data-i18n="interests_title">Hvem er jeg på privaten?</h2>
+        </div>
+        <div class="reveal">
+          <article class="personal-card">
+            <p data-i18n="interests_text">
+              Utenfor studier og teknologi er jeg en person som liker å holde meg aktiv og ha en god balanse i hverdagen. På fritiden er jeg glad i å trene styrke – det gir meg overskudd, mental klarhet og en fast rutine som holder hodet skjerpet. Når jeg kobler helt av, liker jeg å spille dataspill, være med venner og utforske nye ting.
             </p>
-          </div>
-          <div class="chip-list" style="margin-top:1.25rem;">
-            <span>DaVinci Resolve</span>
-            <span>Adobe Premiere Pro</span>
-            <span>After Effects</span>
-            <span>Photoshop</span>
-            <span data-i18n="tag_visual_comm">Visuell kommunikasjon</span>
-            <span data-i18n="tag_ux_docs">UX / Dokumentasjon</span>
-          </div>
-        </article>
-
-        <article class="personal-card">
-          <div>
-            <span class="personal-kicker" data-i18n="personal_discipline_kicker">Arbeidsmetodikk</span>
-            <h3 data-i18n="personal_discipline_title">Struktur, fokus og kontinuerlig egenutvikling</h3>
-            <p data-i18n="personal_discipline_text">
-              Gjennom mangeårig engasjement innen styrketrening og pianospill har jeg utviklet en strukturert og disiplinert tilnærming til oppgaveløsning. Pianospillet krever tålmodighet, oppmerksomhet på detaljer og evne til å bryte ned komplekse stykker steg-for-steg – egenskaper som har direkte overføringsverdi til programvareutvikling og feilsøking i kode. Styrketreningen har bygd opp god egendisiplin, utholdenhet og en målinnrettet mentalitet som jeg tar med meg inn i krevende prosjekthverdager.
-            </p>
-          </div>
-          <div class="chip-list" style="margin-top:1.25rem;">
-            <span data-i18n="tag_strength_training">Styrketrening</span>
-            <span data-i18n="tag_piano">Pianospill</span>
-            <span data-i18n="tag_problem_solving">Strukturert problemløsning</span>
-            <span data-i18n="tag_discipline">Egendisiplin</span>
-            <span data-i18n="tag_continuous_learning">Kontinuerlig læring</span>
-          </div>
-        </article>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -796,11 +1476,33 @@
           </p>
         </div>
         <div class="contact-actions">
-          <a class="button button-primary" href="mailto:filipos123.91@gmail.com" data-i18n="contact_email">Send
-            e-post</a>
-          <a class="button button-secondary" href="tel:+4748510268" data-i18n="contact_call">Ring</a>
+          <a class="button button-primary" href="mailto:filipos123.91@gmail.com">
+            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <span data-i18n="contact_email">Send e-post</span>
+          </a>
+          <a class="button button-secondary" href="tel:+4748510268">
+            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+              </path>
+            </svg>
+            <span data-i18n="contact_call">Ring</span>
+          </a>
           <a class="button button-ghost" href="https://www.linkedin.com/in/filip-niewiadomski-450096417/"
-            target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            target="_blank" rel="noopener noreferrer">
+            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+            <span>LinkedIn</span>
+          </a>
         </div>
       </div>
     </section>

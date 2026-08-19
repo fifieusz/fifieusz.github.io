@@ -130,13 +130,13 @@
       <!-- Navigation tabs -->
       <div class="border-b border-gray-800 flex gap-4 overflow-x-auto pb-px">
         <button onclick="switchTab('charts')" id="tab-btn-charts" class="border-b-2 border-brand-500 px-4 py-3 text-sm font-semibold text-white transition-all whitespace-nowrap">
-          📊 Visualiseringer (Eksport)
+          Visualiseringer (Eksport)
         </button>
         <button onclick="switchTab('data')" id="tab-btn-data" class="border-b-2 border-transparent px-4 py-3 text-sm font-medium text-gray-400 hover:text-white transition-all whitespace-nowrap">
-          🗂️ Råtabeller &amp; Data
+          Råtabeller &amp; Data
         </button>
         <button onclick="switchTab('code')" id="tab-btn-code" class="border-b-2 border-transparent px-4 py-3 text-sm font-medium text-gray-400 hover:text-white transition-all whitespace-nowrap">
-          💻 Spark/Cassandra Kode
+          Spark/Cassandra Kode
         </button>
       </div>
 
@@ -151,8 +151,9 @@
                 <h3 class="text-lg font-bold text-white">1. Månedlig Ulykkesfordeling &amp; Vær</h3>
                 <p class="text-xs text-gray-400">Antall ulykker per vær-kategori per måned (2016–2022)</p>
               </div>
-              <button onclick="exportChart('chart-monthly-accidents', 'US_Accidents_By_Weather_Monthly.png')" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-gray-900 border border-gray-800 text-sky-400 hover:bg-gray-800 transition flex items-center gap-1">
-                📥 Last ned
+              <button onclick="exportChart('chart-monthly-accidents', 'US_Accidents_By_Weather_Monthly.png')" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-gray-900 border border-gray-800 text-sky-400 hover:bg-gray-800 transition flex items-center gap-1.5">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                <span>Last ned</span>
               </button>
             </div>
             <div class="relative min-h-[350px] flex items-center justify-center">
@@ -172,8 +173,9 @@
                 <h3 class="text-lg font-bold text-white">2. Klimajustert Ulykkesrisiko</h3>
                 <p class="text-xs text-gray-400">Ulykkesrate normalisert mot værtype-frekvens (Exposure share)</p>
               </div>
-              <button onclick="exportChart('chart-adjusted-risk', 'US_Climate_Adjusted_Accident_Risk.png')" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-gray-900 border border-gray-800 text-sky-400 hover:bg-gray-800 transition flex items-center gap-1">
-                📥 Last ned
+              <button onclick="exportChart('chart-adjusted-risk', 'US_Climate_Adjusted_Accident_Risk.png')" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-gray-900 border border-gray-800 text-sky-400 hover:bg-gray-800 transition flex items-center gap-1.5">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                <span>Last ned</span>
               </button>
             </div>
             <div class="relative min-h-[350px] flex items-center justify-center">
@@ -193,8 +195,9 @@
                 <h3 class="text-lg font-bold text-white">3. Gjennomsnittlig Ulykkesalvorlighet over Tid</h3>
                 <p class="text-xs text-gray-400">Utvikling av ulykkesalvorlighet (Severity 1-4) fra 2016 til 2022</p>
               </div>
-              <button onclick="exportChart('chart-severity-trend', 'Accident_Severity_Trend_2016_2022.png')" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-gray-900 border border-gray-800 text-sky-400 hover:bg-gray-800 transition flex items-center gap-1">
-                📥 Last ned
+              <button onclick="exportChart('chart-severity-trend', 'Accident_Severity_Trend_2016_2022.png')" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-gray-900 border border-gray-800 text-sky-400 hover:bg-gray-800 transition flex items-center gap-1.5">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                <span>Last ned</span>
               </button>
             </div>
             <div class="relative min-h-[350px] flex items-center justify-center">
@@ -214,8 +217,9 @@
                 <h3 class="text-lg font-bold text-white">4. Ulykker per Million Kjøretøykilometer (VMT) per Delstat</h3>
                 <p class="text-xs text-gray-400">Topp 15 delstater etter ulykkesrate per million VMT</p>
               </div>
-              <button onclick="exportChart('chart-state-vmt', 'State_Accident_Rate_Per_Million_VMT.png')" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-gray-900 border border-gray-800 text-sky-400 hover:bg-gray-800 transition flex items-center gap-1">
-                📥 Last ned
+              <button onclick="exportChart('chart-state-vmt', 'State_Accident_Rate_Per_Million_VMT.png')" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-gray-900 border border-gray-800 text-sky-400 hover:bg-gray-800 transition flex items-center gap-1.5">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                <span>Last ned</span>
               </button>
             </div>
             <div class="relative min-h-[350px] flex items-center justify-center">
