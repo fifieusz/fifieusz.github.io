@@ -45,7 +45,7 @@ const translations = {
     profile_eyebrow: "Profil",
     profile_title: "Praktisk IT-profil med tydelige faglige styrker",
     profile_text:
-      "Utdanningen min kombinerer programvareutvikling, forretningssystemer, dataanalyse og IT-strategi. Jeg liker strukturert problemløsning, å lære nye verktøy raskt og å gjøre tekniske krav forståelige for både brukere og interessenter.",
+      "Helt siden jeg var liten har jeg hatt en brennende lidenskap for datamaskiner, teknologi og digital skaperglede – enten det handlet om å utforske programvare, eksperimentere med videoredigering eller bygge ting fra bunnen av. Denne nysgjerrigheten førte meg naturlig til studiene innen informasjonssystemer med fordypning i Software Engineering og Business Intelligence ved Høgskolen i Østfold. Gjennom studiene og egne prosjekter har jeg bygget solid praktisk erfaring innen fullstack-utvikling, stordataanalyse, databasedesign og smidig prosjektmetodikk. Jeg trives i skjæringspunktet mellom forretningsforståelse og kode, og motiveres av å omsette reelle behov til intuitive, skalerbare og robuste IT-løsninger.",
     personal_aria: "Personlig bakgrunn",
     personal_background_kicker: "Språk & Kultur",
     personal_background_title: "Flerspråklig kommunikasjon & tverrkulturell forståelse",
@@ -55,7 +55,13 @@ const translations = {
     interests_title: "Hvem er jeg på privaten?",
     rail_interests: "Om meg",
     interests_text:
-      "Utenfor studier og teknologi er jeg en person som liker å holde meg aktiv og ha en god balanse i hverdagen. På fritiden er jeg glad i å trene styrke – det gir meg overskudd, mental klarhet og en fast rutine som holder hodet skjerpet. Når jeg kobler helt av, liker jeg å spille dataspill, være med venner og utforske nye ting.",
+      "Utenfor studier og teknologi er jeg opptatt av en aktiv livsstil, kontinuerlig nysgjerrighet og en god balanse i hverdagen. På fritiden er jeg glad i turer og camping i naturen, alpint og ski på vinterstid, skating, samt styrketrening – det gir meg mental klarhet, fokus og overskudd. Jeg har også en stor lidenskap for ny maskinvare, digital skaperglede og praktisk bruk av AI i hverdagen. Når jeg kobler av, verdsetter jeg å være sosial med venner og teamet, dele opplevelser, spille dataspill og utforske nye ideer.",
+    tag_outdoors: "Friluft & Camping",
+    tag_skiing: "Alpint & Ski",
+    tag_skating: "Skating",
+    tag_fitness: "Styrketrening",
+    tag_hardware_ai: "Maskinvare & AI",
+    tag_social_team: "Sosialt & Team",
     skills_media_kicker: "Praktiske & selvlærte ferdigheter",
     skills_media_title: "Videoredigering, visuelle effekter & medieproduksjon",
     skills_media_text:
@@ -408,7 +414,7 @@ const translations = {
     profile_eyebrow: "Profile",
     profile_title: "Practical IT profile with selected academic strengths",
     profile_text:
-      "My education combines software development, business systems, data analysis and IT strategy. I enjoy structured problem solving, learning new tools quickly and making technical requirements understandable for both users and stakeholders.",
+      "Ever since I was young, I've had a burning passion for computers, technology, and digital creation — whether exploring software, experimenting with video editing, or building things from the ground up. This curiosity naturally led me to study Information Systems specializing in Software Engineering and Business Intelligence at Østfold University College. Through my studies and hands-on projects, I have developed solid practical experience in full-stack development, big data analytics, database design, and agile methodologies. I thrive at the intersection of business understanding and code, motivated by transforming real-world needs into intuitive, scalable, and robust IT solutions.",
     personal_aria: "Personal profile",
     personal_background_kicker: "Language & Culture",
     personal_background_title: "Multilingual Communication & Cross-Cultural Understanding",
@@ -418,7 +424,13 @@ const translations = {
     interests_title: "Who am I outside of work?",
     rail_interests: "About me",
     interests_text:
-      "Outside of tech and studies, I am someone who values staying active and keeping a good balance in life. In my spare time, I enjoy strength training — it gives me mental clarity, energy, and a solid daily routine that keeps me sharp. When it's time to unwind, I like playing video games, hanging out with friends, and discovering new things.",
+      "Outside of tech and studies, I value an active lifestyle, continuous curiosity, and a healthy daily balance. In my spare time, I enjoy hiking and camping in the outdoors, alpine skiing in the winter, skating, and strength training — which gives me mental clarity, focus, and energy. I also have a strong passion for emerging hardware, digital creation, and practical applications of AI. When unwinding, I love spending time with friends and the team, sharing experiences, playing games, and exploring new ideas.",
+    tag_outdoors: "Outdoors & Camping",
+    tag_skiing: "Alpine Skiing",
+    tag_skating: "Skating",
+    tag_fitness: "Strength Training",
+    tag_hardware_ai: "Hardware & AI",
+    tag_social_team: "Social & Team",
     skills_media_kicker: "Practical & Self-Taught Skills",
     skills_media_title: "Video Editing, Visual Effects & Media Production",
     skills_media_text:
@@ -771,7 +783,7 @@ const translations = {
     profile_eyebrow: "Profil",
     profile_title: "Praktyczny profil IT z wybranymi mocnymi obszarami",
     profile_text:
-      "Moje wykształcenie łączy tworzenie oprogramowania, systemy biznesowe, analizę danych i strategię IT. Lubię uporządkowane rozwiązywanie problemów, szybkie uczenie się nowych narzędzi oraz tłumaczenie wymagań technicznych w sposób zrozumiały dla użytkowników i interesariuszy.",
+      "Od najmłodszych lat pasjonowałem się komputerami, technologią i cyfrową twórczością – od odkrywania oprogramowania i eksperymentowania z montażem wideo, po budowanie rzeczy od podstaw. Ta ciekawość naturalnie zaprowadziła mnie na studia z systemów informacyjnych ze specjalizacją w Software Engineering i Business Intelligence w Høgskolen i Østfold. Poprzez studia i własne projekty zdobyłem solidne doświadczenie praktyczne w programowaniu fullstack, analizie big data, projektowaniu baz danych i zwinnych metodykach. Najlepiej odnajduję się na styku zrozumienia biznesowego i kodu, a moją motywacją jest przekładanie realnych potrzeb na intuicyjne, skalowalne i solidne rozwiązania IT.",
     personal_aria: "Profil osobisty",
     personal_background_kicker: "Języki i Kultura",
     personal_background_title: "Komunikacja wielojęzyczna i zrozumienie kultur",
@@ -781,7 +793,13 @@ const translations = {
     interests_title: "Kim jestem poza pracą?",
     rail_interests: "O mnie",
     interests_text:
-      "Poza studiami i technologią jestem osobą, która stawia na aktywność i dobrą równowagę w życiu. W wolnym czasie regularnie trenuję na siłowni – daje mi to czysty umysł, energię i solidną codzienną rutynę, która pomaga zachować świeżość myślenia. Kiedy chcę całkowicie odpocząć, lubię pograć w gry komputerowe, spędzić czas ze znajomymi i odkrywać nowe rzeczy.",
+      "Poza studiami i technologią stawiam na aktywny tryb życia, ciekawość świata i zdrowy balans na co dzień. W wolnym czasie uwielbiam wędrówki i biwakowanie na łonie natury, narciarstwo zjazdowe zimą, jazdę na deskorolce oraz regularny trening siłowy – dają mi one jasność umysłu, skupienie i energię. Pasjonuję się również nowym sprzętem komputerowym, twórczością cyfrową i praktycznym wykorzystaniem narzędzi AI. Odpoczywając, najbardziej cenię czas spędzony z przyjaciółmi i zespołem, wspólne wyjazdy, gry komputerowe i odkrywanie nowych pomysłów.",
+    tag_outdoors: "Wędrówki i Biwakowanie",
+    tag_skiing: "Narciarstwo zjazdowe",
+    tag_skating: "Deskorolka",
+    tag_fitness: "Trening siłowy",
+    tag_hardware_ai: "Sprzęt i AI",
+    tag_social_team: "Spotkania i Team",
     skills_media_kicker: "Praktyczne umiejętności samouka",
     skills_media_title: "Montaż wideo, efekty wizualne i produkcja multimediów",
     skills_media_text:
