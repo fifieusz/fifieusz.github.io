@@ -14,6 +14,7 @@ const translations = {
     nav_skills: "Ferdigheter",
     nav_experience: "Erfaring",
     nav_contact: "Kontakt",
+    nav_cv: "CV (PDF)",
     section_rail_aria: "Seksjonsnavigasjon",
     rail_profile: "Profil",
     rail_education: "Utdanning",
@@ -29,7 +30,7 @@ const translations = {
     hero_meta_aria: "Lokasjon og arbeidsform",
     hero_work_mode: "Åpen for kontor, hybrid og remote",
     hero_actions_aria: "Primære handlinger",
-    button_cv: "Åpne / Skriv ut CV",
+    button_cv: "Åpne / Last ned CV",
     button_contact: "Kontakt meg",
     hero_card_aria: "Profilbilde og kontaktinformasjon",
     availability_text: "Åpen for relevante stillinger office, hybrid eller remote",
@@ -383,6 +384,7 @@ const translations = {
     nav_skills: "Skills",
     nav_experience: "Experience",
     nav_contact: "Contact",
+    nav_cv: "CV (PDF)",
     section_rail_aria: "Section navigation",
     rail_profile: "Profile",
     rail_education: "Education",
@@ -398,7 +400,7 @@ const translations = {
     hero_meta_aria: "Location and work preferences",
     hero_work_mode: "Open to office, hybrid and remote work",
     hero_actions_aria: "Primary actions",
-    button_cv: "Open / Print CV",
+    button_cv: "Open / Download CV",
     button_contact: "Contact me",
     hero_card_aria: "Profile photo and contact details",
     availability_text: "Open to relevant positions office, hybrid or remote",
@@ -752,6 +754,7 @@ const translations = {
     nav_skills: "Umiejętności",
     nav_experience: "Doświadczenie",
     nav_contact: "Kontakt",
+    nav_cv: "CV (PDF)",
     section_rail_aria: "Nawigacja sekcji",
     rail_profile: "Profil",
     rail_education: "Edukacja",
@@ -767,7 +770,7 @@ const translations = {
     hero_meta_aria: "Lokalizacja i preferencje pracy",
     hero_work_mode: "Otwarty na pracę stacjonarną, hybrydową i zdalną",
     hero_actions_aria: "Główne akcje",
-    button_cv: "Otwórz / Drukuj CV",
+    button_cv: "Otwórz / Pobierz CV",
     button_contact: "Kontakt",
     hero_card_aria: "Zdjęcie profilowe i dane kontaktowe",
     availability_text: "Otwarty na odpowiednie stanowiska stacjonarnie, hybrydowo lub zdalnie",
@@ -1115,6 +1118,7 @@ const header = document.querySelector("[data-header]");
 const year = document.querySelector("[data-year]");
 const profileImage = document.querySelector("[data-profile-image]");
 const languageButtons = document.querySelectorAll("[data-lang]");
+const cvLinks = document.querySelectorAll("[data-cv-link]");
 const projectTabs = document.querySelectorAll("[data-filter]");
 const projectCards = document.querySelectorAll("[data-category]");
 const sectionLinks = document.querySelectorAll("[data-section-link]");
@@ -1161,7 +1165,13 @@ const applyLanguage = (language) => {
     button.setAttribute("aria-pressed", String(isActive));
   });
 
-  localStorage.setItem(languageStorageKey, currentLanguage);
+  cvLinks.forEach((link) => {
+    link.setAttribute("href", `cv.html?lang=${currentLanguage}`);
+  });
+
+  try {
+    localStorage.setItem(languageStorageKey, currentLanguage);
+  } catch (e) {}
   updateNavToggleLabel();
   if (typeof filterCourses === "function") filterCourses();
 };
@@ -4452,5 +4462,10 @@ window.addEventListener("keydown", (e) => {
   }
 });
 
-applyLanguage(localStorage.getItem(languageStorageKey) || "no");
+const urlLanguage = (new URLSearchParams(window.location.search).get("lang") || "").toLowerCase();
+let savedLanguage = "";
+try {
+  savedLanguage = (localStorage.getItem(languageStorageKey) || "").toLowerCase();
+} catch (e) {}
+applyLanguage(supportedLanguages.includes(urlLanguage) ? urlLanguage : (savedLanguage || "no"));
 updateScrollState();
