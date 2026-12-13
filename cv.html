@@ -4,46 +4,38 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CV – Filip Niewiadomski | Junior Software Developer</title>
-  <meta name="description" content="CV for Filip Niewiadomski - Junior Software Developer (Fullstack, Data og Business Intelligence).">
-  
-  <!-- Modern Geometric Typography -->
+  <title>CV - Filip Niewiadomski</title>
+  <meta name="description"
+    content="CV for Filip Niewiadomski. Bachelor i informasjonssystemer med fokus på utvikling, data/BI og cybersikkerhet.">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet">
 
   <style>
-    /* ==========================================================================
-       Executive Senior-Level 2-Column CV Layout (Balanced Typography & Spacing)
-       Single-Page A4 Guarantee (Pixel-Perfect Print & Screen layout)
-       ========================================================================== */
     :root {
-      /* Solid Deep Teal Sidebar (#113f3c) */
-      --sidebar-bg: #113f3c;
-      --sidebar-border: rgba(255, 255, 255, 0.16);
-      --sidebar-text: #f8fafc;
-      --sidebar-muted: #cbd5e1;
-      
-      --accent-teal: #5eead4;
-      --accent-glow: rgba(94, 234, 212, 0.28);
-      
-      /* Main Content (Crisp, High-Legibility Typography) */
-      --bg-page: #f1f5f9;
-      --surface: #ffffff;
-      --navy: #0f172a;
-      --text: #334155;
-      --text-dark: #1e293b;
-      --muted: #64748b;
-      --line: #e2e8f0;
-      
-      --brand-accent: #0f766e;
-      --brand-dark: #0b5f59;
-      --brand-soft: #e6f7f5;
-      
-      --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --bg-canvas: #FAF9F6;
+      --surface: #FFFFFF;
+      --surface-warm: #F3F1EC;
+      --ink: #18181B;
+      --text: #3F3F46;
+      --muted: #52525B;
+      --subtle: #71717A;
+      --line: #E4E4E7;
+      --line-strong: #D4D4D8;
+      --accent: #0F4C5C;
+      --accent-soft: #EDF4F6;
+      --accent-border: #C4DCE2;
+      --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     }
 
-    *, *::before, *::after {
+    *,
+    *::before,
+    *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
@@ -51,609 +43,626 @@
 
     body {
       font-family: var(--font-sans);
-      background-color: var(--bg-page);
+      background: var(--bg-canvas);
       color: var(--text);
-      line-height: 1.42;
+      line-height: 1.48;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
-      padding: 1.5rem 1rem;
+      padding: 1.5rem 1rem 2.75rem;
     }
 
-    /* Action Bar (Hidden during Print) */
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* ==========================================================================
+       Screen Action Bar (Hidden in Print / PDF)
+       ========================================================================== */
     .action-bar {
-      max-width: 880px;
-      margin: 0 auto 0.9rem;
+      max-width: 840px;
+      margin: 0 auto 1.1rem;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 0.65rem;
+      gap: 0.75rem;
       flex-wrap: wrap;
-      z-index: 100;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 0.55rem 0.85rem;
     }
 
     .action-controls {
       display: flex;
       align-items: center;
-      gap: 0.55rem;
+      gap: 0.85rem;
       flex-wrap: wrap;
     }
 
     .cv-lang-switcher {
       display: inline-flex;
       align-items: center;
-      gap: 0.2rem;
-      padding: 0.22rem;
-      border-radius: 999px;
-      background: #ffffff;
-      border: 1px solid var(--line);
-      box-shadow: 0 4px 14px rgba(17, 24, 39, 0.08);
+      gap: 0.75rem;
+      padding: 0.2rem 0.35rem;
     }
 
     .cv-lang-btn {
       appearance: none;
       -webkit-appearance: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.32rem;
-      min-height: 30px;
-      padding: 0.26rem 0.62rem;
+      position: relative;
+      padding: 0.25rem 0.15rem;
       border: 0;
-      border-radius: 999px;
       background: transparent;
-      color: var(--muted);
+      color: var(--subtle);
       cursor: pointer;
-      font: inherit;
+      font-family: var(--font-mono);
       font-size: 0.78rem;
-      font-weight: 800;
-      line-height: 1;
-      transition: background 160ms ease, color 160ms ease, box-shadow 160ms ease;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      line-height: 1.2;
+      transition: color 140ms ease;
     }
 
     .cv-lang-btn:hover,
     .cv-lang-btn:focus-visible {
-      background: var(--brand-soft);
-      color: var(--navy);
+      color: var(--ink);
     }
 
     .cv-lang-btn.is-active {
-      background: var(--sidebar-bg);
-      color: #ffffff;
-      box-shadow: 0 2px 8px rgba(17, 63, 60, 0.25);
+      color: var(--ink);
+      font-weight: 600;
     }
 
-    .cv-lang-flag {
-      width: 16px;
-      height: 12px;
-      border-radius: 2px;
-      box-shadow: 0 0 1px rgba(0, 0, 0, 0.35);
-      flex-shrink: 0;
+    .cv-lang-btn.is-active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 2px;
+      background: var(--accent);
     }
 
     .btn-action {
       display: inline-flex;
       align-items: center;
-      gap: 0.45rem;
-      padding: 0.52rem 0.95rem;
-      border-radius: 8px;
-      font-family: inherit;
+      gap: 0.42rem;
+      padding: 0.46rem 0.88rem;
+      border-radius: 5px;
+      font-family: var(--font-sans);
       font-size: 0.82rem;
-      font-weight: 700;
-      text-decoration: none;
+      font-weight: 500;
       cursor: pointer;
-      box-shadow: 0 4px 14px rgba(17, 24, 39, 0.10);
-      transition: all 180ms ease;
+      transition: background 140ms ease, border-color 140ms ease, color 140ms ease;
     }
 
     .btn-download {
-      background: var(--sidebar-bg);
-      color: #fff;
-      border: 1px solid var(--sidebar-border);
+      background: var(--ink);
+      color: #FFFFFF;
+      border: 1px solid var(--ink);
     }
 
     .btn-download:hover {
-      background: var(--brand-accent);
-      transform: translateY(-1px);
+      background: var(--accent);
+      border-color: var(--accent);
     }
 
     .btn-print,
     .btn-back {
-      background: #ffffff;
-      color: var(--navy);
-      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--line-strong);
     }
 
     .btn-print:hover,
     .btn-back:hover {
-      background: #f8fafc;
-      color: var(--brand-accent);
-      border-color: rgba(15, 118, 110, 0.35);
-      transform: translateY(-1px);
-    }
-
-    /* Master Single-Page A4 Container */
-    .cv-page {
-      max-width: 880px;
-      margin: 0 auto;
-      background: var(--surface);
-      border-radius: 12px;
-      box-shadow: 0 16px 45px rgba(15, 23, 42, 0.09);
-      overflow: hidden;
-      display: grid;
-      grid-template-columns: 285px 1fr;
-      border: 1px solid var(--line);
+      border-color: var(--ink);
     }
 
     /* ==========================================================================
-       LEFT SIDEBAR (Deep Solid Brand Teal #113f3c)
+       Single-Column Full-Width Editorial CV Sheet
        ========================================================================== */
-    .cv-sidebar {
-      background: var(--sidebar-bg);
-      color: var(--sidebar-text);
-      padding: 1.5rem 1.25rem 1.35rem;
+    .cv-page {
+      position: relative;
+      max-width: 840px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--accent);
+      border-radius: 6px;
+      padding: 2.15rem 2.5rem 1.85rem;
       display: flex;
       flex-direction: column;
-      gap: 1.05rem;
-      border-right: 1px solid rgba(0, 0, 0, 0.08);
+      gap: 1.25rem;
     }
 
-    /* Profile Header in Sidebar */
-    .sidebar-profile {
-      text-align: center;
-      padding-bottom: 0.65rem;
-      border-bottom: 1px solid var(--sidebar-border);
+    /* Header: Background-Free Cutout Portrait + Identity & Contact + Compact QR */
+    .cv-header {
+      display: grid;
+      grid-template-columns: 132px minmax(0, 1fr) 82px;
+      gap: 1.45rem;
+      align-items: end;
+      padding-bottom: 0;
+      border-bottom: 1px solid var(--line);
     }
 
-    .photo-wrapper {
-      position: relative;
-      width: 96px;
-      height: 96px;
-      margin: 0 auto 0.65rem;
+    .portrait-frame {
+      width: 132px;
+      height: 156px;
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 0;
+      align-self: end;
     }
 
-    .profile-photo {
+    .portrait-img {
+      display: block;
       width: 100%;
       height: 100%;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 2.5px solid var(--accent-teal);
-      box-shadow: 0 0 18px var(--accent-glow);
+      object-fit: contain;
+      object-position: center bottom;
+    }
+
+    .header-main {
+      min-width: 0;
+      padding-bottom: 1.05rem;
     }
 
     .candidate-name {
-      font-size: 1.34rem;
-      font-weight: 850;
-      color: #ffffff;
-      letter-spacing: -0.02em;
-      line-height: 1.18;
-    }
-
-    .candidate-role {
-      font-size: 0.84rem;
-      font-weight: 750;
-      color: var(--accent-teal);
-      margin-top: 0.25rem;
-      line-height: 1.25;
-    }
-
-    .candidate-subrole {
-      font-size: 0.74rem;
-      color: var(--sidebar-muted);
-      margin-top: 0.14rem;
-      font-weight: 600;
-      line-height: 1.25;
-    }
-
-    /* Sidebar Headings */
-    .sidebar-heading {
-      font-size: 0.76rem;
+      font-family: var(--font-display);
+      font-size: 2.15rem;
       font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.07em;
-      color: #ffffff;
-      display: flex;
-      align-items: center;
-      gap: 0.45rem;
-      margin-bottom: 0.42rem;
-      padding-bottom: 0.20rem;
-      border-bottom: 1.5px solid var(--sidebar-border);
-      position: relative;
+      color: var(--ink);
+      letter-spacing: -0.03em;
+      line-height: 1.06;
     }
 
-    .sidebar-heading::after {
-      content: "";
-      position: absolute;
-      bottom: -1.5px;
-      left: 0;
-      width: 24px;
-      height: 1.5px;
-      background: var(--accent-teal);
-    }
-
-    /* Contact List */
-    .contact-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 0.38rem;
+    .contact-grid {
+      margin-top: 0.65rem;
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 0.3rem 1.05rem;
     }
 
     .contact-item {
-      display: flex;
+      display: inline-flex;
       align-items: center;
-      gap: 0.55rem;
-      font-size: 0.76rem;
-      color: var(--sidebar-text);
-      text-decoration: none;
-      line-height: 1.30;
-      word-break: break-word;
+      gap: 0.42rem;
+      font-size: 0.85rem;
+      color: var(--text);
+      line-height: 1.32;
+      min-width: 0;
     }
 
     .contact-item svg {
-      color: var(--accent-teal);
+      width: 13.5px;
+      height: 13.5px;
+      color: var(--accent);
       flex-shrink: 0;
-      width: 14px;
-      height: 14px;
-    }
-
-    .contact-item a {
-      color: var(--sidebar-text);
-      text-decoration: none;
-      transition: color 140ms ease;
     }
 
     .contact-item a:hover {
-      color: var(--accent-teal);
+      color: var(--accent);
+      text-decoration: underline;
     }
 
-    /* Driver's License Badge */
-    .license-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      margin-top: 0.45rem;
-      padding: 0.30rem 0.55rem;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid var(--sidebar-border);
-      border-radius: 6px;
-      font-size: 0.73rem;
-      font-weight: 700;
-      color: #ffffff;
-      width: 100%;
+    .contact-wide {
+      grid-column: 1 / -1;
     }
 
-    .license-badge svg {
-      color: var(--accent-teal);
-      flex-shrink: 0;
-      width: 13px;
-      height: 13px;
-    }
-
-    /* Skills List */
-    .skills-list {
+    .personal-meta {
+      margin-top: 0.52rem;
+      padding-top: 0.45rem;
+      border-top: 1px solid var(--line);
       display: flex;
-      flex-direction: column;
-      gap: 0.52rem;
-    }
-
-    .skill-item {
-      display: flex;
-      flex-direction: column;
-      gap: 0.08rem;
-    }
-
-    .skill-title {
-      font-size: 0.74rem;
-      font-weight: 800;
-      color: var(--accent-teal);
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-    }
-
-    .skill-desc {
-      font-size: 0.73rem;
-      color: var(--sidebar-text);
-      line-height: 1.32;
-      font-weight: 500;
-    }
-
-    /* Languages */
-    .lang-list {
-      display: flex;
-      flex-direction: column;
-      gap: 0.30rem;
-    }
-
-    .lang-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.3rem 1.4rem;
+      font-family: var(--font-mono);
       font-size: 0.76rem;
+      color: var(--muted);
     }
 
-    .lang-name {
-      font-weight: 750;
-      color: #ffffff;
-    }
-
-    .lang-level {
-      font-size: 0.73rem;
-      color: var(--accent-teal);
-      font-weight: 600;
-    }
-
-    /* Interests & Personal strengths */
-    .interests-list {
+    .qr-tile {
       display: flex;
       flex-direction: column;
-      gap: 0.44rem;
-    }
-
-    .interest-item {
-      font-size: 0.73rem;
-      line-height: 1.34;
-      color: var(--sidebar-muted);
-    }
-
-    .interest-item strong {
-      color: #ffffff;
-      font-weight: 750;
-      display: inline;
-      margin-right: 0.25rem;
-    }
-
-    /* Portfolio QR Badge */
-    .sidebar-qr-box {
-      margin-top: auto;
-      background: #ffffff;
-      color: var(--navy);
-      border-radius: 8px;
-      padding: 0.50rem 0.65rem;
-      display: flex;
       align-items: center;
-      gap: 0.60rem;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+      gap: 0.3rem;
+      padding: 0.45rem 0.4rem 0.4rem;
+      margin-bottom: 1.05rem;
+      background: var(--bg-canvas);
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      text-align: center;
     }
 
     .qr-img {
-      width: 42px;
-      height: 42px;
-      flex-shrink: 0;
-      border: 1px solid #e2e8f0;
-      border-radius: 4px;
-      padding: 1px;
-    }
-
-    .qr-text-group {
-      text-align: left;
-    }
-
-    .qr-link {
-      font-size: 0.78rem;
-      font-weight: 850;
-      color: var(--brand-dark);
-      text-decoration: none;
+      width: 64px;
+      height: 64px;
       display: block;
-      line-height: 1.2;
+      background: #FFFFFF;
+      padding: 2px;
+      border-radius: 2px;
     }
 
-    .qr-link:hover {
-      text-decoration: underline;
-      color: var(--brand-accent);
-    }
-
-    .qr-caption {
+    .qr-label {
+      font-family: var(--font-mono);
       font-size: 0.64rem;
-      color: var(--muted);
-      line-height: 1.25;
       font-weight: 600;
-      margin-top: 0.08rem;
+      color: var(--accent);
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      line-height: 1.1;
     }
 
-    /* ==========================================================================
-       RIGHT MAIN COLUMN (Crisp, Confident Typography & Harmonious Flow)
-       ========================================================================== */
-    .cv-main {
-      padding: 1.5rem 1.6rem 1.35rem;
+    /* Section Structure */
+    .cv-sections {
       display: flex;
       flex-direction: column;
-      gap: 1.05rem;
-      background: var(--surface);
+      gap: 1.15rem;
+      flex: 1;
     }
 
-    /* Main Section Headings */
-    .main-section-title {
-      font-size: 0.86rem;
-      font-weight: 850;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--navy);
+    .sec-head {
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 0.5rem;
-      margin-bottom: 0.42rem;
-      padding-bottom: 0.22rem;
-      border-bottom: 1.5px solid var(--line);
+      gap: 0.75rem;
+      margin-bottom: 0.58rem;
     }
 
-    .main-section-title::after {
-      content: "";
-      height: 2px;
-      background: var(--brand-accent);
-      width: 24px;
-    }
-
-    /* Professional Profile Text */
-    .profile-statement {
-      font-size: 0.80rem;
-      line-height: 1.44;
-      color: var(--text-dark);
-      text-align: left;
-    }
-
-    /* Project & Experience Entry Cards */
-    .entry-block {
-      margin-bottom: 0.55rem;
-    }
-
-    .entry-block:last-child {
-      margin-bottom: 0;
-    }
-
-    .entry-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 0.40rem;
-      flex-wrap: wrap;
-      margin-bottom: 0.16rem;
-    }
-
-    .entry-heading {
-      font-size: 0.85rem;
-      font-weight: 800;
-      color: var(--navy);
-      letter-spacing: -0.01em;
-    }
-
-    .entry-badge {
-      font-size: 0.70rem;
-      font-weight: 750;
-      color: var(--brand-dark);
-      background: var(--brand-soft);
-      border: 1px solid rgba(15, 118, 110, 0.22);
-      padding: 0.10rem 0.42rem;
-      border-radius: 4px;
+    .sec-title {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--accent);
       white-space: nowrap;
+    }
+
+    .sec-rule {
+      flex: 1;
+      height: 1px;
+      background: var(--line);
+    }
+
+    /* Profile */
+    .profile-text {
+      font-size: 0.91rem;
+      color: var(--text);
+      line-height: 1.54;
+    }
+
+    /* Experience & Projects Entries */
+    .entry + .entry {
+      margin-top: 0.78rem;
+      padding-top: 0.72rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .entry-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .entry-head-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.15rem 0.55rem;
+      min-width: 0;
+    }
+
+    .entry-title {
+      font-family: var(--font-display);
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    .entry-role {
+      font-size: 0.87rem;
+      font-weight: 500;
+      color: var(--accent);
+      line-height: 1.3;
+    }
+
+    .entry-link {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .entry-link:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .entry-date {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 500;
+      color: var(--muted);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .entry-status {
+      font-family: var(--font-mono);
+      font-size: 0.71rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      padding: 0.1rem 0.48rem;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .entry-bullets {
       list-style: none;
+      margin-top: 0.34rem;
       display: flex;
       flex-direction: column;
-      gap: 0.20rem;
-      margin-top: 0.14rem;
+      gap: 0.24rem;
     }
 
     .entry-bullets li {
-      font-size: 0.785rem;
-      line-height: 1.38;
-      color: var(--text);
       position: relative;
-      padding-left: 0.90rem;
-      text-align: left;
+      padding-left: 0.82rem;
+      font-size: 0.885rem;
+      color: var(--text);
+      line-height: 1.46;
     }
 
     .entry-bullets li::before {
-      content: "•";
+      content: "";
       position: absolute;
-      left: 0.1rem;
-      color: var(--brand-accent);
-      font-weight: 900;
-      font-size: 0.85rem;
-      line-height: 1;
-      top: 0.05rem;
+      left: 0;
+      top: 0.56em;
+      width: 5px;
+      height: 1.5px;
+      background: var(--accent);
     }
 
-    /* Education Item */
+    /* Two-Column Education Grid */
     .edu-grid {
-      display: flex;
-      flex-direction: column;
-      gap: 0.48rem;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.6rem;
     }
 
-    .edu-item {
-      display: flex;
-      flex-direction: column;
+    .edu-card {
+      min-width: 0;
     }
 
-    .edu-title-row {
+    .edu-top {
       display: flex;
-      justify-content: space-between;
       align-items: baseline;
+      justify-content: space-between;
+      gap: 0.65rem;
     }
 
     .edu-degree {
+      font-family: var(--font-display);
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.28;
+    }
+
+    .edu-school {
+      margin-top: 0.14rem;
       font-size: 0.84rem;
-      font-weight: 800;
-      color: var(--navy);
+      font-weight: 500;
+      color: var(--accent);
+      line-height: 1.32;
     }
 
-    .edu-institution {
-      font-size: 0.76rem;
-      font-weight: 700;
-      color: var(--brand-accent);
-      margin-top: 0.04rem;
-    }
-
-    .edu-details {
-      font-size: 0.77rem;
+    .edu-detail {
+      margin-top: 0.2rem;
+      font-size: 0.84rem;
       color: var(--text);
-      line-height: 1.36;
-      margin-top: 0.08rem;
-      text-align: left;
+      line-height: 1.42;
     }
 
-    .edu-details strong {
-      color: var(--navy);
-    }
-
-    /* Work Experience subhead */
-    .work-subhead {
-      font-size: 0.76rem;
-      font-weight: 700;
-      color: var(--brand-accent);
-      margin-bottom: 0.16rem;
-    }
-
-    /* References Bar */
-    .references-callout {
-      margin-top: auto;
-      padding: 0.42rem 0.75rem;
-      background: #f8fafc;
-      border-left: 3.5px solid var(--brand-accent);
-      border-radius: 0 4px 4px 0;
-      font-size: 0.76rem;
-      font-weight: 750;
-      color: var(--navy);
+    /* Certifications */
+    .cert-list {
       display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-top: 1px solid rgba(226, 232, 240, 0.6);
-      border-right: 1px solid rgba(226, 232, 240, 0.6);
-      border-bottom: 1px solid rgba(226, 232, 240, 0.6);
+      flex-direction: column;
+      gap: 0.32rem;
     }
 
-    .ref-status {
+    .cert-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.885rem;
+      line-height: 1.38;
+    }
+
+    .cert-name {
       font-weight: 600;
+      color: var(--ink);
+    }
+
+    .cert-meta {
+      font-weight: 400;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+
+    /* Skills Matrix (Clean Key-Value Rows) */
+    .skills-table {
+      display: flex;
+      flex-direction: column;
+      gap: 0.34rem;
+    }
+
+    .skill-row {
+      display: grid;
+      grid-template-columns: 148px minmax(0, 1fr);
+      gap: 0.85rem;
+      align-items: baseline;
+      font-size: 0.87rem;
+      line-height: 1.4;
+    }
+
+    .skill-cat {
+      font-family: var(--font-mono);
       font-size: 0.74rem;
-      color: var(--brand-accent);
+      font-weight: 600;
+      color: var(--ink);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .skill-items {
+      color: var(--text);
+    }
+
+    /* Bottom Two-Column Row: Languages + Interests */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 1.8rem;
+      align-items: start;
+    }
+
+    .lang-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.32rem 1.25rem;
+    }
+
+    .lang-item {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.45rem;
+      padding-bottom: 0.24rem;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.86rem;
+    }
+
+    .lang-name {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .lang-level {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    .interests-text {
+      font-size: 0.865rem;
+      color: var(--text);
+      line-height: 1.48;
+    }
+
+    /* Footer */
+    .cv-footer-note {
+      margin-top: auto;
+      padding-top: 0.7rem;
+      border-top: 1px solid var(--line);
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .cv-footer-status {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--accent);
+      white-space: nowrap;
     }
 
     /* ==========================================================================
-       PRINT & PDF OPTIMIZATION (@media print)
-       Exact 1-Page A4 Precision Layout (Zero cut-off, Perfectly filled)
+       Responsive Screen View
        ========================================================================== */
-    @media print {
-      @page {
-        size: A4 portrait;
-        margin: 0;
+    @media screen and (max-width: 740px) {
+      .cv-page {
+        padding: 1.45rem 1.25rem;
       }
 
-      *, *::before, *::after {
-        box-sizing: border-box !important;
+      .cv-header {
+        grid-template-columns: 104px minmax(0, 1fr);
+        gap: 1rem;
+      }
+
+      .qr-tile {
+        display: none;
+      }
+
+      .portrait-frame {
+        width: 104px;
+        height: 122px;
+      }
+
+      .candidate-name {
+        font-size: 1.65rem;
+      }
+
+      .contact-grid,
+      .edu-grid,
+      .bottom-grid,
+      .skill-row {
+        grid-template-columns: 1fr;
+      }
+
+      .skill-row {
+        gap: 0.12rem;
+      }
+
+      .entry-head {
+        flex-direction: column;
+        gap: 0.2rem;
+      }
+
+      .cv-footer-note {
+        flex-direction: column;
+        gap: 0.25rem;
+      }
+    }
+
+    /* ==========================================================================
+       Single-Page A4 Print / PDF Rules (Generous Readable Typography)
+       ========================================================================== */
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      * {
         -webkit-print-color-adjust: exact !important;
         print-color-adjust: exact !important;
       }
 
-      html, body {
-        width: 210mm !important;
-        height: 297mm !important;
-        max-height: 297mm !important;
+      html,
+      body {
+        width: 210mm;
+        height: 297mm;
         margin: 0 !important;
         padding: 0 !important;
-        background: #ffffff !important;
+        background: #FFFFFF !important;
         overflow: hidden !important;
       }
 
@@ -662,289 +671,203 @@
       }
 
       .cv-page {
-        width: 210mm !important;
-        height: 297mm !important;
-        max-height: 297mm !important;
-        min-height: 297mm !important;
-        margin: 0 !important;
-        border: none !important;
-        border-radius: 0 !important;
-        box-shadow: none !important;
-        display: grid !important;
-        grid-template-columns: 69mm 141mm !important;
-        overflow: hidden !important;
-        page-break-after: avoid !important;
-        page-break-inside: avoid !important;
+        width: 210mm;
+        min-height: 297mm;
+        max-height: 297mm;
+        max-width: none;
+        margin: 0;
+        border: 0;
+        border-top: 2.5pt solid var(--accent);
+        border-radius: 0;
+        padding: 9mm 13mm 8.5mm;
+        gap: 3.2mm;
+        overflow: hidden;
       }
 
-      .cv-sidebar {
-        background: #113f3c !important;
-        padding: 8mm 5.5mm 7.5mm 5.5mm !important;
-        gap: 5.0mm !important;
-        display: flex !important;
-        flex-direction: column !important;
-        height: 297mm !important;
-        max-height: 297mm !important;
-        border-right: 1px solid rgba(0, 0, 0, 0.1) !important;
-        overflow: hidden !important;
+      .cv-header {
+        grid-template-columns: 33mm minmax(0, 1fr) 19.5mm;
+        gap: 4.8mm;
+        padding-bottom: 0;
+        align-items: end;
       }
 
-      .photo-wrapper {
-        width: 94px !important;
-        height: 94px !important;
-        margin: 0 auto 0.50rem !important;
+      .portrait-frame {
+        width: 33mm;
+        height: 38mm;
+        padding: 0;
+        border: 0;
+        border-radius: 0;
+        background: transparent;
       }
 
-      .sidebar-profile {
-        padding-bottom: 0.50rem !important;
+      .header-main {
+        padding-bottom: 3.1mm;
       }
 
       .candidate-name {
-        font-size: 1.30rem !important;
-        line-height: 1.15 !important;
+        font-size: 20.5pt;
       }
 
-      .candidate-role {
-        font-size: 0.83rem !important;
-        margin-top: 0.22rem !important;
-      }
-
-      .candidate-subrole {
-        font-size: 0.73rem !important;
-        margin-top: 0.10rem !important;
-      }
-
-      .sidebar-heading {
-        font-size: 0.75rem !important;
-        margin-bottom: 0.32rem !important;
-        padding-bottom: 0.16rem !important;
-      }
-
-      .contact-list {
-        gap: 0.34rem !important;
+      .contact-grid {
+        margin-top: 1.8mm;
+        gap: 0.9mm 4.2mm;
       }
 
       .contact-item {
-        font-size: 0.75rem !important;
-        gap: 0.48rem !important;
-        line-height: 1.28 !important;
+        font-size: 8.4pt;
+        gap: 1.5mm;
       }
 
       .contact-item svg {
-        width: 13px !important;
-        height: 13px !important;
+        width: 3.1mm;
+        height: 3.1mm;
       }
 
-      .license-badge {
-        margin-top: 0.38rem !important;
-        padding: 0.26rem 0.48rem !important;
-        font-size: 0.72rem !important;
-        gap: 0.42rem !important;
+      .personal-meta {
+        margin-top: 1.6mm;
+        padding-top: 1.4mm;
+        gap: 0.8mm 5mm;
+        font-size: 7.5pt;
       }
 
-      .license-badge svg {
-        width: 13px !important;
-        height: 13px !important;
-      }
-
-      .skills-list {
-        gap: 0.48rem !important;
-      }
-
-      .skill-item {
-        gap: 0.06rem !important;
-      }
-
-      .skill-title {
-        font-size: 0.73rem !important;
-      }
-
-      .skill-desc {
-        font-size: 0.72rem !important;
-        line-height: 1.28 !important;
-      }
-
-      .lang-list {
-        gap: 0.26rem !important;
-      }
-
-      .lang-row {
-        font-size: 0.75rem !important;
-      }
-
-      .lang-level {
-        font-size: 0.72rem !important;
-      }
-
-      .interests-list {
-        gap: 0.42rem !important;
-      }
-
-      .interest-item {
-        font-size: 0.71rem !important;
-        line-height: 1.30 !important;
-      }
-
-      .interest-item strong {
-        display: inline !important;
-        margin-right: 0.22rem !important;
-        font-size: 0.72rem !important;
-      }
-
-      .sidebar-qr-box {
-        margin-top: auto !important;
-        padding: 0.45rem 0.60rem !important;
-        gap: 0.55rem !important;
-        background: #ffffff !important;
-        border-radius: 6px !important;
+      .qr-tile {
+        padding: 1.3mm 1.2mm 1.1mm;
+        margin-bottom: 3.1mm;
+        gap: 0.8mm;
+        border-radius: 1.3mm;
       }
 
       .qr-img {
-        width: 40px !important;
-        height: 40px !important;
+        width: 16mm;
+        height: 16mm;
       }
 
-      .qr-link {
-        font-size: 0.76rem !important;
+      .qr-label {
+        font-size: 5.9pt;
       }
 
-      .qr-caption {
-        font-size: 0.62rem !important;
+      .cv-sections {
+        gap: 3.1mm;
       }
 
-      /* Main Content Print Adjustments */
-      .cv-main {
-        padding: 8mm 9mm 7.5mm 9mm !important;
-        gap: 4.8mm !important;
-        display: flex !important;
-        flex-direction: column !important;
-        height: 297mm !important;
-        max-height: 297mm !important;
-        overflow: hidden !important;
+      .sec-head {
+        gap: 2.6mm;
+        margin-bottom: 1.5mm;
       }
 
-      .main-section-title {
-        font-size: 0.84rem !important;
-        margin-bottom: 0.28rem !important;
-        padding-bottom: 0.16rem !important;
-        letter-spacing: 0.05em !important;
+      .sec-title {
+        font-size: 7.6pt;
       }
 
-      .main-section-title::after {
-        width: 22px !important;
-        height: 2px !important;
+      .profile-text {
+        font-size: 8.7pt;
+        line-height: 1.4;
       }
 
-      .profile-statement {
-        font-size: 0.785rem !important;
-        line-height: 1.42 !important;
+      .entry + .entry {
+        margin-top: 1.9mm;
+        padding-top: 1.75mm;
       }
 
-      .entry-block {
-        margin-bottom: 0.46rem !important;
-        break-inside: avoid !important;
+      .entry-title {
+        font-size: 9.4pt;
       }
 
-      .entry-block:last-child {
-        margin-bottom: 0 !important;
+      .entry-role {
+        font-size: 8.4pt;
       }
 
-      .entry-top {
-        margin-bottom: 0.12rem !important;
+      .entry-link,
+      .entry-date {
+        font-size: 7.4pt;
       }
 
-      .entry-heading {
-        font-size: 0.83rem !important;
-      }
-
-      .entry-badge {
-        font-size: 0.69rem !important;
-        padding: 0.08rem 0.38rem !important;
-        background: #e6f7f5 !important;
-        color: #0b5f59 !important;
+      .entry-status {
+        font-size: 6.9pt;
+        padding: 0.35mm 1.8mm;
       }
 
       .entry-bullets {
-        gap: 0.16rem !important;
-        margin-top: 0.10rem !important;
+        margin-top: 0.9mm;
+        gap: 0.65mm;
       }
 
       .entry-bullets li {
-        font-size: 0.77rem !important;
-        line-height: 1.35 !important;
-        padding-left: 0.88rem !important;
-      }
-
-      .entry-bullets li::before {
-        font-size: 0.80rem !important;
-        top: 0.03rem !important;
-      }
-
-      .work-subhead {
-        font-size: 0.74rem !important;
-        margin-bottom: 0.12rem !important;
+        padding-left: 2.8mm;
+        font-size: 8.55pt;
+        line-height: 1.36;
       }
 
       .edu-grid {
-        gap: 0.38rem !important;
+        gap: 5.5mm;
       }
 
       .edu-degree {
-        font-size: 0.82rem !important;
+        font-size: 9.1pt;
       }
 
-      .edu-institution {
-        font-size: 0.74rem !important;
-        margin-top: 0.03rem !important;
+      .edu-school,
+      .edu-detail {
+        font-size: 8.15pt;
+        line-height: 1.34;
       }
 
-      .edu-details {
-        font-size: 0.75rem !important;
-        line-height: 1.32 !important;
-        margin-top: 0.06rem !important;
+      .cert-list {
+        gap: 0.9mm;
       }
 
-      .references-callout {
-        margin-top: auto !important;
-        padding: 0.36rem 0.70rem !important;
-        font-size: 0.74rem !important;
-        background: #f8fafc !important;
+      .cert-row {
+        font-size: 8.55pt;
       }
 
-      .ref-status {
-        font-size: 0.72rem !important;
-      }
-    }
-
-    /* Mobile Responsive Layout for small screens */
-    @media (max-width: 820px) {
-      body {
-        padding: 0.75rem 0.5rem;
+      .cert-meta {
+        font-size: 8pt;
       }
 
-      .action-bar {
-        margin-bottom: 0.75rem;
-        justify-content: space-between;
+      .skills-table {
+        gap: 0.9mm;
       }
 
-      .action-controls {
-        width: 100%;
-        justify-content: flex-start;
+      .skill-row {
+        grid-template-columns: 35mm minmax(0, 1fr);
+        gap: 2.8mm;
+        font-size: 8.45pt;
+        line-height: 1.34;
       }
 
-      .cv-page {
-        grid-template-columns: 1fr;
-        min-height: auto;
+      .skill-cat {
+        font-size: 7.2pt;
       }
 
-      .cv-sidebar {
-        border-right: none;
-        border-bottom: 2px solid var(--sidebar-border);
-        padding: 1.3rem 1.1rem;
+      .bottom-grid {
+        gap: 6mm;
       }
 
-      .cv-main {
-        padding: 1.3rem 1.1rem;
+      .lang-grid {
+        gap: 0.9mm 4mm;
+      }
+
+      .lang-item {
+        padding-bottom: 0.7mm;
+        font-size: 8.35pt;
+      }
+
+      .lang-level {
+        font-size: 7.3pt;
+      }
+
+      .interests-text {
+        font-size: 8.35pt;
+        line-height: 1.38;
+      }
+
+      .cv-footer-note {
+        padding-top: 1.9mm;
+        font-size: 7.8pt;
+      }
+
+      .cv-footer-status {
+        font-size: 7.3pt;
       }
     }
   </style>
@@ -952,10 +875,12 @@
 
 <body>
 
-  <!-- Action Toolbar (Hidden during Print) -->
+  <!-- Screen Toolbar (Hidden when printing) -->
   <aside class="action-bar" aria-label="Handlinger" data-cv-i18n-attr="aria-label:action_bar_aria">
-    <a id="cv-back-link" href="index.html" class="btn-action btn-back" title="Tilbake til nettsiden" data-cv-i18n-attr="title:action_back_title">
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <a id="cv-back-link" href="index.html?lang=no" class="btn-action btn-back" title="Tilbake til porteføljen"
+      data-cv-i18n-attr="title:action_back_title">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <line x1="19" y1="12" x2="5" y2="12"></line>
         <polyline points="12 19 5 12 12 5"></polyline>
       </svg>
@@ -963,45 +888,30 @@
     </a>
 
     <div class="action-controls">
-      <div class="cv-lang-switcher" role="group" aria-label="Velg språk for CV" data-cv-i18n-attr="aria-label:lang_switcher_aria">
-        <button class="cv-lang-btn is-active" type="button" data-cv-lang="no" aria-pressed="true" title="Norsk">
-          <svg class="cv-lang-flag" viewBox="0 0 640 480" width="16" height="12" aria-hidden="true">
-            <path fill="#ba0c2f" d="M0 0h640v480H0z" />
-            <path fill="#fff" d="M180 0h120v480H180zM0 180h640v120H0z" />
-            <path fill="#00205b" d="M210 0h60v480h-60zM0 210h640v60H0z" />
-          </svg>
-          <span>NO</span>
-        </button>
-        <button class="cv-lang-btn" type="button" data-cv-lang="en" aria-pressed="false" title="English">
-          <svg class="cv-lang-flag" viewBox="0 0 640 480" width="16" height="12" aria-hidden="true">
-            <path fill="#012169" d="M0 0h640v480H0z" />
-            <path fill="#FFF" d="m75 0 245 180L565 0h75v60L435 240l205 180v60h-75L320 300 75 480H0v-60l205-180L0 60V0h75z" />
-            <path fill="#C8102E" d="m424 288 216 158v34h-46L378 322zm-208 0L0 446v34h46l216-158zm0-96L0 34V0h46l216 158zm208 0L640 34V0h-46L378 158z" />
-            <path fill="#FFF" d="M240 0h160v480H240zM0 160h640v160H0z" />
-            <path fill="#C8102E" d="M272 0h96v480h-96zM0 192h640v96H0z" />
-          </svg>
-          <span>EN</span>
-        </button>
-        <button class="cv-lang-btn" type="button" data-cv-lang="pl" aria-pressed="false" title="Polski">
-          <svg class="cv-lang-flag" viewBox="0 0 640 480" width="16" height="12" aria-hidden="true">
-            <path fill="#fff" d="M0 0h640v240H0z" />
-            <path fill="#dc143c" d="M0 240h640v240H0z" />
-          </svg>
-          <span>PL</span>
-        </button>
+      <div class="cv-lang-switcher" role="group" aria-label="Velg språk for CV"
+        data-cv-i18n-attr="aria-label:lang_switcher_aria">
+        <button class="cv-lang-btn is-active" type="button" data-cv-lang="no" aria-pressed="true"
+          title="Norsk">NO</button>
+        <button class="cv-lang-btn" type="button" data-cv-lang="en" aria-pressed="false" title="English">EN</button>
+        <button class="cv-lang-btn" type="button" data-cv-lang="pl" aria-pressed="false" title="Polski">PL</button>
       </div>
 
-      <a id="cv-download-btn" href="assets/Filip_Niewiadomski_CV_NO.pdf" download="Filip_Niewiadomski_CV_NO.pdf" class="btn-action btn-download" title="Last ned CV som PDF" data-cv-i18n-attr="title:action_download_title">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <a id="cv-download-btn" href="assets/Filip_Niewiadomski_CV_NO.pdf" download="Filip_Niewiadomski_CV_NO.pdf"
+        class="btn-action btn-download" title="Last ned norsk CV som PDF"
+        data-cv-i18n-attr="title:action_download_title">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
           <polyline points="7 10 12 15 17 10"></polyline>
           <line x1="12" y1="15" x2="12" y2="3"></line>
         </svg>
-        <span data-cv-i18n="action_download">Last ned PDF</span>
+        <span data-cv-i18n="action_download">Last ned PDF (Norsk)</span>
       </a>
 
-      <button type="button" onclick="window.print()" class="btn-action btn-print" title="Skriv ut eller lagre som PDF" data-cv-i18n-attr="title:action_print_title">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <button type="button" onclick="window.print()" class="btn-action btn-print" title="Skriv ut eller lagre som PDF"
+        data-cv-i18n-attr="title:action_print_title">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <polyline points="6 9 6 2 18 2 18 9"></polyline>
           <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
           <rect x="6" y="14" width="12" height="8"></rect>
@@ -1011,250 +921,328 @@
     </div>
   </aside>
 
-  <!-- Master Single-Page CV Container -->
-  <div class="cv-page">
-    
-    <!-- LEFT SIDEBAR (Solid Deep Teal #113f3c) -->
-    <aside class="cv-sidebar">
-      
-      <!-- Profile Header -->
-      <section class="sidebar-profile">
-        <div class="photo-wrapper">
-          <img src="assets/profile.jpg" alt="Filip Niewiadomski" class="profile-photo">
-        </div>
-        <h1 class="candidate-name">Filip Niewiadomski</h1>
-        <div class="candidate-role" data-cv-i18n="candidate_role">Junior Software Developer</div>
-        <div class="candidate-subrole" data-cv-i18n="candidate_subrole">Fullstack, Data &amp; Business Intelligence</div>
-      </section>
+  <!-- Single-Page Full-Width Editorial CV -->
+  <article class="cv-page">
 
-      <!-- Contact Information -->
-      <section>
-        <h2 class="sidebar-heading" data-cv-i18n="sidebar_contact">Kontakt</h2>
-        <ul class="contact-list">
-          <li class="contact-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-              <circle cx="12" cy="10" r="3"></circle>
-            </svg>
-            <span data-cv-i18n="contact_location">Sarpsborg, Norge</span>
-          </li>
-          <li class="contact-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- HEADER -->
+    <header class="cv-header">
+      <div class="portrait-frame">
+        <img src="assets/cv-portrait.png" alt="Filip Dominik Niewiadomski" class="portrait-img">
+      </div>
+
+      <div class="header-main">
+        <h1 class="candidate-name">Filip Niewiadomski</h1>
+
+        <div class="contact-grid">
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
               <polyline points="22,6 12,13 2,6"></polyline>
             </svg>
             <a href="mailto:filipos123.91@gmail.com">filipos123.91@gmail.com</a>
-          </li>
-          <li class="contact-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </div>
+
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+              </path>
             </svg>
             <a href="tel:+4748510268">+47 485 10 268</a>
-          </li>
-          <li class="contact-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          </div>
+
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
               <circle cx="12" cy="12" r="10"></circle>
               <line x1="2" y1="12" x2="22" y2="12"></line>
-              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1 4-10 15.3 15.3 0 0 1 4-10z"></path>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+              </path>
             </svg>
             <a href="https://fifieusz.github.io" target="_blank" rel="noopener noreferrer">fifieusz.github.io</a>
-          </li>
-        </ul>
-
-        <!-- Driver's License in Dedicated Badge -->
-        <div class="license-badge">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
-            <circle cx="7" cy="12" r="2"></circle>
-            <path d="M15 9h4M15 13h4M15 17h2"></path>
-          </svg>
-          <span data-cv-i18n="license_text">Førerkort: Klasse B (Personbil)</span>
-        </div>
-      </section>
-
-      <!-- Technical Skills (Clean, Human, Typographic Presentation) -->
-      <section>
-        <h2 class="sidebar-heading" data-cv-i18n="sidebar_skills">Ferdigheter</h2>
-        <div class="skills-list">
-          
-          <div class="skill-item">
-            <div class="skill-title" data-cv-i18n="skill_1_title">Programmering &amp; Web</div>
-            <div class="skill-desc" data-cv-i18n="skill_1_desc">Python, TypeScript, JavaScript, Java, HTML5, CSS3, REST API</div>
           </div>
 
-          <div class="skill-item">
-            <div class="skill-title" data-cv-i18n="skill_2_title">Data, BI &amp; Analyse</div>
-            <div class="skill-desc" data-cv-i18n="skill_2_desc">SQL / MySQL, Power BI, DAX, PySpark, Datavarehus, ETL</div>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+            <a href="https://www.linkedin.com/in/filip-niewiadomski-450096417/" target="_blank"
+              rel="noopener noreferrer">linkedin.com/in/filip-niewiadomski</a>
           </div>
 
-          <div class="skill-item">
-            <div class="skill-title" data-cv-i18n="skill_3_title">DevOps &amp; Metodikk</div>
-            <div class="skill-desc" data-cv-i18n="skill_3_desc">Docker, Git &amp; GitHub, CI/CD, Linux, Scrum / Smidig</div>
-          </div>
-
-          <div class="skill-item">
-            <div class="skill-title" data-cv-i18n="skill_4_title">Design &amp; Formidling</div>
-            <div class="skill-desc" data-cv-i18n="skill_4_desc">UI/UX (Figma), DaVinci Resolve, Premiere Pro, Photoshop</div>
-          </div>
-
-        </div>
-      </section>
-
-      <!-- Languages -->
-      <section>
-        <h2 class="sidebar-heading" data-cv-i18n="sidebar_languages">Språk</h2>
-        <div class="lang-list">
-          <div class="lang-row">
-            <span class="lang-name" data-cv-i18n="lang_no_name">Norsk</span>
-            <span class="lang-level" data-cv-i18n="lang_no_level">Morsmål</span>
-          </div>
-          <div class="lang-row">
-            <span class="lang-name" data-cv-i18n="lang_pl_name">Polsk</span>
-            <span class="lang-level" data-cv-i18n="lang_pl_level">Morsmål</span>
-          </div>
-          <div class="lang-row">
-            <span class="lang-name" data-cv-i18n="lang_en_name">Engelsk</span>
-            <span class="lang-level" data-cv-i18n="lang_en_level">Flytende</span>
+          <div class="contact-item contact-wide">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span data-cv-i18n="contact_location">Sarpsborg, Norge (Kontor, hybrid, remote eller flytting til utlandet)</span>
           </div>
         </div>
-      </section>
 
-      <!-- Interests & Personal Strengths -->
-      <section>
-        <h2 class="sidebar-heading" data-cv-i18n="sidebar_interests">Interesser &amp; Personlig</h2>
-        <div class="interests-list">
-          <div class="interest-item" data-cv-i18n-html="interest_1">
-            <strong>Skaperglede &amp; Video:</strong> Erfaring med DaVinci Resolve og Premiere Pro til visuell formidling og presentasjoner.
-          </div>
-          <div class="interest-item" data-cv-i18n-html="interest_2">
-            <strong>Teknologi &amp; Utvikling:</strong> Lidenskap for ny maskinvare, programvare og praktisk bruk av AI i arbeidsflyten.
-          </div>
-          <div class="interest-item" data-cv-i18n-html="interest_3">
-            <strong>Aktivitet &amp; Sosialt:</strong> Glad i turer/camping, alpint/ski, skating, styrketrening og sosialt samvær.
-          </div>
-        </div>
-      </section>
-
-      <!-- Compact QR Code Card -->
-      <div class="sidebar-qr-box">
-        <img src="assets/portfolio-qr.svg" alt="Portefølje QR" class="qr-img" data-cv-i18n-attr="alt:qr_alt">
-        <div class="qr-text-group">
-          <a href="https://fifieusz.github.io" target="_blank" rel="noopener noreferrer" class="qr-link">fifieusz.github.io</a>
-          <div class="qr-caption" data-cv-i18n="qr_caption">Skann for live-demoer og alle prosjekter</div>
+        <div class="personal-meta">
+          <span data-cv-i18n="meta_age">Alder: 22</span>
+          <span data-cv-i18n="meta_license">Førerkort: Klasse B</span>
         </div>
       </div>
 
-    </aside>
+      <a href="https://fifieusz.github.io" target="_blank" rel="noopener noreferrer" class="qr-tile"
+        title="fifieusz.github.io">
+        <img src="assets/portfolio-qr.svg" alt="Portefølje QR-kode" class="qr-img" data-cv-i18n-attr="alt:qr_alt">
+        <span class="qr-label" data-cv-i18n="qr_label">Portefølje</span>
+      </a>
+    </header>
 
-    <!-- RIGHT MAIN CONTENT (Pure White) -->
-    <main class="cv-main">
-      
-      <!-- Faglig Profil -->
+    <!-- FULL-WIDTH SECTIONS -->
+    <main class="cv-sections">
+
+      <!-- Profile -->
       <section>
-        <h2 class="main-section-title" data-cv-i18n="section_profile">Faglig Profil</h2>
-        <p class="profile-statement" data-cv-i18n-html="profile_statement">
-          Helt siden jeg var liten har jeg hatt en brennende lidenskap for datamaskiner, teknologi og digital skaperglede – enten det handlet om å utforske programvare, eksperimentere med videoredigering eller bygge ting fra bunnen av. Denne nysgjerrigheten førte meg naturlig til studiene innen informasjonssystemer med fordypning i <strong>Software Engineering og Business Intelligence</strong> ved Høgskolen i Østfold. Gjennom studiene og egne prosjekter har jeg bygget solid praktisk erfaring innen fullstack-utvikling, stordataanalyse, databasedesign og smidig prosjektmetodikk. Jeg trives i skjæringspunktet mellom forretningsforståelse og kode, og motiveres av å omsette reelle behov til intuitive, skalerbare og robuste IT-løsninger.
+        <div class="sec-head">
+          <h2 class="sec-title" data-cv-i18n="section_profile">Profil</h2>
+          <span class="sec-rule" aria-hidden="true"></span>
+        </div>
+        <p class="profile-text" data-cv-i18n="profile_statement">
+          Praktisk anlagt nyutdannet innen IT som kombinerer programvareutvikling, dataanalyse og praktisk trening i cybersikkerhet. Trives godt med å sette meg inn i ekte kodebaser, analysere data og logger, eller bidra til tryggere systemer. Ser etter en juniorstilling innen cybersikkerhet, utvikling, data/BI eller IT-drift, og er åpen for både hjemmekontor og å flytte til utlandet.
         </p>
       </section>
 
-      <!-- Praktiske IT-Prosjekter (Eksempler) -->
+      <!-- Experience -->
       <section>
-        <h2 class="main-section-title" data-cv-i18n="section_projects">Praktiske IT-Prosjekter (Eksempler)</h2>
+        <div class="sec-head">
+          <h2 class="sec-title" data-cv-i18n="section_experience">Erfaring</h2>
+          <span class="sec-rule" aria-hidden="true"></span>
+        </div>
 
-        <!-- CoachAI -->
-        <article class="entry-block">
-          <div class="entry-top">
-            <h3 class="entry-heading" data-cv-i18n="proj_1_title">CoachAI – Fullstack AI Plattform</h3>
-            <span class="entry-badge" data-cv-i18n="proj_1_badge">Bacheloroppgave · 2026</span>
+        <div class="entry">
+          <div class="entry-head">
+            <div class="entry-head-left">
+              <h3 class="entry-title">CoachAI</h3>
+              <span class="entry-role" data-cv-i18n="exp_1_role">Studentutvikler, bachelorprosjekt (ekstern oppdragsgiver)</span>
+              <a class="entry-link" href="https://www.coachai.no/" target="_blank"
+                rel="noopener noreferrer">coachai.no</a>
+            </div>
+            <span class="entry-date" data-cv-i18n="exp_1_date">Vår 2026</span>
           </div>
           <ul class="entry-bullets">
-            <li data-cv-i18n="proj_1_b1">Utviklet en fullstack AI-støttet plattform for coaching og kundeservice med tale-til-tekst og AI-modeller i samarbeid med ekstern oppdragsgiver.</li>
-            <li data-cv-i18n="proj_1_b2">Ansvarlig for systemarkitektur, REST API-er i Python/TypeScript, containerisering med Docker for skalerbarhet, og smidig Scrum-prosjektstyring.</li>
-            <li data-cv-i18n="proj_1_b3">Gjennomførte brukersentrerte tester, kravspesifikasjon og kontinuerlig teknisk optimalisering med svært gode tilbakemeldinger fra oppdragsgiver.</li>
+            <li data-cv-i18n="exp_1_b1">
+              Halvårsprosjekt gjennomført på kontrakt med bachelorgruppen for ekstern oppdragsgiver, med jevnlige kundemøter og kravavklaring.
+            </li>
+            <li data-cv-i18n="exp_1_b2">
+              Bygde en fungerende AI-prototype for coaching og kundeservice i TypeScript, Python og Docker med svært god tilbakemelding fra kunden.
+            </li>
           </ul>
-        </article>
+        </div>
 
-        <!-- Big Data -->
-        <article class="entry-block">
-          <div class="entry-top">
-            <h3 class="entry-heading" data-cv-i18n="proj_2_title">Big Data: Vær- og Trafikkulykkeanalyse i USA</h3>
-            <span class="entry-badge" data-cv-i18n="proj_2_badge">Stordataanalyse · 2024</span>
+        <div class="entry">
+          <div class="entry-head">
+            <div class="entry-head-left">
+              <h3 class="entry-title" data-cv-i18n="exp_2_title">Hasle barnehage, Sarpsborg</h3>
+              <span class="entry-role" data-cv-i18n="exp_2_role">Renholder (2022–nå) og tilkallingsvikar (2023–nå)</span>
+            </div>
+            <span class="entry-date" data-cv-i18n="exp_2_date">2022–nå</span>
           </div>
           <ul class="entry-bullets">
-            <li data-cv-i18n="proj_2_b1">Effisient prosessering, datavasking og mønsteranalyse av over 7,7 millioner datapunkter over 6 år ved hjelp av PySpark og Apache Zeppelin.</li>
-            <li data-cv-i18n="proj_2_b2">Utviklet optimaliserte distribuerte spørringer og visualiseringer for å avdekke signifikante korrelasjoner mellom ekstremvær og ulykkesrisiko.</li>
+            <li data-cv-i18n="exp_2_b1">
+              Jobbet fast ved siden av hele bachelorstudiet, med fokus på pålitelig oppmøte og selvstendig gjennomføring av daglige oppgaver.
+            </li>
+            <li data-cv-i18n="exp_2_b2">
+              Stilt opp for kolleger på tvers av avdelinger når teamet trengte en ekstra hånd i en travel hverdag.
+            </li>
           </ul>
-        </article>
-
-        <!-- Business Intelligence -->
-        <article class="entry-block">
-          <div class="entry-top">
-            <h3 class="entry-heading" data-cv-i18n="proj_3_title">Business Intelligence: Salgsanalyse (Komplett.no)</h3>
-            <span class="entry-badge" data-cv-i18n="proj_3_badge">Data &amp; BI · 2024</span>
-          </div>
-          <ul class="entry-bullets">
-            <li data-cv-i18n="proj_3_b1">Bygget en helhetlig Business Intelligence-løsning og beslutningsstøttesystem for analyse av salgsutvikling og kundeadferd mellom 2023 og 2024.</li>
-            <li data-cv-i18n="proj_3_b2">Gjennomførte ETL-prosesser i Power Query og implementerte avanserte DAX-målinger for dyp innsikt i omsetningsdrivere og marginer.</li>
-          </ul>
-        </article>
-      </section>
-
-      <!-- Arbeidserfaring -->
-      <section>
-        <h2 class="main-section-title" data-cv-i18n="section_experience">Arbeidserfaring</h2>
-        
-        <article class="entry-block">
-          <div class="entry-top">
-            <h3 class="entry-heading" data-cv-i18n="exp_1_title">Renholder &amp; Tilkallingsvikar</h3>
-            <span class="entry-badge" data-cv-i18n="exp_1_badge">2022 – Nå</span>
-          </div>
-          <div class="work-subhead" data-cv-i18n="exp_1_subhead">Hasle barnehage, Sarpsborg</div>
-          <ul class="entry-bullets">
-            <li data-cv-i18n="exp_1_b1">Pålitelig og strukturert deltidsarbeid utført parallelt med krevende fulltidsstudier.</li>
-            <li data-cv-i18n="exp_1_b2">Selvstendig gjennomføring av oppgaver med høyt fokus på kvalitet, punktlighet og tillit.</li>
-            <li data-cv-i18n="exp_1_b3">Aktivt teamsamarbeid, omsorg, ansvarsbevissthet og evne til rask omstilling i et hektisk arbeidsmiljø.</li>
-          </ul>
-        </article>
-      </section>
-
-      <!-- Utdanning -->
-      <section>
-        <h2 class="main-section-title" data-cv-i18n="section_education">Utdanning</h2>
-        
-        <div class="edu-grid">
-          <article class="edu-item">
-            <div class="edu-title-row">
-              <h3 class="edu-degree" data-cv-i18n="edu_1_degree">Bachelor i informasjonssystemer</h3>
-              <span class="entry-badge">2023 – 2026</span>
-            </div>
-            <div class="edu-institution" data-cv-i18n="edu_1_inst">Høgskolen i Østfold, Halden</div>
-            <div class="edu-details" data-cv-i18n-html="edu_1_details">
-              <strong>Fordypning:</strong> Software Engineering &amp; Business Intelligence.<br>
-              Fokus på fullstack programvareutvikling, databaser, dataanalyse, AI og smidig prosjektmetodikk.
-            </div>
-          </article>
-
-          <article class="edu-item">
-            <div class="edu-title-row">
-              <h3 class="edu-degree" data-cv-i18n="edu_2_degree">Studiespesialisering</h3>
-              <span class="entry-badge">2020 – 2023</span>
-            </div>
-            <div class="edu-institution" data-cv-i18n="edu_2_inst">St. Olav VGS, Sarpsborg</div>
-            <div class="edu-details" data-cv-i18n="edu_2_details">
-              Medlem av elevrådet alle 3 årene.
-            </div>
-          </article>
         </div>
       </section>
 
-      <!-- Referanser -->
-      <section class="references-callout">
-        <span data-cv-i18n="ref_text">Referanser oppgis ved forespørsel.</span>
-        <span class="ref-status" data-cv-i18n="ref_status">Tilgjengelig for snarlig tiltredelse</span>
+      <!-- Selected Projects -->
+      <section>
+        <div class="sec-head">
+          <h2 class="sec-title" data-cv-i18n="section_projects">Utvalgte prosjekter</h2>
+          <span class="sec-rule" aria-hidden="true"></span>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <div class="entry-head-left">
+              <h3 class="entry-title" data-cv-i18n="proj_1_title">Breachy</h3>
+              <span class="entry-role" data-cv-i18n="proj_1_sub">Eget sikkerhetsprosjekt</span>
+            </div>
+            <span class="entry-status" data-cv-i18n="proj_1_status">Pågående</span>
+          </div>
+          <ul class="entry-bullets">
+            <li data-cv-i18n="proj_1_b1">
+              Lokal sikkerhetsplattform for å kartlegge eksponerte identiteter og passordgjenbruk ut fra e-post, brukernavn eller domene.
+            </li>
+            <li data-cv-i18n="proj_1_b2">
+              Samler lekkasjedata, offentlige kontoregistreringer, passive DNS-oppslag og OSINT i en interaktiv graf med eksport av sikkerhetsrapporter.
+            </li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <div class="entry-head-left">
+              <h3 class="entry-title" data-cv-i18n="proj_2_title">Big Data: Vær og trafikkulykker i USA</h3>
+            </div>
+            <span class="entry-date">2024</span>
+          </div>
+          <ul class="entry-bullets">
+            <li data-cv-i18n="proj_2_b1">
+              Renset og analyserte over 7,7 millioner rader (6 år) med Apache Spark, Cassandra og Zeppelin i Docker for å undersøke værrelatert ulykkesrisiko.
+            </li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <div class="entry-head-left">
+              <h3 class="entry-title" data-cv-i18n="proj_3_title">Business Intelligence: Komplett.no</h3>
+            </div>
+            <span class="entry-date">2024</span>
+          </div>
+          <ul class="entry-bullets">
+            <li data-cv-i18n="proj_3_b1">
+              Bygget Power BI-løsning for salgs- og kundeanalyse (2023–2024) med stjerneskjema, Power Query ETL og DAX som viste at bærbare PC-er sto for over 54 % av fallet.
+            </li>
+          </ul>
+        </div>
       </section>
 
+      <!-- Education -->
+      <section>
+        <div class="sec-head">
+          <h2 class="sec-title" data-cv-i18n="section_education">Utdanning</h2>
+          <span class="sec-rule" aria-hidden="true"></span>
+        </div>
+
+        <div class="edu-grid">
+          <div class="edu-card">
+            <div class="edu-top">
+              <h3 class="edu-degree" data-cv-i18n="edu_1_degree">Bachelor i informasjonssystemer</h3>
+              <span class="entry-date">2023–2026</span>
+            </div>
+            <p class="edu-school" data-cv-i18n="edu_1_inst">Høgskolen i Østfold, Halden</p>
+            <p class="edu-detail" data-cv-i18n="edu_1_details">
+              180 studiepoeng. Fordypning i Software Engineering og Business Intelligence.
+            </p>
+          </div>
+
+          <div class="edu-card">
+            <div class="edu-top">
+              <h3 class="edu-degree" data-cv-i18n="edu_2_degree">Studiespesialisering</h3>
+              <span class="entry-date">2020–2023</span>
+            </div>
+            <p class="edu-school" data-cv-i18n="edu_2_inst">St. Olav videregående skole, Sarpsborg</p>
+            <p class="edu-detail" data-cv-i18n="edu_2_details">
+              Medlem av elevrådet alle tre årene.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certifications -->
+      <section>
+        <div class="sec-head">
+          <h2 class="sec-title" data-cv-i18n="section_certs">Sertifiseringer</h2>
+          <span class="sec-rule" aria-hidden="true"></span>
+        </div>
+
+        <div class="cert-list">
+          <div class="cert-row">
+            <span><span class="cert-name">TryHackMe SAL1: Security Analyst Level 1</span> <span class="cert-meta"
+                data-cv-i18n="cert_exam_tag">(Praktisk eksamen)</span></span>
+            <span class="entry-date" data-cv-i18n="cert_1_date">Des 2026</span>
+          </div>
+          <div class="cert-row">
+            <span><span class="cert-name">TryHackMe SEC1: Cyber Security 101</span> <span class="cert-meta"
+                data-cv-i18n="cert_exam_tag">(Praktisk eksamen)</span></span>
+            <span class="entry-date" data-cv-i18n="cert_2_date">Nov 2026</span>
+          </div>
+          <div class="cert-row">
+            <span><span class="cert-name">Cisco Networking Academy: Cyber Threat Management</span></span>
+            <span class="entry-date" data-cv-i18n="cert_3_date">Sep 2026</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Skills -->
+      <section>
+        <div class="sec-head">
+          <h2 class="sec-title" data-cv-i18n="section_skills">Ferdigheter</h2>
+          <span class="sec-rule" aria-hidden="true"></span>
+        </div>
+
+        <div class="skills-table">
+          <div class="skill-row">
+            <span class="skill-cat" data-cv-i18n="skill_1_title">Cybersikkerhet</span>
+            <span class="skill-items" data-cv-i18n="skill_1_desc">Varseltriagering, logganalyse, OSINT, nettverkssikkerhet, Linux, TryHackMe</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-cat" data-cv-i18n="skill_2_title">Utvikling &amp; Web</span>
+            <span class="skill-items" data-cv-i18n="skill_2_desc">Python, TypeScript, JavaScript, Java, React, HTML/CSS, REST API</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-cat" data-cv-i18n="skill_3_title">Data &amp; BI</span>
+            <span class="skill-items" data-cv-i18n="skill_3_desc">SQL / MySQL, Power BI, DAX, ETL / Power Query, PySpark</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-cat" data-cv-i18n="skill_4_title">DevOps &amp; Media</span>
+            <span class="skill-items" data-cv-i18n="skill_4_desc">Docker, Git &amp; GitHub, CI/CD, Scrum, DaVinci Resolve</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Languages & Interests -->
+      <div class="bottom-grid">
+        <section>
+          <div class="sec-head">
+            <h2 class="sec-title" data-cv-i18n="section_languages">Språk</h2>
+            <span class="sec-rule" aria-hidden="true"></span>
+          </div>
+          <div class="lang-grid">
+            <div class="lang-item">
+              <span class="lang-name" data-cv-i18n="lang_no_name">Norsk</span>
+              <span class="lang-level" data-cv-i18n="lang_no_level">Morsmål</span>
+            </div>
+            <div class="lang-item">
+              <span class="lang-name" data-cv-i18n="lang_pl_name">Polsk</span>
+              <span class="lang-level" data-cv-i18n="lang_pl_level">Morsmål</span>
+            </div>
+            <div class="lang-item">
+              <span class="lang-name" data-cv-i18n="lang_en_name">Engelsk</span>
+              <span class="lang-level" data-cv-i18n="lang_en_level">Flytende</span>
+            </div>
+            <div class="lang-item">
+              <span class="lang-name" data-cv-i18n="lang_de_name">Tysk</span>
+              <span class="lang-level" data-cv-i18n="lang_de_level">Grunnleggende</span>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <div class="sec-head">
+            <h2 class="sec-title" data-cv-i18n="section_interests">Interesser</h2>
+            <span class="sec-rule" aria-hidden="true"></span>
+          </div>
+          <p class="interests-text" data-cv-i18n="interests_text">
+            Teknologi og PC-maskinvare, regelmessig trening på treningssenter, turer og camping, alpint om vinteren og sosialt samvær med venner.
+          </p>
+        </section>
+      </div>
+
     </main>
-  </div>
+
+    <!-- FOOTER -->
+    <footer class="cv-footer-note">
+      <span data-cv-i18n="ref_text">Referanser og vitnemål sendes på forespørsel.</span>
+      <span class="cv-footer-status" data-cv-i18n="ref_status">Klar for oppstart</span>
+    </footer>
+
+  </article>
 
   <script>
     (function () {
@@ -1267,217 +1255,223 @@
 
       const cvTranslations = {
         no: {
-          page_title: "CV – Filip Niewiadomski | Junior Software Developer",
-          meta_description: "CV for Filip Niewiadomski - Junior Software Developer (Fullstack, Data og Business Intelligence).",
+          page_title: "CV - Filip Niewiadomski",
+          meta_description: "CV for Filip Niewiadomski. Bachelor i informasjonssystemer med fokus på utvikling, data/BI og cybersikkerhet.",
           action_bar_aria: "Handlinger",
           lang_switcher_aria: "Velg språk for CV",
           action_back: "Portefølje",
-          action_back_title: "Tilbake til nettsiden",
-          action_download: "Last ned PDF",
+          action_back_title: "Tilbake til porteføljen",
+          action_download: "Last ned PDF (Norsk)",
           action_download_title: "Last ned norsk CV som PDF",
           action_print: "Skriv ut",
           action_print_title: "Skriv ut eller lagre som PDF",
-          candidate_role: "Junior Software Developer",
-          candidate_subrole: "Fullstack, Data & Business Intelligence",
-          sidebar_contact: "Kontakt",
-          contact_location: "Sarpsborg, Norge",
-          license_text: "Førerkort: Klasse B (Personbil)",
-          sidebar_skills: "Ferdigheter",
-          skill_1_title: "Programmering & Web",
-          skill_1_desc: "Python, TypeScript, JavaScript, Java, HTML5, CSS3, REST API",
-          skill_2_title: "Data, BI & Analyse",
-          skill_2_desc: "SQL / MySQL, Power BI, DAX, PySpark, Datavarehus, ETL",
-          skill_3_title: "DevOps & Metodikk",
-          skill_3_desc: "Docker, Git & GitHub, CI/CD, Linux, Scrum / Smidig",
-          skill_4_title: "Design & Formidling",
-          skill_4_desc: "UI/UX (Figma), DaVinci Resolve, Premiere Pro, Photoshop",
-          sidebar_languages: "Språk",
+          contact_location: "Sarpsborg, Norge (Kontor, hybrid, remote eller flytting til utlandet)",
+          meta_age: "Alder: 22",
+          meta_license: "Førerkort: Klasse B",
+          qr_alt: "Portefølje QR-kode",
+          qr_label: "Portefølje",
+          section_profile: "Profil",
+          profile_statement: "Praktisk anlagt nyutdannet innen IT som kombinerer utvikling, dataanalyse og cybersikkerhet. Trives godt i ekte kodebaser, med data- og logganalyse eller sikring av systemer. Ser etter en juniorstilling innen cybersikkerhet, utvikling, data/BI eller IT-drift, og er åpen for hjemmekontor og flytting til utlandet.",
+          section_experience: "Erfaring",
+          exp_1_date: "Vår 2026",
+          exp_1_role: "Studentutvikler, bachelorprosjekt (ekstern oppdragsgiver)",
+          exp_1_b1: "Halvårsprosjekt på kontrakt med bachelorgruppen for ekstern oppdragsgiver, med jevnlige kundemøter og kravavklaring.",
+          exp_1_b2: "Bygde fungerende AI-prototype for coaching og kundeservice i TypeScript, Python og Docker med svært god kundetilbakemelding.",
+          exp_2_title: "Hasle barnehage, Sarpsborg",
+          exp_2_date: "2022–nå",
+          exp_2_role: "Renholder (2022–nå) og tilkallingsvikar (2023–nå)",
+          exp_2_b1: "Jobbet fast ved siden av hele bachelorstudiet med fokus på pålitelighet og selvstendig gjennomføring av daglige oppgaver.",
+          exp_2_b2: "Stilt opp for kolleger på tvers av avdelinger når teamet trengte en ekstra hånd i en travel hverdag.",
+          section_projects: "Utvalgte prosjekter",
+          proj_1_title: "Breachy",
+          proj_1_status: "Pågående",
+          proj_1_sub: "Eget sikkerhetsprosjekt",
+          proj_1_b1: "Lokal sikkerhetsplattform som kartlegger eksponerte identiteter og passordgjenbruk fra e-post, brukernavn eller domene.",
+          proj_1_b2: "Samler lekkasjedata, offentlige kontoer, passiv DNS og OSINT i en interaktiv graf med eksport av sikkerhetsrapporter.",
+          proj_2_title: "Big Data: Vær og trafikkulykker i USA",
+          proj_2_b1: "Renset og analyserte 7,7+ mill. rader (6 år) med Apache Spark, Cassandra og Zeppelin i Docker for værrelatert ulykkesrisiko.",
+          proj_3_title: "Business Intelligence: Komplett.no",
+          proj_3_b1: "Power BI-løsning for salgs- og kundeanalyse (2023–2024) med stjerneskjema, Power Query og DAX; viste at laptoper sto for 54 %+ av fallet.",
+          section_education: "Utdanning",
+          edu_1_degree: "Bachelor i informasjonssystemer",
+          edu_1_inst: "Høgskolen i Østfold, Halden",
+          edu_1_details: "180 studiepoeng. Software Engineering og Business Intelligence.",
+          edu_2_degree: "Studiespesialisering",
+          edu_2_inst: "St. Olav videregående skole, Sarpsborg",
+          edu_2_details: "Medlem av elevrådet alle tre årene.",
+          section_certs: "Sertifiseringer",
+          cert_exam_tag: "(Praktisk eksamen)",
+          cert_1_date: "Des 2026",
+          cert_2_date: "Nov 2026",
+          cert_3_date: "Sep 2026",
+          section_skills: "Ferdigheter",
+          skill_1_title: "Cybersikkerhet",
+          skill_1_desc: "Varseltriagering, logganalyse, OSINT, nettverkssikkerhet, Linux, TryHackMe",
+          skill_2_title: "Utvikling & Web",
+          skill_2_desc: "Python, TypeScript, JavaScript, Java, React, HTML/CSS, REST API",
+          skill_3_title: "Data & BI",
+          skill_3_desc: "SQL / MySQL, Power BI, DAX, ETL / Power Query, PySpark",
+          skill_4_title: "DevOps & Media",
+          skill_4_desc: "Docker, Git & GitHub, CI/CD, Scrum, DaVinci Resolve",
+          section_languages: "Språk",
           lang_no_name: "Norsk",
           lang_no_level: "Morsmål",
           lang_pl_name: "Polsk",
           lang_pl_level: "Morsmål",
           lang_en_name: "Engelsk",
           lang_en_level: "Flytende",
-          sidebar_interests: "Interesser & Personlig",
-          interest_1: "<strong>Skaperglede &amp; Video:</strong> Erfaring med DaVinci Resolve og Premiere Pro til visuell formidling og presentasjoner.",
-          interest_2: "<strong>Teknologi &amp; Utvikling:</strong> Lidenskap for ny maskinvare, programvare og praktisk bruk av AI i arbeidsflyten.",
-          interest_3: "<strong>Aktivitet &amp; Sosialt:</strong> Glad i turer/camping, alpint/ski, skating, styrketrening og sosialt samvær.",
-          qr_alt: "Portefølje QR",
-          qr_caption: "Skann for live-demoer og alle prosjekter",
-          section_profile: "Faglig Profil",
-          profile_statement: "Helt siden jeg var liten har jeg hatt en brennende lidenskap for datamaskiner, teknologi og digital skaperglede – enten det handlet om å utforske programvare, eksperimentere med videoredigering eller bygge ting fra bunnen av. Denne nysgjerrigheten førte meg naturlig til studiene innen informasjonssystemer med fordypning i <strong>Software Engineering og Business Intelligence</strong> ved Høgskolen i Østfold. Gjennom studiene og egne prosjekter har jeg bygget solid praktisk erfaring innen fullstack-utvikling, stordataanalyse, databasedesign og smidig prosjektmetodikk. Jeg trives i skjæringspunktet mellom forretningsforståelse og kode, og motiveres av å omsette reelle behov til intuitive, skalerbare og robuste IT-løsninger.",
-          section_projects: "Praktiske IT-Prosjekter (Eksempler)",
-          proj_1_title: "CoachAI – Fullstack AI Plattform",
-          proj_1_badge: "Bacheloroppgave · 2026",
-          proj_1_b1: "Utviklet en fullstack AI-støttet plattform for coaching og kundeservice med tale-til-tekst og AI-modeller i samarbeid med ekstern oppdragsgiver.",
-          proj_1_b2: "Ansvarlig for systemarkitektur, REST API-er i Python/TypeScript, containerisering med Docker for skalerbarhet, og smidig Scrum-prosjektstyring.",
-          proj_1_b3: "Gjennomførte brukersentrerte tester, kravspesifikasjon og kontinuerlig teknisk optimalisering med svært gode tilbakemeldinger fra oppdragsgiver.",
-          proj_2_title: "Big Data: Vær- og Trafikkulykkeanalyse i USA",
-          proj_2_badge: "Stordataanalyse · 2024",
-          proj_2_b1: "Effisient prosessering, datavasking og mønsteranalyse av over 7,7 millioner datapunkter over 6 år ved hjelp av PySpark og Apache Zeppelin.",
-          proj_2_b2: "Utviklet optimaliserte distribuerte spørringer og visualiseringer for å avdekke signifikante korrelasjoner mellom ekstremvær og ulykkesrisiko.",
-          proj_3_title: "Business Intelligence: Salgsanalyse (Komplett.no)",
-          proj_3_badge: "Data & BI · 2024",
-          proj_3_b1: "Bygget en helhetlig Business Intelligence-løsning og beslutningsstøttesystem for analyse av salgsutvikling og kundeadferd mellom 2023 og 2024.",
-          proj_3_b2: "Gjennomførte ETL-prosesser i Power Query og implementerte avanserte DAX-målinger for dyp innsikt i omsetningsdrivere og marginer.",
-          section_experience: "Arbeidserfaring",
-          exp_1_title: "Renholder & Tilkallingsvikar",
-          exp_1_badge: "2022 – Nå",
-          exp_1_subhead: "Hasle barnehage, Sarpsborg",
-          exp_1_b1: "Pålitelig og strukturert deltidsarbeid utført parallelt med krevende fulltidsstudier.",
-          exp_1_b2: "Selvstendig gjennomføring av oppgaver med høyt fokus på kvalitet, punktlighet og tillit.",
-          exp_1_b3: "Aktivt teamsamarbeid, omsorg, ansvarsbevissthet og evne til rask omstilling i et hektisk arbeidsmiljø.",
-          section_education: "Utdanning",
-          edu_1_degree: "Bachelor i informasjonssystemer",
-          edu_1_inst: "Høgskolen i Østfold, Halden",
-          edu_1_details: "<strong>Fordypning:</strong> Software Engineering &amp; Business Intelligence.<br>Fokus på fullstack programvareutvikling, databaser, dataanalyse, AI og smidig prosjektmetodikk.",
-          edu_2_degree: "Studiespesialisering",
-          edu_2_inst: "St. Olav VGS, Sarpsborg",
-          edu_2_details: "Medlem av elevrådet alle 3 årene.",
-          ref_text: "Referanser oppgis ved forespørsel.",
-          ref_status: "Tilgjengelig for snarlig tiltredelse"
+          lang_de_name: "Tysk",
+          lang_de_level: "Grunnleggende",
+          section_interests: "Interesser",
+          interests_text: "Teknologi og PC-maskinvare, regelmessig trening på treningssenter, turer og camping, alpint om vinteren og sosialt samvær med venner.",
+          ref_text: "Referanser og vitnemål sendes på forespørsel.",
+          ref_status: "Klar for oppstart"
         },
         en: {
-          page_title: "CV – Filip Niewiadomski (EN) | Junior Software Developer",
-          meta_description: "CV for Filip Niewiadomski - Junior Software Developer (Fullstack, Data and Business Intelligence).",
+          page_title: "CV - Filip Niewiadomski (EN)",
+          meta_description: "CV for Filip Niewiadomski. B.Sc. in Information Systems focusing on software development, data/BI, and cybersecurity.",
           action_bar_aria: "Actions",
           lang_switcher_aria: "Choose CV language",
           action_back: "Portfolio",
           action_back_title: "Back to portfolio",
-          action_download: "Download PDF",
+          action_download: "Download PDF (English)",
           action_download_title: "Download English CV as PDF",
           action_print: "Print",
           action_print_title: "Print or save as PDF",
-          candidate_role: "Junior Software Developer",
-          candidate_subrole: "Fullstack, Data & Business Intelligence",
-          sidebar_contact: "Contact",
-          contact_location: "Sarpsborg, Norway",
-          license_text: "Driver's License: Class B (Car)",
-          sidebar_skills: "Skills",
-          skill_1_title: "Programming & Web",
-          skill_1_desc: "Python, TypeScript, JavaScript, Java, HTML5, CSS3, REST API",
-          skill_2_title: "Data, BI & Analytics",
-          skill_2_desc: "SQL / MySQL, Power BI, DAX, PySpark, Data Warehousing, ETL",
-          skill_3_title: "DevOps & Methodology",
-          skill_3_desc: "Docker, Git & GitHub, CI/CD, Linux, Scrum / Agile",
-          skill_4_title: "Design & Media",
-          skill_4_desc: "UI/UX (Figma), DaVinci Resolve, Premiere Pro, Photoshop",
-          sidebar_languages: "Languages",
+          contact_location: "Sarpsborg, Norway (Office, hybrid, remote, or open to relocating abroad)",
+          meta_age: "Age: 22",
+          meta_license: "Driver's license: Class B",
+          qr_alt: "Portfolio QR code",
+          qr_label: "Portfolio",
+          section_profile: "Profile",
+          profile_statement: "Hands-on tech graduate combining software development, data analysis, and practical cybersecurity training. Comfortable jumping into real codebases, working through logs and data, or securing systems. Looking for a junior role in cybersecurity, development, data/BI, or IT operations, and open to remote work or relocating abroad.",
+          section_experience: "Experience",
+          exp_1_date: "Spring 2026",
+          exp_1_role: "Student Developer, Bachelor Project (External Client)",
+          exp_1_b1: "Completed a six-month contracted bachelor project with my group for an external client, handling regular check-ins and requirements.",
+          exp_1_b2: "Built a working AI prototype for coaching and support in TypeScript, Python, and Docker, receiving strong client feedback.",
+          exp_2_title: "Hasle barnehage, Sarpsborg",
+          exp_2_date: "2022–present",
+          exp_2_role: "Cleaner (2022–present) and on-call substitute (2023–present)",
+          exp_2_b1: "Worked steadily alongside my entire bachelor's degree, showing up reliably and handling daily tasks independently.",
+          exp_2_b2: "Supported colleagues across groups and jumped in whenever the team needed an extra pair of hands.",
+          section_projects: "Selected Projects",
+          proj_1_title: "Breachy",
+          proj_1_status: "Ongoing",
+          proj_1_sub: "Personal cybersecurity project",
+          proj_1_b1: "Local-first security tool for investigating identity exposure and password reuse from an email, username, or domain.",
+          proj_1_b2: "Combines breach data, public accounts, passive DNS, and web intelligence into an interactive graph and defensive reports.",
+          proj_2_title: "Big Data: US Weather & Road Accidents",
+          proj_2_b1: "Cleaned and analyzed 7.7M+ records (6 years) with Apache Spark, Cassandra, and Zeppelin in Docker to map weather accident risk.",
+          proj_3_title: "Business Intelligence: Komplett.no",
+          proj_3_b1: "Power BI sales and customer analysis (2023–2024) with star schema, ETL, and DAX showing laptops drove 54%+ of the revenue drop.",
+          section_education: "Education",
+          edu_1_degree: "B.Sc. in Information Systems",
+          edu_1_inst: "Østfold University College (HiØ), Halden",
+          edu_1_details: "180 ECTS. Software Engineering & Business Intelligence.",
+          edu_2_degree: "General Studies (Upper Secondary)",
+          edu_2_inst: "St. Olav Upper Secondary School, Sarpsborg",
+          edu_2_details: "Member of the student council all three years.",
+          section_certs: "Certifications",
+          cert_exam_tag: "(Practical Exam)",
+          cert_1_date: "Dec 2026",
+          cert_2_date: "Nov 2026",
+          cert_3_date: "Sep 2026",
+          section_skills: "Skills",
+          skill_1_title: "Cybersecurity",
+          skill_1_desc: "Alert triage, log analysis, OSINT, network security, Linux, TryHackMe",
+          skill_2_title: "Software & Web",
+          skill_2_desc: "Python, TypeScript, JavaScript, Java, React, HTML/CSS, REST APIs",
+          skill_3_title: "Data & BI",
+          skill_3_desc: "SQL / MySQL, Power BI, DAX, ETL / Power Query, PySpark",
+          skill_4_title: "DevOps & Media",
+          skill_4_desc: "Docker, Git & GitHub, CI/CD, Scrum, DaVinci Resolve",
+          section_languages: "Languages",
           lang_no_name: "Norwegian",
           lang_no_level: "Native",
           lang_pl_name: "Polish",
           lang_pl_level: "Native",
           lang_en_name: "English",
           lang_en_level: "Fluent",
-          sidebar_interests: "Interests & Personal",
-          interest_1: "<strong>Creation &amp; Video:</strong> Experienced with DaVinci Resolve and Premiere Pro for visual storytelling and demos.",
-          interest_2: "<strong>Tech &amp; Development:</strong> Passion for new hardware, software, and practical use of AI in daily workflows.",
-          interest_3: "<strong>Active &amp; Social:</strong> Enjoy hiking/camping, alpine skiing, skating, strength training, and social activities.",
-          qr_alt: "Portfolio QR code",
-          qr_caption: "Scan for live demos and all projects",
-          section_profile: "Professional Profile",
-          profile_statement: "Ever since I was young, I have had a strong passion for computers, technology, and digital creation — whether exploring software, experimenting with video editing, or building things from scratch. This curiosity naturally led me to study Information Systems with a specialization in <strong>Software Engineering and Business Intelligence</strong> at Østfold University College. Through my studies and hands-on projects, I have built solid practical experience in fullstack development, big data analytics, database design, and agile methodologies. I thrive at the intersection of business understanding and code, motivated by turning real-world needs into intuitive, scalable, and robust IT solutions.",
-          section_projects: "Practical IT Projects (Selected)",
-          proj_1_title: "CoachAI – Fullstack AI Platform",
-          proj_1_badge: "Bachelor Thesis · 2026",
-          proj_1_b1: "Developed a fullstack AI-powered platform for coaching and customer service using speech-to-text and AI models with an external client.",
-          proj_1_b2: "Responsible for system architecture, Python/TypeScript REST APIs, Docker containerization for scalability, and agile Scrum delivery.",
-          proj_1_b3: "Conducted user-centered testing, requirements specification, and continuous technical optimization with highly positive client feedback.",
-          proj_2_title: "Big Data: US Weather & Accident Analysis",
-          proj_2_badge: "Big Data Analytics · 2024",
-          proj_2_b1: "Efficient processing, data cleaning, and pattern analysis of over 7.7 million records spanning 6 years using PySpark and Apache Zeppelin.",
-          proj_2_b2: "Built optimized distributed queries and visualizations to uncover significant correlations between severe weather and accident risk.",
-          proj_3_title: "Business Intelligence: Sales Analytics (Komplett.no)",
-          proj_3_badge: "Data & BI · 2024",
-          proj_3_b1: "Built an end-to-end Business Intelligence decision support system analyzing sales trends and customer behavior across 2023–2024.",
-          proj_3_b2: "Executed ETL pipelines in Power Query and implemented advanced DAX measures for deep insight into revenue drivers and margins.",
-          section_experience: "Work Experience",
-          exp_1_title: "Cleaner & On-Call Substitute",
-          exp_1_badge: "2022 – Present",
-          exp_1_subhead: "Hasle Kindergarten, Sarpsborg",
-          exp_1_b1: "Reliable and structured part-time work maintained alongside demanding full-time university studies.",
-          exp_1_b2: "Independent task execution with a strong focus on quality, punctuality, and trustworthiness.",
-          exp_1_b3: "Active teamwork, care, accountability, and rapid adaptability in a fast-paced work environment.",
-          section_education: "Education",
-          edu_1_degree: "Bachelor's Degree in Information Systems",
-          edu_1_inst: "Østfold University College (HiØ), Halden",
-          edu_1_details: "<strong>Specialization:</strong> Software Engineering &amp; Business Intelligence.<br>Focus on fullstack software development, databases, data analytics, AI, and agile project methodologies.",
-          edu_2_degree: "General Studies (Upper Secondary)",
-          edu_2_inst: "St. Olav Upper Secondary School, Sarpsborg",
-          edu_2_details: "Member of the student council all 3 years.",
-          ref_text: "References available upon request.",
+          lang_de_name: "German",
+          lang_de_level: "Basic",
+          section_interests: "Interests",
+          interests_text: "Technology and PC hardware, regular gym training, hiking and camping, alpine skiing in winter, and spending time with friends.",
+          ref_text: "References and transcripts available on request.",
           ref_status: "Available for immediate start"
         },
         pl: {
-          page_title: "CV – Filip Niewiadomski (PL) | Junior Software Developer",
-          meta_description: "CV Filipa Niewiadomskiego - Junior Software Developer (Fullstack, Dane i Business Intelligence).",
+          page_title: "CV - Filip Niewiadomski (PL)",
+          meta_description: "CV Filipa Niewiadomskiego. Licencjat z systemów informacyjnych ze specjalizacją w programowaniu, danych/BI i cyberbezpieczeństwie.",
           action_bar_aria: "Akcje",
           lang_switcher_aria: "Wybierz język CV",
           action_back: "Portfolio",
           action_back_title: "Powrót do portfolio",
-          action_download: "Pobierz PDF",
+          action_download: "Pobierz PDF (Polski)",
           action_download_title: "Pobierz polskie CV jako PDF",
           action_print: "Drukuj",
           action_print_title: "Drukuj lub zapisz jako PDF",
-          candidate_role: "Junior Software Developer",
-          candidate_subrole: "Fullstack, Data & Business Intelligence",
-          sidebar_contact: "Kontakt",
-          contact_location: "Sarpsborg, Norwegia",
-          license_text: "Prawo jazdy: Kategoria B",
-          sidebar_skills: "Umiejętności",
-          skill_1_title: "Programowanie i Web",
-          skill_1_desc: "Python, TypeScript, JavaScript, Java, HTML5, CSS3, REST API",
-          skill_2_title: "Dane, BI i Analityka",
-          skill_2_desc: "SQL / MySQL, Power BI, DAX, PySpark, Hurtownie danych, ETL",
-          skill_3_title: "DevOps i Metodyki",
-          skill_3_desc: "Docker, Git & GitHub, CI/CD, Linux, Scrum / Agile",
-          skill_4_title: "Design i Multimedia",
-          skill_4_desc: "UI/UX (Figma), DaVinci Resolve, Premiere Pro, Photoshop",
-          sidebar_languages: "Języki",
+          contact_location: "Sarpsborg, Norwegia (Stacjonarnie, hybrydowo, zdalnie lub relokacja)",
+          meta_age: "Wiek: 22",
+          meta_license: "Prawo jazdy: Kategoria B",
+          qr_alt: "Kod QR portfolio",
+          qr_label: "Portfolio",
+          section_profile: "Profil",
+          profile_statement: "Praktycznie nastawiony absolwent IT łączący programowanie, analizę danych i cyberbezpieczeństwo. Dobrze odnajduję się w pracy z kodem, analizie danych i logów oraz zabezpieczaniu systemów. Szukam roli juniorskiej w cyberbezpieczeństwie, programowaniu, danych/BI lub wsparciu IT, otwarty na pracę zdalną i relokację za granicę.",
+          section_experience: "Doświadczenie",
+          exp_1_date: "Wiosna 2026",
+          exp_1_role: "Student Developer, projekt licencjacki (klient zewnętrzny)",
+          exp_1_b1: "Półroczny projekt licencjacki na umowę z zespołem dla zewnętrznego klienta, ze spotkaniami i ustalaniem wymagań.",
+          exp_1_b2: "Zbudowanie działającego prototypu AI dla coachingu i obsługi klienta w TypeScript, Pythonie i Dockerze, wysoko ocenionego przez klienta.",
+          exp_2_title: "Hasle barnehage, Sarpsborg",
+          exp_2_date: "2022–obecnie",
+          exp_2_role: "Pracownik sprzątający (2022–obecnie) i zastępstwa (2023–obecnie)",
+          exp_2_b1: "Stała praca przez całe studia wymagająca punktualności, samodzielności i rzetelnego wykonywania zadań.",
+          exp_2_b2: "Wspieranie zespołu na różnych oddziałach i szybka pomoc tam, gdzie brakowało rąk do pracy.",
+          section_projects: "Wybrane projekty",
+          proj_1_title: "Breachy",
+          proj_1_status: "W trakcie",
+          proj_1_sub: "Własny projekt z cyberbezpieczeństwa",
+          proj_1_b1: "Lokalne narzędzie bezpieczeństwa do badania wycieków tożsamości i ponownego użycia haseł z e-maila, nicku lub domeny.",
+          proj_1_b2: "Łączy wycieki, publiczne konta, pasywny DNS i OSINT w interaktywny graf powierzchni ataku oraz raporty obronne.",
+          proj_2_title: "Big Data: Pogoda i wypadki drogowe w USA",
+          proj_2_b1: "Analiza ponad 7,7 mln rekordów (6 lat) w Apache Spark, Cassandrze i Zeppelinie w Dockerze pod kątem wpływu pogody na wypadki.",
+          proj_3_title: "Business Intelligence: Komplett.no",
+          proj_3_b1: "Raport sprzedaży w Power BI (2023–2024) ze schematem gwiazdy, Power Query i DAX wskazujący 54%+ udział laptopów w spadku.",
+          section_education: "Wykształcenie",
+          edu_1_degree: "Licencjat: Systemy informacyjne",
+          edu_1_inst: "Høgskolen i Østfold (HiØ), Halden",
+          edu_1_details: "180 ECTS. Software Engineering i Business Intelligence.",
+          edu_2_degree: "Liceum ogólnokształcące",
+          edu_2_inst: "St. Olav videregående skole, Sarpsborg",
+          edu_2_details: "Członek samorządu uczniowskiego przez wszystkie trzy lata.",
+          section_certs: "Certyfikaty",
+          cert_exam_tag: "(Egzamin praktyczny)",
+          cert_1_date: "Gru 2026",
+          cert_2_date: "Lis 2026",
+          cert_3_date: "Wrz 2026",
+          section_skills: "Umiejętności",
+          skill_1_title: "Cyberbezpieczeństwo",
+          skill_1_desc: "Triaż alertów, analiza logów, OSINT, bezpieczeństwo sieci, Linux, TryHackMe",
+          skill_2_title: "Programowanie i Web",
+          skill_2_desc: "Python, TypeScript, JavaScript, Java, React, HTML/CSS, REST API",
+          skill_3_title: "Dane i BI",
+          skill_3_desc: "SQL / MySQL, Power BI, DAX, ETL / Power Query, PySpark",
+          skill_4_title: "DevOps i Media",
+          skill_4_desc: "Docker, Git & GitHub, CI/CD, Scrum, DaVinci Resolve",
+          section_languages: "Języki",
           lang_no_name: "Norweski",
           lang_no_level: "Ojczysty",
           lang_pl_name: "Polski",
           lang_pl_level: "Ojczysty",
           lang_en_name: "Angielski",
           lang_en_level: "Płynny",
-          sidebar_interests: "Zainteresowania",
-          interest_1: "<strong>Wideo i Kreacja:</strong> Doświadczenie w DaVinci Resolve i Premiere Pro przy prezentacjach i materiałach wideo.",
-          interest_2: "<strong>Technologia i IT:</strong> Pasja do nowego sprzętu, oprogramowania oraz praktycznego wykorzystania AI w pracy.",
-          interest_3: "<strong>Aktywność i Ludzie:</strong> Wędrówki, biwakowanie, narciarstwo zjazdowe, deskorolka, trening siłowy i spotkania.",
-          qr_alt: "Kod QR portfolio",
-          qr_caption: "Zeskanuj: dema na żywo i projekty",
-          section_profile: "Profil Zawodowy",
-          profile_statement: "Od najmłodszych lat pasjonuję się komputerami, technologią i cyfrową twórczością – od poznawania oprogramowania i montażu wideo po budowanie rozwiązań od podstaw. Ta ciekawość naturalnie zaprowadziła mnie na studia z systemów informacyjnych ze specjalizacją <strong>Software Engineering i Business Intelligence</strong> w Høgskolen i Østfold. Podczas studiów i projektów zdobyłem praktyczne doświadczenie w programowaniu fullstack, analizie big data, projektowaniu baz danych i zwinnych metodykach. Dobrze odnajduję się na styku biznesu i kodu, przekładając realne potrzeby na intuicyjne, skalowalne i solidne rozwiązania IT.",
-          section_projects: "Praktyczne Projekty IT (Wybrane)",
-          proj_1_title: "CoachAI – Platforma Fullstack AI",
-          proj_1_badge: "Praca licencjacka · 2026",
-          proj_1_b1: "Stworzenie platformy fullstack wspieranej przez AI dla coachingu i obsługi klienta z wykorzystaniem speech-to-text we współpracy z klientem zewnętrznym.",
-          proj_1_b2: "Odpowiedzialność za architekturę systemu, REST API w Python/TypeScript, konteneryzację w Dockerze oraz zwinne prowadzenie projektu w Scrum.",
-          proj_1_b3: "Przeprowadzenie testów z użytkownikami, specyfikacji wymagań i ciągłej optymalizacji technicznej z bardzo dobrą opinią klienta.",
-          proj_2_title: "Big Data: Analiza Pogody i Wypadków w USA",
-          proj_2_badge: "Analiza Big Data · 2024",
-          proj_2_b1: "Wydajne przetwarzanie, czyszczenie i analiza wzorców na ponad 7,7 mln rekordów z 6 lat przy użyciu PySpark oraz Apache Zeppelin.",
-          proj_2_b2: "Opracowanie zoptymalizowanych zapytań rozproszonych i wizualizacji ujawniających korelacje między ekstremalną pogodą a ryzykiem wypadków.",
-          proj_3_title: "Business Intelligence: Analiza Sprzedaży (Komplett.no)",
-          proj_3_badge: "Dane i BI · 2024",
-          proj_3_b1: "Zbudowanie kompleksowego rozwiązania Business Intelligence i systemu wsparcia decyzji do analizy sprzedaży i zachowań klientów (2023–2024).",
-          proj_3_b2: "Realizacja procesów ETL w Power Query oraz zaawansowanych miar DAX zapewniających wgląd w czynniki przychodów i marże.",
-          section_experience: "Doświadczenie Zawodowe",
-          exp_1_title: "Pracownik Sprzątający i Zastępstwa",
-          exp_1_badge: "2022 – Obecnie",
-          exp_1_subhead: "Przedszkole Hasle (Hasle barnehage), Sarpsborg",
-          exp_1_b1: "Rzetelna i uporządkowana praca dorywcza łączona równolegle z wymagającymi studiami dziennymi.",
-          exp_1_b2: "Samodzielna realizacja zadań z dużym naciskiem na jakość, punktualność i zaufanie.",
-          exp_1_b3: "Aktywna współpraca zespołowa, odpowiedzialność oraz szybkie dostosowanie się do dynamicznego środowiska pracy.",
-          section_education: "Wykształcenie",
-          edu_1_degree: "Licencjat – Systemy Informacyjne",
-          edu_1_inst: "Høgskolen i Østfold (HiØ), Halden",
-          edu_1_details: "<strong>Specjalizacja:</strong> Software Engineering i Business Intelligence.<br>Nacisk na programowanie fullstack, bazy danych, analizę danych, AI oraz zwinne metodyki projektowe.",
-          edu_2_degree: "Liceum Ogólnokształcące (Studiespesialisering)",
-          edu_2_inst: "St. Olav videregående skole, Sarpsborg",
-          edu_2_details: "Członek samorządu uczniowskiego przez wszystkie 3 lata.",
-          ref_text: "Referencje dostępne na życzenie.",
-          ref_status: "Gotowy do szybkiego rozpoczęcia pracy"
+          lang_de_name: "Niemiecki",
+          lang_de_level: "Podstawowy",
+          section_interests: "Zainteresowania",
+          interests_text: "Technologia i sprzęt PC, regularne treningi na siłowni, wędrówki i biwakowanie, narciarstwo zjazdowe zimą oraz czas ze znajomymi.",
+          ref_text: "Referencje i dyplom udostępnię na życzenie.",
+          ref_status: "Gotowy do szybkiego startu"
         }
       };
 
@@ -1497,11 +1491,6 @@
         document.querySelectorAll("[data-cv-i18n]").forEach((el) => {
           const key = el.dataset.cvI18n;
           if (t[key] !== undefined) el.textContent = t[key];
-        });
-
-        document.querySelectorAll("[data-cv-i18n-html]").forEach((el) => {
-          const key = el.dataset.cvI18nHtml;
-          if (t[key] !== undefined) el.innerHTML = t[key];
         });
 
         document.querySelectorAll("[data-cv-i18n-attr]").forEach((el) => {

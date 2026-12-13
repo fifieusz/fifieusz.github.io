@@ -5,10 +5,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description"
-    content="Portefølje og CV for Filip Dominik Niewiadomski, nyutdannet bachelor i informasjonssystemer i Østfold."
+    content="Portefølje og CV for Filip Dominik Niewiadomski. Bachelor i informasjonssystemer med fokus på programvareutvikling, data/BI og cybersikkerhet."
     data-i18n-attr="content:meta_description" />
-  <title data-i18n="page_title">Filip Dominik Niewiadomski | Portefølje</title>
-  <link rel="stylesheet" href="style.css?v=20260618" />
+  <title data-i18n="page_title">Filip Niewiadomski</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=20261213e" />
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <script src="assets/zeppelin_data.js"></script>
 </head>
@@ -18,1497 +23,1122 @@
 
   <header class="site-header" data-header>
     <nav class="nav" aria-label="Hovednavigasjon" data-i18n-attr="aria-label:nav_aria">
-      <a class="brand" href="#top" aria-label="Filip Dominik Niewiadomski hjem" data-i18n-attr="aria-label:brand_aria">
-        <span class="brand-mark">FN</span>
-        <span class="brand-text">Filip Niewiadomski</span>
+      <a class="brand" href="#top" aria-label="Filip Niewiadomski" data-i18n-attr="aria-label:brand_aria">
+        Filip Niewiadomski
       </a>
-
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu"
-        aria-label="Åpne navigasjon" data-nav-toggle data-i18n-attr="aria-label:nav_toggle_open">
-        <span class="sr-only" data-i18n="nav_toggle_open">Åpne navigasjon</span>
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
 
       <div class="nav-menu" id="nav-menu" data-nav-menu>
         <div class="nav-links">
-          <a href="#profile" data-section-link="profile" data-i18n="nav_profile">Profil</a>
+          <a href="#experience" data-section-link="experience" data-i18n="nav_about">Om meg</a>
           <a href="#projects" data-section-link="projects" data-i18n="nav_projects">Prosjekter</a>
-          <a href="#skills" data-section-link="skills" data-i18n="nav_skills">Ferdigheter</a>
-          <a href="#experience" data-section-link="experience" data-i18n="nav_experience">Erfaring</a>
+          <a href="#background" data-section-link="background" data-i18n="nav_education">Utdanning</a>
           <a href="#contact" data-section-link="contact" data-i18n="nav_contact">Kontakt</a>
-          <a href="cv.html?lang=no" target="_blank" class="nav-cv-pill" data-i18n="nav_cv" data-cv-link>CV (PDF)</a>
         </div>
-        <div class="language-switcher" aria-label="Velg språk" data-i18n-attr="aria-label:language_aria">
-          <button class="language-button is-active" type="button" data-lang="no" aria-pressed="true" title="Norsk">
-            <svg class="lang-flag" viewBox="0 0 640 480" width="18" height="13.5" aria-hidden="true">
-              <path fill="#ba0c2f" d="M0 0h640v480H0z" />
-              <path fill="#fff" d="M180 0h120v480H180zM0 180h640v120H0z" />
-              <path fill="#00205b" d="M210 0h60v480h-60zM0 210h640v60H0z" />
-            </svg>
-            <span>NO</span>
-          </button>
-          <button class="language-button" type="button" data-lang="en" aria-pressed="false" title="English">
-            <svg class="lang-flag" viewBox="0 0 640 480" width="18" height="13.5" aria-hidden="true">
-              <path fill="#012169" d="M0 0h640v480H0z" />
-              <path fill="#FFF"
-                d="m75 0 245 180L565 0h75v60L435 240l205 180v60h-75L320 300 75 480H0v-60l205-180L0 60V0h75z" />
-              <path fill="#C8102E"
-                d="m424 288 216 158v34h-46L378 322zm-208 0L0 446v34h46l216-158zm0-96L0 34V0h46l216 158zm208 0L640 34V0h-46L378 158z" />
-              <path fill="#FFF" d="M240 0h160v480H240zM0 160h640v160H0z" />
-              <path fill="#C8102E" d="M272 0h96v480h-96zM0 192h640v96H0z" />
-            </svg>
-            <span>EN</span>
-          </button>
-          <button class="language-button" type="button" data-lang="pl" aria-pressed="false" title="Polski">
-            <svg class="lang-flag" viewBox="0 0 640 480" width="18" height="13.5" aria-hidden="true">
-              <path fill="#fff" d="M0 0h640v240H0z" />
-              <path fill="#dc143c" d="M0 240h640v240H0z" />
-            </svg>
-            <span>PL</span>
-          </button>
+      </div>
+
+      <div class="nav-right">
+        <div class="language-switcher" role="group" aria-label="Velg språk" data-i18n-attr="aria-label:language_aria">
+          <button class="language-button is-active" type="button" data-lang="no" aria-pressed="true"
+            title="Norsk">NO</button>
+          <button class="language-button" type="button" data-lang="en" aria-pressed="false" title="English">EN</button>
+          <button class="language-button" type="button" data-lang="pl" aria-pressed="false" title="Polski">PL</button>
         </div>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu"
+          aria-label="Åpne navigasjon" data-nav-toggle data-i18n-attr="aria-label:nav_toggle_open">
+          <span class="sr-only" data-i18n="nav_toggle_open">Åpne navigasjon</span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
     </nav>
   </header>
 
-  <nav class="section-rail" aria-label="Seksjonsnavigasjon" data-i18n-attr="aria-label:section_rail_aria">
-    <a href="#profile" data-section-link="profile"><span data-i18n="rail_profile">Profil</span></a>
-    <a href="#education" data-section-link="education"><span data-i18n="rail_education">Utdanning</span></a>
-    <a href="#projects" data-section-link="projects"><span data-i18n="rail_projects">Prosjekter</span></a>
-    <a href="#skills" data-section-link="skills"><span data-i18n="rail_skills">Ferdigheter</span></a>
-    <a href="#experience" data-section-link="experience"><span data-i18n="rail_experience">Erfaring</span></a>
-    <a href="#interests" data-section-link="interests"><span data-i18n="rail_interests">Om meg</span></a>
-    <a href="#languages" data-section-link="languages"><span data-i18n="rail_languages">Språk</span></a>
-    <a href="#contact" data-section-link="contact"><span data-i18n="rail_contact">Kontakt</span></a>
-  </nav>
-
   <main id="main">
+    <!-- HERO -->
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-content reveal">
-        <p class="eyebrow" data-i18n="hero_eyebrow">Tilgjengelig for relevante IT-stillinger i Norge</p>
-        <h1 id="hero-title">Filip Dominik Niewiadomski</h1>
-        <p class="headline" data-i18n="hero_headline">Nyutdannet bachelor i informasjonssystemer</p>
+      <div class="hero-content">
+        <p class="hero-eyebrow" data-i18n="hero_eyebrow">
+          BACHELOR I INFORMASJONSSYSTEMER / UTVIKLING, DATA &amp; CYBERSIKKERHET
+        </p>
+        <h1 id="hero-title">Filip Niewiadomski</h1>
         <p class="hero-intro" data-i18n="hero_intro">
-          Jeg er nyutdannet innen informasjonssystemer fra Høgskolen i Østfold, med fordypning i Software Engineering
-          og Business Intelligence. Jeg ser etter relevante stillinger innen programvareutvikling, webutvikling, data,
-          Business Intelligence, IT-support, DevOps, low-code, testing eller andre IT-relaterte roller knyttet til
-          utdanningen min.
+          Jeg er utdannet med bachelor i informasjonssystemer fra Høgskolen i Østfold, med fordypning i Software Engineering og Business Intelligence. Det siste året har jeg også brukt mye tid på TryHackMe sine læringsløp innen cybersikkerhet og bestått eksamenene SAL1 og SEC1. Jeg ser etter en juniorstilling der jeg kan bygge, analysere eller sikre virkelige systemer, enten innen cybersikkerhet, programvareutvikling, data/BI eller IT-drift.
         </p>
 
         <div class="hero-actions" aria-label="Primære handlinger" data-i18n-attr="aria-label:hero_actions_aria">
-          <a class="button button-primary" href="cv.html?lang=no" target="_blank" data-cv-link>
-            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-              <polyline points="14 2 14 8 20 8"></polyline>
-              <line x1="16" y1="13" x2="8" y2="13"></line>
-              <line x1="16" y1="17" x2="8" y2="17"></line>
-              <polyline points="10 9 9 9 8 9"></polyline>
-            </svg>
-            <span data-i18n="button_cv">Åpne / Last ned CV</span>
-          </a>
-          <a class="button button-secondary" href="https://www.linkedin.com/in/filip-niewiadomski-450096417/"
-            target="_blank" rel="noopener noreferrer">
-            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-              <rect x="2" y="9" width="4" height="12"></rect>
-              <circle cx="4" cy="4" r="2"></circle>
-            </svg>
-            <span>LinkedIn</span>
-          </a>
-          <a class="button button-ghost" href="mailto:filipos123.91@gmail.com">
-            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-              <polyline points="22,6 12,13 2,6"></polyline>
-            </svg>
-            <span data-i18n="button_contact">Kontakt meg</span>
-          </a>
+          <div class="cv-dropdown" data-cv-dropdown>
+            <button class="button button-primary cv-dropdown-toggle" type="button" aria-expanded="false"
+              aria-haspopup="true" aria-controls="hero-cv-menu" data-cv-dropdown-toggle>
+              <svg class="btn-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span data-i18n="button_cv_menu">Last ned CV</span>
+              <span class="btn-lang-hint" aria-hidden="true">NO/EN/PL</span>
+              <svg class="dropdown-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+
+            <div class="cv-dropdown-menu" id="hero-cv-menu" role="menu" hidden data-cv-dropdown-menu>
+              <div class="cv-menu-heading" data-i18n="cv_menu_choose">Velg språk (PDF)</div>
+              <a class="cv-menu-item" role="menuitem" href="assets/Filip_Niewiadomski_CV_NO.pdf"
+                download="Filip_Niewiadomski_CV_NO.pdf">
+                <span class="cv-menu-code">NO</span>
+                <span class="cv-menu-label">Norsk</span>
+                <span class="cv-menu-meta">PDF</span>
+              </a>
+              <a class="cv-menu-item" role="menuitem" href="assets/Filip_Niewiadomski_CV_EN.pdf"
+                download="Filip_Niewiadomski_CV_EN.pdf">
+                <span class="cv-menu-code">EN</span>
+                <span class="cv-menu-label">English</span>
+                <span class="cv-menu-meta">PDF</span>
+              </a>
+              <a class="cv-menu-item" role="menuitem" href="assets/Filip_Niewiadomski_CV_PL.pdf"
+                download="Filip_Niewiadomski_CV_PL.pdf">
+                <span class="cv-menu-code">PL</span>
+                <span class="cv-menu-label">Polski</span>
+                <span class="cv-menu-meta">PDF</span>
+              </a>
+              <div class="cv-menu-divider" role="separator"></div>
+              <a class="cv-menu-item cv-menu-preview" role="menuitem" href="cv.html?lang=no" target="_blank"
+                data-cv-link>
+                <span data-i18n="cv_menu_open_page">Åpne CV i nettleseren</span>
+              </a>
+            </div>
+          </div>
+
+          <a class="button button-outline" href="https://www.linkedin.com/in/filip-niewiadomski-450096417/"
+            target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="button button-outline" href="mailto:filipos123.91@gmail.com" data-i18n="button_contact">E-post</a>
         </div>
+
+        <p class="hero-location" data-i18n="hero_location_caption">
+          Sarpsborg, Norge (Kontor, hybrid, remote eller åpen for å flytte til utlandet)
+        </p>
       </div>
 
-      <aside class="hero-card reveal" aria-label="Profilbilde og kontaktinformasjon"
-        data-i18n-attr="aria-label:hero_card_aria">
+      <aside class="hero-photo-wrap" aria-label="Profilbilde" data-i18n-attr="aria-label:hero_card_aria">
         <div class="photo-frame">
           <div class="profile-fallback" aria-hidden="true">FN</div>
-          <img src="assets/profile.jpg" alt="" aria-hidden="true" class="profile-image" data-profile-image />
-        </div>
-        <div class="availability-card">
-          <span class="status-dot" aria-hidden="true"></span>
-          <p data-i18n="availability_text">Åpen for relevante stillinger office, hybrid eller remote</p>
+          <img src="assets/profile.jpg" alt="Filip Dominik Niewiadomski" class="profile-image" data-profile-image />
         </div>
       </aside>
     </section>
 
-    <!-- Quick Recruiter Highlights Bar -->
-    <section class="quick-stats-section" aria-label="Hurtigoversikt" data-i18n-attr="aria-label:quick_stats_aria">
-      <div class="quick-stats-grid reveal">
-        <div class="stat-card">
-          <div class="stat-icon-wrap" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
-              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
-            </svg>
-          </div>
-          <div class="stat-content">
-            <strong data-i18n="stat_1_title">Bachelor i IT (HiØ)</strong>
-          </div>
-        </div>
+    <!-- 01 / EXPERIENCE & ABOUT -->
+    <section class="section section-alt" id="experience" aria-labelledby="experience-about-title">
+      <div class="section-inner">
+        <p class="section-eyebrow" data-i18n="experience_eyebrow">01 / ERFARING &amp; OM MEG</p>
+        <h2 id="experience-about-title" data-i18n="experience_about_title">Erfaring og bakgrunn</h2>
 
-        <div class="stat-card">
-          <div class="stat-icon-wrap" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="16 18 22 12 16 6"></polyline>
-              <polyline points="8 6 2 12 8 18"></polyline>
-            </svg>
-          </div>
-          <div class="stat-content">
-            <strong data-i18n="stat_2_title">Fullstack &amp; Data/BI</strong>
-          </div>
-        </div>
+        <div class="two-col-grid experience-about-grid">
+          <!-- Left: Experience -->
+          <div class="col-block">
+            <h3 class="col-heading" data-i18n="experience_title">Erfaring</h3>
 
-        <div class="stat-card">
-          <div class="stat-icon-wrap" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-              <circle cx="12" cy="10" r="3"></circle>
-            </svg>
-          </div>
-          <div class="stat-content">
-            <strong data-i18n="stat_title">Sarpsborg</strong>
-          </div>
-        </div>
-      </div>
-    </section>
+            <div class="resume-list">
+              <article class="resume-item">
+                <div class="resume-top">
+                  <h4>CoachAI <a class="resume-inline-link" href="https://www.coachai.no/" target="_blank"
+                      rel="noopener noreferrer">coachai.no</a></h4>
+                  <span class="mono-date" data-i18n="exp_coachai_period">Vår 2026</span>
+                </div>
+                <p class="resume-sub" data-i18n="exp_coachai_role">
+                  Studentutvikler, bachelorprosjekt (ekstern oppdragsgiver)
+                </p>
+                <p class="resume-desc" data-i18n="exp_coachai_text">
+                  Halvårsprosjekt gjennomført på kontrakt sammen med bachelorgruppen for en ekstern oppdragsgiver. Handlet om kravavklaring, jevnlige kundemøter, teamarbeid og leveranse av en fungerende prototype.
+                </p>
+              </article>
 
-    <section class="section section-muted" id="profile" aria-labelledby="profile-title">
-      <div class="section-grid">
-        <div class="section-heading reveal">
-          <p class="eyebrow" data-i18n="profile_eyebrow">Profil</p>
-          <h2 id="profile-title" data-i18n="profile_title">Praktisk IT-profil med tydelige faglige styrker</h2>
-        </div>
-        <div class="profile-panel reveal">
-          <p data-i18n="profile_text">
-            Helt siden jeg var liten har jeg hatt en brennende lidenskap for datamaskiner, teknologi og digital skaperglede – enten det handlet om å utforske programvare, eksperimentere med videoredigering eller bygge ting fra bunnen av. Denne nysgjerrigheten førte meg naturlig til studiene innen informasjonssystemer med fordypning i Software Engineering og Business Intelligence ved Høgskolen i Østfold. Gjennom studiene og egne prosjekter har jeg bygget solid praktisk erfaring innen fullstack-utvikling, stordataanalyse, databasedesign og smidig prosjektmetodikk. Jeg trives i skjæringspunktet mellom forretningsforståelse og kode, og motiveres av å omsette reelle behov til intuitive, skalerbare og robuste IT-løsninger.
-          </p>
-          <div class="contact-strip" aria-label="Kontaktinformasjon" data-i18n-attr="aria-label:contact_info_aria">
-            <a href="mailto:filipos123.91@gmail.com">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                <polyline points="22,6 12,13 2,6"></polyline>
-              </svg>
-              <span>filipos123.91@gmail.com</span>
-            </a>
-            <a href="tel:+4748510268">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path
-                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
-                </path>
-              </svg>
-              <span>+47 485 10 268</span>
-            </a>
-            <a href="https://www.linkedin.com/in/filip-niewiadomski-450096417/" target="_blank"
-              rel="noopener noreferrer">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                <rect x="2" y="9" width="4" height="12"></rect>
-                <circle cx="4" cy="4" r="2"></circle>
-              </svg>
-              <span data-i18n="linkedin_profile">LinkedIn-profil</span>
-            </a>
-          </div>
-        </div>
-      </div>
+              <article class="resume-item">
+                <div class="resume-top">
+                  <h4>Hasle barnehage, Sarpsborg</h4>
+                  <span class="mono-date" data-i18n="experience_period">2022–nå</span>
+                </div>
+                <p class="resume-sub" data-i18n="experience_roles">
+                  Renholder (2022–nå) og tilkallingsvikar (2023–nå)
+                </p>
+                <p class="resume-desc" data-i18n="experience_text">
+                  Jobbet ved siden av hele bachelorstudiet som både renholder og tilkallingsvikar. Har handlet om å møte pålitelig opp, jobbe selvstendig og trå til der teamet trengte en ekstra hånd.
+                </p>
+              </article>
 
-      <div class="personal-grid reveal" style="grid-template-columns: 1fr;" aria-label="Personlig bakgrunn"
-        data-i18n-attr="aria-label:personal_aria">
-        <article class="personal-card">
-          <span class="personal-kicker" data-i18n="personal_background_kicker">Språk &amp; Kultur</span>
-          <h3 data-i18n="personal_background_title">Flerspråklig kommunikasjon &amp; tverrkulturell forståelse</h3>
-          <p data-i18n="personal_background_text">
-            Oppvokst i Norge med polsk familiebakgrunn. Med morsmålskompetanse i både norsk og polsk samt flytende
-            engelsk i tale og skrift, har jeg opparbeidet meg sterk evne til tydelig kommunikasjon og relasjonsbygging.
-            Denne flerspråklige bakgrunnen gjør det naturlig for meg å samarbeide effektivt i tverrfaglige,
-            internasjonale eller mangfoldige team, samt å bygge god forståelse på tvers av organisatoriske roller.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section" id="education" aria-labelledby="education-title">
-      <div class="section-grid">
-        <div class="section-heading reveal">
-          <p class="eyebrow" data-i18n="education_eyebrow">Utdanning</p>
-          <h2 id="education-title" data-i18n="education_title">Bachelor i informasjonssystemer</h2>
-        </div>
-        <div class="timeline reveal">
-          <article class="timeline-item">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-content">
-              <p class="period">2023–2026</p>
-              <h3 data-i18n="education_degree">Bachelorstudium i informasjonssystemer, 180 studiepoeng</h3>
-              <p data-i18n="education_school">Høgskolen i Østfold, Halden</p>
-              <p data-i18n="education_specialization">Fordypning i Software Engineering og Business Intelligence.</p>
+              <article class="resume-item">
+                <div class="resume-top">
+                  <h4 data-i18n="skills_media_title">Videoredigering og visuell produksjon</h4>
+                  <span class="mono-date" data-i18n="skills_media_tag">Tillegg</span>
+                </div>
+                <p class="resume-desc" data-i18n="skills_media_text">
+                  Praktisk erfaring med videoredigering, grafikk og enkle effekter til systemdemoer og presentasjoner.
+                </p>
+                <p class="mono-meta-line">DaVinci Resolve, Premiere Pro, After Effects, Photoshop</p>
+              </article>
             </div>
-          </article>
-          <article class="timeline-item">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-content">
-              <p class="period" data-i18n="education_highschool_period">Før bachelorstudiet</p>
-              <h3 data-i18n="education_highschool_title">St. Olav videregående skole, Sarpsborg</h3>
-              <p data-i18n="education_highschool_text">
-                Deltok i elevrådet alle tre årene, med erfaring fra ansvar, samarbeid, kommunikasjon og å representere
-                medelever.
+          </div>
+
+          <!-- Right: About & Languages -->
+          <div class="col-block" id="about">
+            <h3 class="col-heading" data-i18n="about_title">Om meg</h3>
+            <p class="about-paragraph" data-i18n="about_text_1">
+              Jeg er 22 år og oppvokst i Norge med polsk familiebakgrunn, så jeg snakker både norsk og polsk på morsmålsnivå, bruker engelsk daglig i faglig og teknisk arbeid og kan grunnleggende tysk. Jeg er også åpen for å flytte til et annet land dersom den rette jobbmuligheten dukker opp.
+            </p>
+            <p class="about-paragraph" data-i18n="about_text_2">
+              Jeg har alltid hatt en genuin interesse for teknologi, enten det handler om PC-maskinvare, nye verktøy eller å finne ut hvordan ting faktisk fungerer. Utenfor skjermen er jeg en sosial person som liker å være med venner og ha det gøy. Jeg trener regelmessig på treningssenter, og trives veldig godt ute med turer, camping og alpint om vinteren.
+            </p>
+
+            <div class="languages-inline-block">
+              <h4 class="sub-label" data-i18n="languages_title">Språk</h4>
+              <div class="language-grid">
+                <div class="language-item">
+                  <span data-i18n="language_norwegian">Norsk</span>
+                  <strong data-i18n="level_native">Morsmål</strong>
+                </div>
+                <div class="language-item">
+                  <span data-i18n="language_polish">Polsk</span>
+                  <strong data-i18n="level_native">Morsmål</strong>
+                </div>
+                <div class="language-item">
+                  <span data-i18n="language_english">Engelsk</span>
+                  <strong data-i18n="level_fluent">Flytende</strong>
+                </div>
+                <div class="language-item">
+                  <span data-i18n="language_german">Tysk</span>
+                  <strong data-i18n="level_basic">Grunnleggende</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / SELECTED WORK -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="section-inner">
+        <div class="section-head-row">
+          <div>
+            <p class="section-eyebrow" data-i18n="projects_eyebrow">02 / UTVALGTE PROSJEKTER</p>
+            <h2 id="projects-title" data-i18n="projects_title">Prosjekter</h2>
+          </div>
+
+          <div class="project-tabs" role="group" aria-label="Filtrer prosjekter"
+            data-i18n-attr="aria-label:project_tabs_aria">
+            <button class="project-tab is-active" type="button" data-filter="all" aria-pressed="true"
+              data-i18n="filter_all">Alle</button>
+            <button class="project-tab" type="button" data-filter="security" aria-pressed="false"
+              data-i18n="filter_security">Cybersikkerhet</button>
+            <button class="project-tab" type="button" data-filter="ai" aria-pressed="false"
+              data-i18n="filter_ai">AI</button>
+            <button class="project-tab" type="button" data-filter="software" aria-pressed="false"
+              data-i18n="filter_software">Programvare</button>
+            <button class="project-tab" type="button" data-filter="data" aria-pressed="false"
+              data-i18n="filter_data">Data/BI</button>
+            <button class="project-tab" type="button" data-filter="pm" aria-pressed="false"
+              data-i18n="filter_pm">Prosjektledelse</button>
+          </div>
+        </div>
+
+        <div class="project-grid" data-project-grid>
+          <!-- Featured: CoachAI (Text LEFT, Preview RIGHT) -->
+          <article class="project-card project-featured" data-category="ai software">
+            <div class="project-body">
+              <div class="project-meta">
+                <span data-i18n="coachai_type">Bachelorprosjekt, 2026</span>
+                <a href="https://www.coachai.no/" target="_blank" rel="noopener noreferrer">coachai.no</a>
+              </div>
+              <h3>CoachAI</h3>
+              <p data-i18n="coachai_text_1">
+                Bachelorprosjekt for ekstern oppdragsgiver der vi bygde en prototype for et AI-verktøy til coaching, salg og kundeservice med TypeScript, Python og Docker. Underveis vurderte vi overgang til sky fordi tale-til-tekst og lokale språkmodeller ble for tunge for én maskin.
               </p>
+              <p data-i18n="coachai_text_2">
+                Prosjektet ga god erfaring med prototyping, feilsøking, testing, kravavklaring og jevnlig dialog med kunden.
+              </p>
+              <div class="tag-row" aria-label="CoachAI teknologier og temaer"
+                data-i18n-attr="aria-label:coachai_tags_aria">
+                <span>TypeScript</span>
+                <span>Python</span>
+                <span>Docker</span>
+                <span data-i18n="tag_ai_services">AI-tjenester</span>
+                <span>Testing</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="project-action-link action-btn" data-open-lightbox data-media-type="video"
+                  data-media-src="assets/coachai_demo.mp4" data-i18n="watch_video">Se demo</button>
+                <a class="project-action-link" href="assets/coachai_bacheloroppgave.pdf" target="_blank"
+                  rel="noopener noreferrer" data-i18n="view_thesis">Les bacheloroppgaven</a>
+                <a class="project-action-link" href="assets/coachai_tilbakemelding.pdf" target="_blank"
+                  rel="noopener noreferrer" data-i18n="view_feedback">Les tilbakemelding</a>
+              </div>
             </div>
-          </article>
-        </div>
-      </div>
 
-      <div class="bridge-panel reveal">
-        <div>
-          <p class="eyebrow" data-i18n="bridge_eyebrow">Hvorfor informasjonssystemer</p>
-          <h3 data-i18n="bridge_title">Broen mellom forretning, data og teknologi</h3>
-        </div>
-        <p data-i18n="bridge_text">
-          Jeg valgte informasjonssystemer med Business Intelligence fordi moderne IT-løsninger ofte krever forståelse
-          av både teknologien og virksomheten rundt den. Rollen passer meg fordi jeg kan bidra som en bro mellom
-          forretningsbehov, dataanalyse og praktisk utvikling, slik at løsninger blir nyttige, forståelige og teknisk
-          gjennomførbare.
-        </p>
-      </div>
-
-      <div class="academic-section reveal" aria-labelledby="academic-title">
-        <div class="academic-intro">
-          <p class="eyebrow" data-i18n="academic_eyebrow">Utvalgte faglige styrker</p>
-          <h3 id="academic-title" data-i18n="academic_title">Fag der jeg har gjort det spesielt godt</h3>
-        </div>
-        <div class="academic-grid">
-          <article class="academic-card">
-            <h4 data-i18n="academic_software_title">Programvare og web</h4>
-            <p data-i18n="academic_software_text">Frontend, webteknologi og praktisk utvikling.</p>
-            <div class="grade-list">
-              <span>Web Technology <strong>A</strong></span>
-              <span>DevOps and Low-code Development <strong>B</strong></span>
-            </div>
-          </article>
-          <article class="academic-card">
-            <h4 data-i18n="academic_data_title">Data og BI</h4>
-            <p data-i18n="academic_data_text">Databaser, rapportering, analyse og beslutningsstøtte.</p>
-            <div class="grade-list">
-              <span>Business Intelligence <strong>B</strong></span>
-            </div>
-          </article>
-          <article class="academic-card">
-            <h4 data-i18n="academic_business_title">Forretning og strategi</h4>
-            <p data-i18n="academic_business_text">Forståelse for organisasjon, prosjektstyring og IT-verdi.</p>
-            <div class="grade-list">
-              <span>Project Management <strong>A</strong></span>
-              <span>Business Software <strong>B</strong></span>
-              <span>IT Strategy <strong>B</strong></span>
-            </div>
-          </article>
-          <article class="academic-card">
-            <h4 data-i18n="academic_ai_title">Generativ AI</h4>
-            <p data-i18n="academic_ai_text">AI-verktøy, promptarbeid og praktisk utforsking av nye arbeidsmåter.</p>
-            <div class="grade-list">
-              <span>Introduction to Generative AI <strong>A</strong></span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-muted" id="projects" aria-labelledby="projects-title">
-      <div class="section-header reveal">
-        <p class="eyebrow" data-i18n="projects_eyebrow">Prosjekter</p>
-        <h2 id="projects-title" data-i18n="projects_title">Akademiske prosjekter med praktisk relevans</h2>
-        <p data-i18n="projects_intro">
-          Utvalgte prosjekter fra bachelorstudiet, prosjektledelse, webutvikling, programvareutvikling og dataanalyse.
-        </p>
-      </div>
-
-      <div class="project-tabs reveal" aria-label="Filtrer prosjekter" data-i18n-attr="aria-label:project_tabs_aria">
-        <button class="project-tab is-active" type="button" data-filter="all" aria-pressed="true"
-          data-i18n="filter_all">Alle</button>
-        <button class="project-tab" type="button" data-filter="ai" aria-pressed="false"
-          data-i18n="filter_ai">AI</button>
-        <button class="project-tab" type="button" data-filter="web" aria-pressed="false"
-          data-i18n="filter_web">Web</button>
-        <button class="project-tab" type="button" data-filter="software" aria-pressed="false"
-          data-i18n="filter_software">Programvare</button>
-        <button class="project-tab" type="button" data-filter="data" aria-pressed="false"
-          data-i18n="filter_data">Data/BI</button>
-        <button class="project-tab" type="button" data-filter="pm" aria-pressed="false"
-          data-i18n="filter_pm">Prosjektledelse</button>
-      </div>
-
-      <div class="project-grid" data-project-grid>
-        <article class="project-card project-featured project-wide reveal" data-category="ai software">
-          <div class="project-media coachai-bg-fallback" data-open-lightbox data-media-type="video"
-            data-media-src="assets/coachai_demo.mp4" role="button" tabindex="0"
-            data-i18n-attr="aria-label:project_media_aria">
-            <video class="project-media-asset" src="assets/coachai_demo.mp4#t=0.5" preload="metadata" muted
-              playsinline></video>
-            <div class="project-media-overlay">
-              <span class="media-icon" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <div class="project-media coachai-bg-fallback" data-open-lightbox data-media-type="video"
+              data-media-src="assets/coachai_demo.mp4" role="button" tabindex="0"
+              data-i18n-attr="aria-label:project_media_aria">
+              <img class="project-media-asset" src="assets/coachai_poster.jpg" alt="CoachAI prototype preview"
+                loading="lazy" />
+              <span class="video-pill" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
                   <polygon points="5 3 19 12 5 21 5 3"></polygon>
                 </svg>
+                <span data-i18n="watch_video">Se demo</span>
               </span>
-              <span class="media-btn-text" data-i18n="watch_video">Se video</span>
             </div>
-          </div>
-          <div class="project-topline">
-            <span data-i18n="coachai_type">Bachelorprosjekt</span>
-            <a href="https://www.coachai.no/" target="_blank" rel="noopener noreferrer">coachai.no</a>
-          </div>
-          <h3>CoachAI</h3>
-          <p data-i18n="coachai_text_1">
-            Utviklet en prototype for en AI-støttet løsning rettet mot coaching, salg og kundeservice. Teamet startet
-            med et lokalt Docker-basert oppsett med TypeScript og Python, og vurderte senere en mer skyorientert
-            arkitektur fordi tale-til-tekst, AI-modeller og støttetjenester ble for krevende å kjøre på én maskin.
-          </p>
-          <p data-i18n="coachai_text_2">
-            Prosjektet ga erfaring med prototypeutvikling, teknisk feilsøking, AI-tjenester, brukerbehov, testing og
-            samarbeid med ekstern oppdragsgiver. Kunden var fornøyd med resultatet.
-          </p>
-          <div class="tag-row" aria-label="CoachAI teknologier og temaer" data-i18n-attr="aria-label:coachai_tags_aria">
-            <span>TypeScript</span>
-            <span>Python</span>
-            <span>Docker</span>
-            <span data-i18n="tag_ai_services">AI-tjenester</span>
-            <span>Testing</span>
-          </div>
-          <div class="project-actions">
-            <a class="project-action-link" href="assets/coachai_bacheloroppgave.pdf" target="_blank"
-              rel="noopener noreferrer">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                <polyline points="14 2 14 8 20 8"></polyline>
-                <line x1="16" y1="13" x2="8" y2="13"></line>
-                <line x1="16" y1="17" x2="8" y2="17"></line>
-              </svg>
-              <span data-i18n="view_thesis">Les bacheloroppgaven</span>
-            </a>
-            <a class="project-action-link" href="assets/coachai_tilbakemelding.pdf" target="_blank"
-              rel="noopener noreferrer">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-              </svg>
-              <span data-i18n="view_feedback">Les tilbakemelding</span>
-            </a>
-          </div>
-        </article>
+          </article>
 
-        <article class="project-card reveal" data-category="pm">
-          <div class="project-media matsmart-bg-fallback" data-open-lightbox data-media-type="video"
-            data-media-src="assets/matsmart_demo.mp4" role="button" tabindex="0"
-            data-i18n-attr="aria-label:project_media_aria">
-            <video class="project-media-asset" src="assets/matsmart_demo.mp4#t=0.5" preload="metadata" muted
-              playsinline></video>
-            <div class="project-media-overlay">
-              <span class="media-icon" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <!-- Featured Ongoing: Breachy -->
+          <article class="project-card project-featured" data-category="security software ai">
+            <div class="project-body">
+              <div class="project-meta">
+                <span data-i18n="breachy_type">Eget prosjekt</span>
+                <span class="status-ongoing" data-i18n="breachy_status">Pågående</span>
+              </div>
+              <h3>Breachy</h3>
+              <p data-i18n="breachy_text_1">
+                Et pågående sikkerhetsverktøy jeg bygger for å kartlegge eksponerte identiteter og gjenbruk av passord. Ut fra en e-postadresse, et brukernavn eller et domene samler verktøyet lekkasjedata, offentlige kontoregistreringer, passive DNS-oppslag og åpen nettinformasjon for å gi oversikt over angrepsflaten.
+              </p>
+              <p data-i18n="breachy_text_2">
+                Målet er å gjøre det raskt å avdekke passordgjenbruk, skille bekreftede kontoer fra usikre treff, utforske sammenhenger i en interaktiv graf og eksportere ryddige rapporter for sikkerhetsarbeid.
+              </p>
+              <div class="tag-row" aria-label="Breachy temaer" data-i18n-attr="aria-label:breachy_tags_aria">
+                <span data-i18n="tag_cybersecurity">Cybersikkerhet</span>
+                <span>OSINT</span>
+                <span data-i18n="tag_threat_intel">Trusselanalyse</span>
+                <span data-i18n="tag_attack_surface">Angrepsflate</span>
+                <span>Python</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="project-action-link action-btn" data-open-lightbox data-media-type="image"
+                  data-media-src="assets/breachy_preview.jpg" data-media-alt="Breachy identity exposure graph interface"
+                  data-i18n="view_screenshot">Se skjermbilde</button>
+              </div>
+            </div>
+
+            <div class="project-media breachy-bg-fallback" data-open-lightbox data-media-type="image"
+              data-media-src="assets/breachy_preview.jpg" data-media-alt="Breachy identity exposure graph interface"
+              role="button" tabindex="0" data-i18n-attr="aria-label:project_media_aria">
+              <img class="project-media-asset" src="assets/breachy_preview.jpg"
+                alt="Breachy identity exposure graph interface" loading="lazy" />
+              <div class="project-media-overlay">
+                <span class="media-btn-text" data-i18n="view_screenshot">Se skjermbilde</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Big Data: Spark Analysis -->
+          <article class="project-card" data-category="data">
+            <div class="project-media bigdata-bg-fallback" data-open-lightbox data-media-type="bigdata" data-media-src=""
+              role="button" tabindex="0" data-i18n-attr="aria-label:project_media_aria">
+              <img class="project-media-asset" src="assets/bigdata_preview.png" alt="Big data project preview"
+                loading="lazy" onerror="this.style.display='none'" />
+              <div class="project-media-overlay">
+                <span class="media-btn-text" data-i18n="view_results">Se resultater</span>
+              </div>
+            </div>
+            <div class="project-meta">
+              <span data-i18n="bigdata_type">Data og BI</span>
+              <span data-i18n="project_data_environment">Spark-analyse</span>
+            </div>
+            <h3 data-i18n="bigdata_title">Big Data: Vær og trafikkulykker</h3>
+            <p data-i18n="bigdata_text">
+              Analyse av sammenhengen mellom værforhold og trafikkulykker i USA basert på flere gigabyte med åpne datasett. Dataene ble lastet, renset, koblet og analysert med Apache Spark i Docker sammen med Cassandra og Zeppelin.
+            </p>
+            <div class="tag-row" aria-label="Big Data teknologier" data-i18n-attr="aria-label:bigdata_tags_aria">
+              <span>Apache Spark</span>
+              <span>Docker</span>
+              <span>Cassandra</span>
+              <span>Zeppelin</span>
+              <span data-i18n="tag_large_datasets">Store datasett</span>
+            </div>
+            <div class="project-actions">
+              <a class="project-action-link" href="https://github.com/fifieusz/Bigdata" target="_blank"
+                rel="noopener noreferrer" data-i18n="view_code">Se kildekode</a>
+              <button type="button" class="project-action-link action-btn" data-open-lightbox data-media-type="bigdata"
+                data-i18n="view_notebook">Åpne notatblokk</button>
+              <a class="project-action-link" href="assets/BigData_Report.pdf" target="_blank" rel="noopener noreferrer"
+                data-i18n="view_report">Les rapport</a>
+            </div>
+          </article>
+
+          <!-- Business Intelligence: Komplett.no -->
+          <article class="project-card" data-category="data">
+            <div class="project-media bi-bg-fallback" data-open-lightbox data-media-type="bi" data-media-src=""
+              role="button" tabindex="0" data-i18n-attr="aria-label:project_media_aria">
+              <img class="project-media-asset" src="assets/bi_preview.svg" alt="Business Intelligence project preview"
+                loading="lazy" />
+              <div class="project-media-overlay">
+                <span class="media-btn-text" data-i18n="view_dashboard">Åpne dashbord</span>
+              </div>
+            </div>
+            <div class="project-meta">
+              <span data-i18n="bi_type">Data og BI</span>
+              <span data-i18n="project_bi_environment">Power BI &amp; DAX</span>
+            </div>
+            <h3 data-i18n="bi_title">Business Intelligence: Komplett.no</h3>
+            <p data-i18n="bi_text">
+              Power BI-løsning for å undersøke salgsutvikling og kundeadferd hos Komplett.no fra 2023 til 2024. Vi renset data i Power Query, bygget stjerneskjema og skrev DAX-mål som viste at bærbare PC-er sto for over halvparten av omsetningsfallet.
+            </p>
+            <div class="tag-row" aria-label="Business Intelligence teknologier" data-i18n-attr="aria-label:bi_tags_aria">
+              <span>Power BI</span>
+              <span>Power Query</span>
+              <span>DAX</span>
+              <span>ETL</span>
+              <span>CRISP-DM</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="project-action-link action-btn" data-open-lightbox data-media-type="bi"
+                data-i18n="view_dashboard">Åpne dashbord</button>
+              <a class="project-action-link" href="assets/Business_Intelligence_Report.pdf" target="_blank"
+                rel="noopener noreferrer" data-i18n="view_report">Les rapport</a>
+            </div>
+          </article>
+
+          <!-- SmartHus Application -->
+          <article class="project-card" data-category="software">
+            <div class="project-media software-bg-fallback" data-open-lightbox data-media-type="iframe"
+              data-media-src="SmartHus/index.html" role="button" tabindex="0"
+              data-i18n-attr="aria-label:project_media_aria">
+              <img class="project-media-asset" src="assets/software_exam_preview.png" alt="SmartHus prototype preview"
+                loading="lazy" onerror="this.style.display='none'" />
+              <div class="project-media-overlay">
+                <span class="media-btn-text" data-i18n="view_prototype">Åpne prototype</span>
+              </div>
+            </div>
+            <div class="project-meta">
+              <span data-i18n="software_exam_type">Programvareutvikling</span>
+              <span data-i18n="project_exam_work">Eksamensprosjekt</span>
+            </div>
+            <h3 data-i18n="software_exam_title">SmartHus-applikasjon</h3>
+            <p data-i18n="software_exam_text">
+              Universelt utformet smarthus-applikasjon (WCAG 2.1) laget for eldre og personer med nedsatt funksjonsevne. Bygget med React i frontend, Java og Spring Boot i backend og SQLite som database, jobbet frem i Scrum-sprinter.
+            </p>
+            <div class="tag-row" aria-label="Software Engineering teknologier"
+              data-i18n-attr="aria-label:software_exam_tags_aria">
+              <span>Java 17</span>
+              <span>Spring Boot</span>
+              <span>React</span>
+              <span>SQLite</span>
+              <span>WCAG 2.1</span>
+            </div>
+            <div class="project-actions">
+              <a class="project-action-link" href="https://github.com/lolofg/software_engineering" target="_blank"
+                rel="noopener noreferrer" data-i18n="view_code">Se kildekode</a>
+              <button type="button" class="project-action-link action-btn" data-open-lightbox data-media-type="iframe"
+                data-media-src="SmartHus/index.html" data-i18n="view_prototype">Åpne prototype</button>
+              <button type="button" class="project-action-link action-btn" data-open-lightbox data-media-type="software"
+                data-i18n="view_diagrams">Se diagrammer</button>
+              <a class="project-action-link" href="assets/Software_Report.pdf" target="_blank" rel="noopener noreferrer"
+                data-i18n="view_report">Les rapport</a>
+            </div>
+          </article>
+
+          <!-- Matsmart -->
+          <article class="project-card" data-category="pm">
+            <div class="project-media matsmart-bg-fallback" data-open-lightbox data-media-type="video"
+              data-media-src="assets/matsmart_demo.mp4" role="button" tabindex="0"
+              data-i18n-attr="aria-label:project_media_aria">
+              <img class="project-media-asset" src="assets/matsmart_poster.jpg" alt="Matsmart app prototype preview"
+                loading="lazy" />
+              <span class="video-pill" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
                   <polygon points="5 3 19 12 5 21 5 3"></polygon>
                 </svg>
+                <span data-i18n="watch_video">Se demo</span>
               </span>
-              <span class="media-btn-text" data-i18n="watch_video">Se video</span>
             </div>
-          </div>
-          <div class="project-topline">
-            <span data-i18n="matsmart_type">Prosjektledelse</span>
-            <span data-i18n="grade_a">Karakter A</span>
-          </div>
-          <h3>Matsmart</h3>
-          <p data-i18n="matsmart_text_1">
-            Utviklet et appkonsept med fokus på smartere matvalg og redusert matsvinn. Prosjektet kombinerte
-            produktforståelse med strukturert planlegging, der teamet brukte WBS, PERT, Gantt-plan, budsjett og
-            break-even-analyse for å kontrollere omfang, tidslinje og gjennomførbarhet.
-          </p>
-          <p data-i18n="matsmart_text_2">
-            Prosjektet fikk karakter A både skriftlig og muntlig, og viste sterk planlegging, samarbeid og
-            kommunikasjon gjennom hele prosessen.
-          </p>
-          <div class="tag-row" aria-label="Matsmart metoder og temaer" data-i18n-attr="aria-label:matsmart_tags_aria">
-            <span>WBS</span>
-            <span>PERT</span>
-            <span>Gantt</span>
-            <span data-i18n="tag_budget">Budsjett</span>
-            <span>Break-even</span>
-          </div>
-          <div class="project-actions">
-            <a class="project-action-link" href="assets/matsmart_eksamen.pdf" target="_blank" rel="noopener noreferrer">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                <polyline points="14 2 14 8 20 8"></polyline>
-                <line x1="16" y1="13" x2="8" y2="13"></line>
-                <line x1="16" y1="17" x2="8" y2="17"></line>
-              </svg>
-              <span data-i18n="view_report">Les eksamensrapport</span>
-            </a>
-          </div>
-        </article>
-
-        <article class="project-card reveal" data-category="software web">
-          <div class="project-media software-bg-fallback" data-open-lightbox data-media-type="iframe"
-            data-media-src="SmartHus/index.html" role="button" tabindex="0"
-            data-i18n-attr="aria-label:project_media_aria">
-            <img class="project-media-asset" src="assets/software_exam_preview.png" alt="Software exam preview"
-              loading="lazy" onerror="this.style.display='none'" />
-            <div class="project-media-overlay">
-              <span class="media-icon" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                  <polyline points="15 3 21 3 21 9"></polyline>
-                  <line x1="10" y1="14" x2="21" y2="3"></line>
-                </svg>
-              </span>
-              <span class="media-btn-text" data-i18n="view_prototype">Åpne prototype</span>
+            <div class="project-meta">
+              <span data-i18n="matsmart_type">Prosjektledelse</span>
+              <span class="meta-accent" data-i18n="grade_a">Karakter A</span>
             </div>
-          </div>
-          <div class="project-topline">
-            <span data-i18n="software_exam_type">Eksamen · programvareutvikling</span>
-            <span data-i18n="project_student_work">Studentprosjekt</span>
-          </div>
-          <h3 data-i18n="software_exam_title">Programvareutvikling: eksamensprosjekt</h3>
-          <p data-i18n="software_exam_text">
-            Et eksamensprosjekt der vi arbeidet med en webapplikasjon med backend og frontend. Prosjektet handlet om
-            å bygge funksjonalitet rundt produkter, brukere og innlogging/roller, og ga praktisk erfaring med Java,
-            Spring Boot, React, SQLite/JDBC og strukturert utviklingsarbeid.
-          </p>
-          <div class="tag-row" aria-label="Software Engineering teknologier"
-            data-i18n-attr="aria-label:software_exam_tags_aria">
-            <span>Java 17</span>
-            <span>Spring Boot</span>
-            <span>React</span>
-            <span>SQLite</span>
-            <span>Scrum</span>
-            <span>WCAG 2.1</span>
-          </div>
-          <div class="project-actions">
-            <a class="project-action-link" href="https://github.com/lolofg/software_engineering" target="_blank"
-              rel="noopener noreferrer">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="16 18 22 12 16 6"></polyline>
-                <polyline points="8 6 2 12 8 18"></polyline>
-              </svg>
-              <span data-i18n="view_code">Se kildekode</span>
-            </a>
-            <a class="project-action-link" href="javascript:void(0)" data-open-lightbox data-media-type="iframe"
-              data-media-src="SmartHus/index.html">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                <polyline points="15 3 21 3 21 9"></polyline>
-                <line x1="10" y1="14" x2="21" y2="3"></line>
-              </svg>
-              <span data-i18n="view_prototype">Åpne prototype</span>
-            </a>
-            <a class="project-action-link" href="javascript:void(0)" data-open-lightbox data-media-type="software">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="18" y1="20" x2="18" y2="10"></line>
-                <line x1="12" y1="20" x2="12" y2="4"></line>
-                <line x1="6" y1="20" x2="6" y2="14"></line>
-              </svg>
-              <span data-i18n="view_diagrams">Se diagrammer</span>
-            </a>
-            <a class="project-action-link" href="assets/Software_Report.pdf" target="_blank" rel="noopener noreferrer">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                <polyline points="14 2 14 8 20 8"></polyline>
-                <line x1="16" y1="13" x2="8" y2="13"></line>
-                <line x1="16" y1="17" x2="8" y2="17"></line>
-              </svg>
-              <span data-i18n="view_report">Les eksamensrapport</span>
-            </a>
-          </div>
-        </article>
-
-        <article class="project-card reveal" data-category="web">
-          <div class="project-media web-bg-fallback" data-open-lightbox data-media-type="iframe"
-            data-media-src="Eksamen/index.html" role="button" tabindex="0"
-            data-i18n-attr="aria-label:project_media_aria">
-            <img class="project-media-asset" src="assets/web_exam_preview.png" alt="Web exam preview" loading="lazy"
-              onerror="this.style.display='none'" />
-            <div class="project-media-overlay">
-              <span class="media-icon" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                  <polyline points="15 3 21 3 21 9"></polyline>
-                  <line x1="10" y1="14" x2="21" y2="3"></line>
-                </svg>
-              </span>
-              <span class="media-btn-text" data-i18n="view_live">Åpne live-versjon</span>
+            <h3>Matsmart</h3>
+            <p data-i18n="matsmart_text_1">
+              Appkonsept for smartere matvalg og mindre matsvinn. Teamet laget WBS, PERT, Gantt-plan, budsjett og break-even-analyse for å styre omfang og tidslinje. Oppgaven fikk karakter A på både skriftlig og muntlig eksamen.
+            </p>
+            <div class="tag-row" aria-label="Matsmart metoder og temaer" data-i18n-attr="aria-label:matsmart_tags_aria">
+              <span>WBS</span>
+              <span>PERT</span>
+              <span>Gantt</span>
+              <span data-i18n="tag_budget">Budsjett</span>
+              <span>Break-even</span>
             </div>
-          </div>
-          <div class="project-topline">
-            <span data-i18n="web_exam_type">Eksamen · webutvikling</span>
-            <span data-i18n="project_exam_work">Eksamensarbeid</span>
-          </div>
-          <h3 data-i18n="web_exam_title">Webutviklingseksamen</h3>
-          <p data-i18n="web_exam_text">
-            En webutviklingseksamen der målet var å lage et statisk nettsted med flere sider, tydelig navigasjon,
-            innholdspresentasjon og egen styling. Prosjektet ga erfaring med HTML, CSS, sideoppsett, bilder og
-            grunnleggende responsiv struktur.
-          </p>
-          <div class="tag-row" aria-label="Web Development teknologier" data-i18n-attr="aria-label:web_exam_tags_aria">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span data-i18n="tag_responsive_layout">Responsivt oppsett</span>
-            <span data-i18n="tag_static_site">Statisk nettsted</span>
-          </div>
-          <div class="project-actions">
-            <a class="project-action-link" href="https://github.com/Fifi987/Eksamen" target="_blank"
-              rel="noopener noreferrer">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="16 18 22 12 16 6"></polyline>
-                <polyline points="8 6 2 12 8 18"></polyline>
-              </svg>
-              <span data-i18n="view_code">Se kildekode</span>
-            </a>
-            <a class="project-action-link" href="Eksamen/index.html" target="_blank" rel="noopener noreferrer">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                <polyline points="15 3 21 3 21 9"></polyline>
-                <line x1="10" y1="14" x2="21" y2="3"></line>
-              </svg>
-              <span data-i18n="view_live">Åpne live-versjon</span>
-            </a>
-          </div>
-        </article>
-
-        <article class="project-card reveal" data-category="data">
-          <div class="project-media bigdata-bg-fallback" data-open-lightbox data-media-type="bigdata" data-media-src=""
-            role="button" tabindex="0" data-i18n-attr="aria-label:project_media_aria">
-            <img class="project-media-asset" src="assets/bigdata_preview.png" alt="Big data project preview"
-              loading="lazy" onerror="this.style.display='none'" />
-            <div class="project-media-overlay">
-              <span class="media-icon" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="18" y1="20" x2="18" y2="10"></line>
-                  <line x1="12" y1="20" x2="12" y2="4"></line>
-                  <line x1="6" y1="20" x2="6" y2="14"></line>
-                </svg>
-              </span>
-              <span class="media-btn-text" data-i18n="view_results">Se resultater</span>
+            <div class="project-actions">
+              <button type="button" class="project-action-link action-btn" data-open-lightbox data-media-type="video"
+                data-media-src="assets/matsmart_demo.mp4" data-i18n="watch_video">Se demo</button>
+              <a class="project-action-link" href="assets/matsmart_eksamen.pdf" target="_blank"
+                rel="noopener noreferrer" data-i18n="view_report">Les rapport</a>
             </div>
-          </div>
-          <div class="project-topline">
-            <span data-i18n="bigdata_type">Data/BI · analyseprosjekt</span>
-            <span data-i18n="project_data_environment">Spark-analyse</span>
-          </div>
-          <h3 data-i18n="bigdata_title">Big Data: vær og trafikkulykker</h3>
-          <p data-i18n="bigdata_text">
-            Et Big Data-prosjekt der målet var å undersøke sammenhenger mellom værforhold og trafikkulykker i USA.
-            Arbeidet tok utgangspunkt i store datasett på flere GB med ulykkes- og værdata, og handlet om å laste,
-            rense, koble og analysere data med Spark i et Docker-basert miljø med Cassandra og Zeppelin.
-          </p>
-          <div class="tag-row" aria-label="Big Data teknologier" data-i18n-attr="aria-label:bigdata_tags_aria">
-            <span>Docker</span>
-            <span>Apache Spark</span>
-            <span>Cassandra</span>
-            <span>Zeppelin</span>
-            <span data-i18n="tag_weather_data">Værdata</span>
-            <span data-i18n="tag_traffic_accidents">Trafikkulykker</span>
-            <span data-i18n="tag_large_datasets">Store datasett</span>
-          </div>
-          <div class="project-actions">
-            <a class="project-action-link" href="https://github.com/fifieusz/Bigdata" target="_blank"
-              rel="noopener noreferrer">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="16 18 22 12 16 6"></polyline>
-                <polyline points="8 6 2 12 8 18"></polyline>
-              </svg>
-              <span data-i18n="view_code">Se kildekode</span>
-            </a>
-            <a class="project-action-link" href="javascript:void(0)" data-open-lightbox data-media-type="bigdata">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="18" y1="20" x2="18" y2="10"></line>
-                <line x1="12" y1="20" x2="12" y2="4"></line>
-                <line x1="6" y1="20" x2="6" y2="14"></line>
-              </svg>
-              <span data-i18n="view_notebook">Åpne notatblokk</span>
-            </a>
-            <a class="project-action-link" href="assets/BigData_Report.pdf" target="_blank" rel="noopener noreferrer">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                <polyline points="14 2 14 8 20 8"></polyline>
-                <line x1="16" y1="13" x2="8" y2="13"></line>
-                <line x1="16" y1="17" x2="8" y2="17"></line>
-              </svg>
-              <span data-i18n="view_report">Les rapport (PDF)</span>
-            </a>
-          </div>
-        </article>
+          </article>
 
-        <article class="project-card reveal" data-category="data">
-          <div class="project-media bi-bg-fallback" data-open-lightbox data-media-type="bi" data-media-src=""
-            role="button" tabindex="0" data-i18n-attr="aria-label:project_media_aria">
-            <img class="project-media-asset" src="assets/bi_preview.svg" alt="Business Intelligence project preview"
-              loading="lazy" />
-            <div class="project-media-overlay">
-              <span class="media-icon" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="18" y1="20" x2="18" y2="10"></line>
-                  <line x1="12" y1="20" x2="12" y2="4"></line>
-                  <line x1="6" y1="20" x2="6" y2="14"></line>
-                </svg>
-              </span>
-              <span class="media-btn-text" data-i18n="view_dashboard">Åpne dashbord</span>
+          <!-- DevOps: MyPower -->
+          <article class="project-card" data-category="software pm">
+            <div class="project-media devops-bg-fallback" data-open-lightbox data-media-type="devops" data-media-src=""
+              role="button" tabindex="0" data-i18n-attr="aria-label:project_media_aria">
+              <img class="project-media-asset" src="assets/devops_preview.png" alt="DevOps MyPower preview"
+                loading="lazy" />
+              <div class="project-media-overlay">
+                <span class="media-btn-text" data-i18n="view_images">Se figurer</span>
+              </div>
             </div>
-          </div>
-          <div class="project-topline">
-            <span data-i18n="bi_type">Data/BI · analyseprosjekt</span>
-            <span data-i18n="project_bi_environment">Power BI &amp; DAX</span>
-          </div>
-          <h3 data-i18n="bi_title">Business Intelligence: Komplett.no</h3>
-          <p data-i18n="bi_text">
-            En omfattende Business Intelligence-løsning utviklet for Komplett.no for å analysere salgsutvikling og
-            kundeadferd mellom 2023 og 2024. Gjennom ETL-prosesser i Power Query og avanserte DAX-beregninger i Power
-            BI, bygde vi et beslutningsstøttesystem som avdekket årsaker til omsetningsfall, spesielt innen bærbare
-            datamaskiner.
-          </p>
-          <div class="tag-row" aria-label="Business Intelligence teknologier" data-i18n-attr="aria-label:bi_tags_aria">
-            <span>Power BI</span>
-            <span>Power Query</span>
-            <span>DAX</span>
-            <span>ETL</span>
-            <span>CRISP-DM</span>
-          </div>
-          <div class="project-actions">
-            <a class="project-action-link" href="javascript:void(0)" data-open-lightbox data-media-type="bi">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="18" y1="20" x2="18" y2="10"></line>
-                <line x1="12" y1="20" x2="12" y2="4"></line>
-                <line x1="6" y1="20" x2="6" y2="14"></line>
-              </svg>
-              <span data-i18n="view_dashboard">Åpne dashbord</span>
-            </a>
-            <a class="project-action-link" href="assets/Business_Intelligence_Report.pdf" target="_blank"
-              rel="noopener noreferrer">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                <polyline points="14 2 14 8 20 8"></polyline>
-                <line x1="16" y1="13" x2="8" y2="13"></line>
-                <line x1="16" y1="17" x2="8" y2="17"></line>
-              </svg>
-              <span data-i18n="view_report">Les rapport (PDF)</span>
-            </a>
-          </div>
-        </article>
-
-        <article class="project-card reveal" data-category="pm data">
-          <div class="project-media it-strategy-bg-fallback" data-open-lightbox data-media-type="it_strategy"
-            data-media-src="" role="button" tabindex="0" data-i18n-attr="aria-label:project_media_aria">
-            <img class="project-media-asset" src="assets/it_strategy_preview.svg" alt="IT Strategy project preview"
-              loading="lazy" />
-            <div class="project-media-overlay">
-              <span class="media-icon" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="18" y1="20" x2="18" y2="10"></line>
-                  <line x1="12" y1="20" x2="12" y2="4"></line>
-                  <line x1="6" y1="20" x2="6" y2="14"></line>
-                </svg>
-              </span>
-              <span class="media-btn-text" data-i18n="view_dashboard">Åpne dashbord</span>
+            <div class="project-meta">
+              <span data-i18n="devops_type">DevOps og sky</span>
+              <span data-i18n="project_devops_environment">ALM &amp; GitHub Actions</span>
             </div>
-          </div>
-          <div class="project-topline">
-            <span data-i18n="it_strategy_type">IT-strategi · analyseprosjekt</span>
-            <span data-i18n="project_it_strategy_environment">Strategisk analyse</span>
-          </div>
-          <h3 data-i18n="it_strategy_title">IT-strategi: Høgskolen i Østfold</h3>
-          <p data-i18n="it_strategy_text">
-            Gjennomførte en strukturert kartlegging og vurdering av den digitale modenheten til Høgskolen i Østfold
-            (HiØ). Prosjektet tok utgangspunkt i Playing to Win-rammeverket og Strategic Alignment Model (SAM) for å
-            vurdere samspillet mellom virksomhetsstrategi og IT-strategi, samt DelCor-modellen for å måle modenhet innen
-            ledelse, data, digitalisering og infrastruktur.
-          </p>
-          <div class="tag-row" aria-label="IT-strategi teknologier" data-i18n-attr="aria-label:it_strategy_tags_aria">
-            <span>Play to Win</span>
-            <span>Strategic Alignment Model</span>
-            <span>DelCor Maturity Model</span>
-            <span>Borregaard Benchmark</span>
-            <span>PESTEL</span>
-            <span>VRIO</span>
-            <span>SWOT</span>
-          </div>
-          <div class="project-actions">
-            <a class="project-action-link" href="javascript:void(0)" data-open-lightbox data-media-type="it_strategy">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="18" y1="20" x2="18" y2="10"></line>
-                <line x1="12" y1="20" x2="12" y2="4"></line>
-                <line x1="6" y1="20" x2="6" y2="14"></line>
-              </svg>
-              <span data-i18n="view_dashboard">Åpne dashbord</span>
-            </a>
-            <a class="project-action-link" href="assets/IT_Strategy_Report.pdf" target="_blank"
-              rel="noopener noreferrer">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                <polyline points="14 2 14 8 20 8"></polyline>
-                <line x1="16" y1="13" x2="8" y2="13"></line>
-                <line x1="16" y1="17" x2="8" y2="17"></line>
-              </svg>
-              <span data-i18n="view_report">Les rapport (PDF)</span>
-            </a>
-          </div>
-        </article>
-
-        <article class="project-card reveal" data-category="data software">
-          <div class="project-media db-systems-bg-fallback" data-open-lightbox data-media-type="db_systems"
-            data-media-src="" role="button" tabindex="0" data-i18n-attr="aria-label:project_media_aria">
-            <img class="project-media-asset" src="assets/db_systems_preview.svg" alt="Database Systems project preview"
-              loading="lazy" />
-            <div class="project-media-overlay">
-              <span class="media-icon" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
-                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
-                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
-                </svg>
-              </span>
-              <span class="media-btn-text" data-i18n="view_dashboard">Åpne databasestruktur</span>
+            <h3 data-i18n="devops_title">DevOps: MyPower</h3>
+            <p data-i18n="devops_text">
+              Low-code-løsning og ALM-oppsett basert på BPMN-prosesskartlegging. Vi satte opp automatisert utrulling fra utvikling til test og produksjon med GitHub Actions, sprintstyring i Azure Boards, Power Apps, Power Automate og en egen Copilot for brukerstøtte.
+            </p>
+            <div class="tag-row" aria-label="DevOps teknologier" data-i18n-attr="aria-label:devops_tags_aria">
+              <span>GitHub Actions</span>
+              <span>Azure Boards</span>
+              <span>Power Apps</span>
+              <span>CI/CD</span>
+              <span>BPMN</span>
             </div>
-          </div>
-          <div class="project-topline">
-            <span data-i18n="db_systems_type">Database / Programvare · eksamensprosjekt</span>
-            <span data-i18n="project_db_systems_environment">MySQL &amp; SQL-spørringer</span>
-          </div>
-          <h3 data-i18n="db_systems_title">Databasesystemer: Trenings- &amp; Øktstyring</h3>
-          <p data-i18n="db_systems_text">
-            Designet og implementerte en relasjonsdatabase i MySQL for administrasjon av treningsplaner, økter og
-            øvelser for trenere og utøvere. Prosjektet dekket hele utviklingsløpet fra kravspesifikasjon og utarbeidelse
-            av universalrelasjon til stegvis normalisering (1NF til 3NF/BCNF), ER-modellering i Workbench,
-            DDL-tabellopprettelse, innsetting av testdata og analytiske SQL-views for utøverprogresjon.
-          </p>
-          <div class="tag-row" aria-label="Databasesystemer teknologier"
-            data-i18n-attr="aria-label:db_systems_tags_aria">
-            <span>MySQL</span>
-            <span>Relasjonsdatabaser</span>
-            <span>ER-modellering</span>
-            <span>Normalisering (1NF-3NF)</span>
-            <span>SQL Views</span>
-            <span>Database Design</span>
-          </div>
-          <div class="project-actions">
-            <a class="project-action-link" href="javascript:void(0)" data-open-lightbox data-media-type="db_systems">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
-                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
-                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
-              </svg>
-              <span data-i18n="view_dashboard">Åpne databasestruktur</span>
-            </a>
-            <a class="project-action-link" href="assets/Database_Systems_Report.pdf" target="_blank"
-              rel="noopener noreferrer">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                <polyline points="14 2 14 8 20 8"></polyline>
-                <line x1="16" y1="13" x2="8" y2="13"></line>
-                <line x1="16" y1="17" x2="8" y2="17"></line>
-              </svg>
-              <span data-i18n="view_report">Les rapport (PDF)</span>
-            </a>
-          </div>
-        </article>
-
-        <article class="project-card reveal" data-category="software pm">
-          <div class="project-media devops-bg-fallback" data-open-lightbox data-media-type="devops" data-media-src=""
-            role="button" tabindex="0" data-i18n-attr="aria-label:project_media_aria">
-            <img class="project-media-asset" src="assets/devops_preview.png" alt="DevOps project preview"
-              loading="lazy" />
-            <div class="project-media-overlay">
-              <span class="media-icon" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="6" y1="3" x2="6" y2="15"></line>
-                  <circle cx="18" cy="6" r="3"></circle>
-                  <circle cx="6" cy="18" r="3"></circle>
-                  <path d="M18 9a9 9 0 0 1-9 9"></path>
-                </svg>
-              </span>
-              <span class="media-btn-text" data-i18n="view_images">Åpne pipeline-plan</span>
+            <div class="project-actions">
+              <button type="button" class="project-action-link action-btn" data-open-lightbox data-media-type="devops"
+                data-i18n="view_images">Se figurer</button>
+              <a class="project-action-link" href="assets/DevOps_Report.pdf" target="_blank" rel="noopener noreferrer"
+                data-i18n="view_report">Les rapport</a>
+              <a class="project-action-link" href="assets/DevOps_Video.mp4" target="_blank" rel="noopener noreferrer"
+                data-i18n="watch_video">Se demo</a>
             </div>
-          </div>
-          <div class="project-topline">
-            <span data-i18n="devops_type">DevOps / Sky · eksamensprosjekt</span>
-            <span data-i18n="project_devops_environment">ALM Pipelines &amp; GitHub Actions</span>
-          </div>
-          <h3 data-i18n="devops_title">DevOps: MyPower Cloud Platform</h3>
-          <p data-i18n="devops_text">
-            Implementerte et komplett DevOps-rammeverk og Low-Code-skyløsning (MyPower) basert på en forretningsprosess
-            (BPMN). Prosjektet etablerte en fullverdig ALM-pipeline (Application Lifecycle Management) fra
-            utviklingsmiljø (Dev) til test og produksjon ved hjelp av GitHub Actions, automatisering med Power Automate
-            og smidig prosjektstyring med Azure Boards. Inkluderer en integrert AI-Copilot og grundig systemovervåking.
-          </p>
-          <div class="tag-row" aria-label="DevOps teknologier" data-i18n-attr="aria-label:devops_tags_aria">
-            <span>GitHub Actions</span>
-            <span>Azure DevOps</span>
-            <span>Power Apps</span>
-            <span>CI/CD</span>
-            <span>ALM</span>
-            <span>Prosesskartlegging</span>
-            <span>AI Copilot</span>
-          </div>
-          <div class="project-actions">
-            <a class="project-action-link" href="javascript:void(0)" data-open-lightbox data-media-type="devops">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="6" y1="3" x2="6" y2="15"></line>
-                <circle cx="18" cy="6" r="3"></circle>
-                <circle cx="6" cy="18" r="3"></circle>
-                <path d="M18 9a9 9 0 0 1-9 9"></path>
-              </svg>
-              <span data-i18n="view_images">Åpne pipeline-plan</span>
-            </a>
-            <a class="project-action-link" href="assets/DevOps_Report.pdf" target="_blank" rel="noopener noreferrer">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                <polyline points="14 2 14 8 20 8"></polyline>
-                <line x1="16" y1="13" x2="8" y2="13"></line>
-                <line x1="16" y1="17" x2="8" y2="17"></line>
-              </svg>
-              <span data-i18n="view_report">Les eksamensrapport</span>
-            </a>
-            <a class="project-action-link" href="assets/DevOps_Video.mp4" target="_blank" rel="noopener noreferrer">
-              <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polygon points="5 3 19 12 5 21 5 3"></polygon>
-              </svg>
-              <span data-i18n="watch_video">Se video</span>
-            </a>
-          </div>
-        </article>
-      </div>
-    </section>
+          </article>
 
-    <section class="section" id="skills" aria-labelledby="skills-title">
-      <div class="section-header reveal">
-        <p class="eyebrow" data-i18n="skills_eyebrow">Fagkompetanse &amp; Ferdigheter</p>
-        <h2 id="skills-title" data-i18n="skills_title">Fag ved Høgskolen i Østfold &amp; Lærte Ferdigheter</h2>
-        <p class="skills-intro" data-i18n="skills_intro">
-          Oversikt over alle gjennomførte emner i bachelorgraden ved HiØ, fordelt på obligatoriske emner, fordypning,
-          valgemner og bacheloroppgaven, med konkrete teknologier og ferdigheter opparbeidet i hvert fag.
-        </p>
-      </div>
-
-      <!-- Controls: Category filter tabs + Quick Skill Search -->
-      <div class="course-controls reveal">
-        <div class="course-tabs" role="tablist" aria-label="Filtrer fagkategorier"
-          data-i18n-attr="aria-label:course_tabs_aria">
-          <button class="course-tab is-active" type="button" data-course-filter="all" aria-pressed="true">
-            <span data-i18n="course_filter_all">Alle emner</span> <span class="course-count">17</span>
-          </button>
-          <button class="course-tab" type="button" data-course-filter="compulsory" aria-pressed="false">
-            <span data-i18n="course_filter_compulsory">Obligatoriske</span> <span class="course-count">7</span>
-          </button>
-          <button class="course-tab" type="button" data-course-filter="specialization" aria-pressed="false">
-            <span data-i18n="course_filter_specialization">Fordypning: SE &amp; BI</span> <span
-              class="course-count">6</span>
-          </button>
-          <button class="course-tab" type="button" data-course-filter="elective" aria-pressed="false">
-            <span data-i18n="course_filter_elective">Valgemner</span> <span class="course-count">3</span>
-          </button>
-          <button class="course-tab" type="button" data-course-filter="thesis" aria-pressed="false">
-            <span data-i18n="course_filter_thesis">Bacheloroppgave</span> <span class="course-count">1</span>
-          </button>
-        </div>
-
-        <div class="course-search-box">
-          <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="11" cy="11" r="8"></circle>
-            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-          </svg>
-          <input type="search" id="course-skill-search" class="course-search-input"
-            placeholder="Søk etter ferdighet, teknologi eller fag..."
-            data-i18n-attr="placeholder:course_search_placeholder,aria-label:course_search_aria"
-            aria-label="Søk etter ferdigheter eller fag">
-          <button type="button" id="course-search-clear" class="course-search-clear" aria-label="Tøm søk"
-            hidden>&times;</button>
-        </div>
-
-        <div class="course-view-toggle" role="group" aria-label="Visningsmodus for emner" data-i18n-attr="aria-label:course_view_aria">
-          <button type="button" class="course-view-btn is-active" data-view="grid" title="Kortvisning" aria-pressed="true">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="3" y="3" width="7" height="7"></rect>
-              <rect x="14" y="3" width="7" height="7"></rect>
-              <rect x="14" y="14" width="7" height="7"></rect>
-              <rect x="3" y="14" width="7" height="7"></rect>
-            </svg>
-            <span data-i18n="view_cards">Kort</span>
-          </button>
-          <button type="button" class="course-view-btn" data-view="list" title="Kompakt listevisning" aria-pressed="false">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="8" y1="6" x2="21" y2="6"></line>
-              <line x1="8" y1="12" x2="21" y2="12"></line>
-              <line x1="8" y1="18" x2="21" y2="18"></line>
-              <line x1="3" y1="6" x2="3.01" y2="6"></line>
-              <line x1="3" y1="12" x2="3.01" y2="12"></line>
-              <line x1="3" y1="18" x2="3.01" y2="18"></line>
-            </svg>
-            <span data-i18n="view_list">Kompakt liste</span>
-          </button>
-        </div>
-      </div>
-
-      <div id="course-empty-state" class="course-empty-state" hidden aria-live="polite">
-        <p data-i18n="course_empty_text">Ingen emner matchet søket ditt.</p>
-      </div>
-
-      <div class="course-skills-grid" data-course-grid>
-        <!-- 1. Obligatoriske emner -->
-        <article class="course-card reveal" data-course-category="compulsory" data-course-code="ITF10511">
-          <div class="course-card-header">
-            <div class="course-card-top">
-              <span class="course-code">ITF10511</span>
-              <span class="course-category-tag tag-compulsory" data-i18n="category_tag_compulsory">Obligatorisk
-                emne</span>
-              <span class="course-meta" data-i18n="meta_itf10511">2023 Høst &bull; 10 stp</span>
+          <!-- Database Systems -->
+          <article class="project-card" data-category="data software">
+            <div class="project-media db-systems-bg-fallback" data-open-lightbox data-media-type="db_systems"
+              data-media-src="" role="button" tabindex="0" data-i18n-attr="aria-label:project_media_aria">
+              <img class="project-media-asset" src="assets/db_systems_preview.svg" alt="Database Systems project preview"
+                loading="lazy" />
+              <div class="project-media-overlay">
+                <span class="media-btn-text" data-i18n="view_diagrams">Se diagrammer</span>
+              </div>
             </div>
-            <h3 class="course-title" data-i18n="course_itf10511_title">Webutvikling</h3>
-          </div>
-          <div class="course-card-body">
-            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
-            <div class="chip-list">
-              <span>HTML5</span>
-              <span>CSS3 / Flexbox / Grid</span>
-              <span>JavaScript (ES6+)</span>
-              <span data-i18n="skill_responsive">Responsivt design</span>
-              <span>DOM-manipulasjon</span>
-              <span data-i18n="skill_wcag">Webstandarder (WCAG)</span>
+            <div class="project-meta">
+              <span data-i18n="db_systems_type">Databasesystemer</span>
+              <span data-i18n="project_db_systems_environment">MySQL &amp; SQL</span>
             </div>
-          </div>
-        </article>
-
-        <article class="course-card reveal" data-course-category="compulsory" data-course-code="ITF14022">
-          <div class="course-card-header">
-            <div class="course-card-top">
-              <span class="course-code">ITF14022</span>
-              <span class="course-category-tag tag-compulsory" data-i18n="category_tag_compulsory">Obligatorisk
-                emne</span>
-              <span class="course-meta" data-i18n="meta_itf14022">2023 Høst &bull; 10 stp</span>
-            </div>
-            <h3 class="course-title" data-i18n="course_itf14022_title">Innføring i design av digitale produkter</h3>
-          </div>
-          <div class="course-card-body">
-            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
-            <div class="chip-list">
-              <span>UI/UX-design</span>
-              <span>Figma</span>
-              <span data-i18n="skill_wireframing">Wireframing &amp; Prototyping</span>
-              <span data-i18n="skill_user_centered">Brukersentrert design</span>
-              <span data-i18n="skill_usability_testing">Brukertesting</span>
-              <span>Design Thinking</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="course-card reveal" data-course-category="compulsory" data-course-code="ITF10319">
-          <div class="course-card-header">
-            <div class="course-card-top">
-              <span class="course-code">ITF10319</span>
-              <span class="course-category-tag tag-compulsory" data-i18n="category_tag_compulsory">Obligatorisk
-                emne</span>
-              <span class="course-meta" data-i18n="meta_itf10319">2024 Vår &bull; 10 stp</span>
-            </div>
-            <h3 class="course-title" data-i18n="course_itf10319_title">Databasesystemer</h3>
-          </div>
-          <div class="course-card-body">
-            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
-            <div class="chip-list">
-              <span>SQL</span>
-              <span data-i18n="skill_relational_db">Relasjonsdatabaser</span>
+            <h3 data-i18n="db_systems_title">Relasjonsdatabase for treningsstyring</h3>
+            <p data-i18n="db_systems_text">
+              MySQL-database laget for trenere og utøvere til å følge opp planer, økter og øvelser. Oppgaven dekket alt fra krav og normalisering (1NF til 3NF/BCNF) til ER-modell i Workbench, DDL-skript og SQL-views for progresjon.
+            </p>
+            <div class="tag-row" aria-label="Databasesystemer teknologier"
+              data-i18n-attr="aria-label:db_systems_tags_aria">
+              <span>MySQL</span>
               <span data-i18n="skill_er_modeling">ER-modellering</span>
               <span data-i18n="skill_normalization">Normalisering (1NF–3NF)</span>
-              <span data-i18n="skill_data_integrity">Dataintegritet</span>
-              <span data-i18n="skill_query_opt">Spørringsoptimalisering</span>
+              <span>SQL Views</span>
+              <span>DDL</span>
             </div>
-          </div>
-        </article>
-
-        <article class="course-card reveal" data-course-category="compulsory" data-course-code="ITF15019">
-          <div class="course-card-header">
-            <div class="course-card-top">
-              <span class="course-code">ITF15019</span>
-              <span class="course-category-tag tag-compulsory" data-i18n="category_tag_compulsory">Obligatorisk
-                emne</span>
-              <span class="course-meta" data-i18n="meta_itf15019">2024 Vår &bull; 10 stp</span>
-            </div>
-            <h3 class="course-title" data-i18n="course_itf15019_title">Innføring i datasikkerhet</h3>
-          </div>
-          <div class="course-card-body">
-            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
-            <div class="chip-list">
-              <span data-i18n="skill_security">Informasjonssikkerhet</span>
-              <span data-i18n="skill_threat_modeling">Trusselmodellering</span>
-              <span data-i18n="skill_crypto_auth">Kryptografi &amp; Autentisering</span>
-              <span data-i18n="skill_network_security">Nettverkssikkerhet</span>
-              <span data-i18n="skill_risk_analysis">Risikoanalyse</span>
-              <span>GDPR</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="course-card reveal" data-course-category="compulsory" data-course-code="ITM31019">
-          <div class="course-card-header">
-            <div class="course-card-top">
-              <span class="course-code">ITM31019</span>
-              <span class="course-category-tag tag-compulsory" data-i18n="category_tag_compulsory">Obligatorisk
-                emne</span>
-              <span class="course-meta" data-i18n="meta_itm31019">2024 Høst &bull; 10 stp</span>
-            </div>
-            <h3 class="course-title" data-i18n="course_itm31019_title">Digital markedsføring</h3>
-          </div>
-          <div class="course-card-body">
-            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
-            <div class="chip-list">
-              <span data-i18n="skill_seo">Søkemotoroptimalisering (SEO)</span>
-              <span>Google Analytics</span>
-              <span data-i18n="skill_digital_strategy">Digital strategi</span>
-              <span data-i18n="skill_conversion_opt">Konverteringsoptimalisering</span>
-              <span data-i18n="skill_content_marketing">Innholdsmarkedsføring</span>
-              <span data-i18n="skill_kpi">KPI- og webanalyse</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="course-card reveal" data-course-category="compulsory" data-course-code="ITL22519">
-          <div class="course-card-header">
-            <div class="course-card-top">
-              <span class="course-code">ITL22519</span>
-              <span class="course-category-tag tag-compulsory" data-i18n="category_tag_compulsory">Obligatorisk
-                emne</span>
-              <span class="course-meta" data-i18n="meta_itl22519">2025 Vår &bull; 10 stp</span>
-            </div>
-            <h3 class="course-title" data-i18n="course_itl22519_title">Forretningssystemer</h3>
-          </div>
-          <div class="course-card-body">
-            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
-            <div class="chip-list">
-              <span data-i18n="skill_erp">ERP-systemer</span>
-              <span data-i18n="skill_biz_processes">Forretningsprosesser</span>
-              <span data-i18n="skill_value_chain">Verdikjedeanalyse</span>
-              <span data-i18n="skill_sys_integration">Systemintegrasjon</span>
-              <span data-i18n="skill_bpmn">BPMN-prosessmodellering</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="course-card reveal" data-course-category="compulsory" data-course-code="ITF31314">
-          <div class="course-card-header">
-            <div class="course-card-top">
-              <span class="course-code">ITF31314</span>
-              <span class="course-category-tag tag-compulsory" data-i18n="category_tag_compulsory">Obligatorisk
-                emne</span>
-              <span class="course-meta" data-i18n="meta_itf31314">2025 Høst &bull; 10 stp</span>
-            </div>
-            <h3 class="course-title" data-i18n="course_itf31314_title">Prosjektledelse</h3>
-          </div>
-          <div class="course-card-body">
-            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
-            <div class="chip-list">
-              <span>Scrum &amp; Agile</span>
-              <span data-i18n="skill_project_planning">Prosjektplanlegging</span>
-              <span>WBS (Work Breakdown Structure)</span>
-              <span>PERT &amp; Gantt</span>
-              <span data-i18n="skill_risk_mgmt">Risikostyring</span>
-              <span data-i18n="skill_budget_mgmt">Budsjett &amp; Ressurser</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- 2. Fordypning i Software Engineering og Business Intelligence -->
-        <article class="course-card reveal" data-course-category="specialization" data-course-code="ITF10219">
-          <div class="course-card-header">
-            <div class="course-card-top">
-              <span class="course-code">ITF10219</span>
-              <span class="course-category-tag tag-specialization"
-                data-i18n="category_tag_specialization">Fordypning</span>
-              <span class="course-meta" data-i18n="meta_itf10219">2023 Høst &bull; 10 stp</span>
-            </div>
-            <h3 class="course-title" data-i18n="course_itf10219_title">Programmering 1</h3>
-          </div>
-          <div class="course-card-body">
-            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
-            <div class="chip-list">
-              <span>Python</span>
-              <span data-i18n="skill_algo_ds">Algoritmer &amp; Datastrukturer</span>
-              <span data-i18n="skill_struct_prog">Strukturert programmering</span>
-              <span data-i18n="skill_problem_solving">Problemløsning</span>
-              <span data-i18n="skill_debugging">Feilsøking &amp; Debugging</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="course-card reveal" data-course-category="specialization" data-course-code="ITF10619">
-          <div class="course-card-header">
-            <div class="course-card-top">
-              <span class="course-code">ITF10619</span>
-              <span class="course-category-tag tag-specialization"
-                data-i18n="category_tag_specialization">Fordypning</span>
-              <span class="course-meta" data-i18n="meta_itf10619">2024 Vår &bull; 10 stp</span>
-            </div>
-            <h3 class="course-title" data-i18n="course_itf10619_title">Programmering 2</h3>
-          </div>
-          <div class="course-card-body">
-            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
-            <div class="chip-list">
-              <span data-i18n="skill_oop">Objektorientert programmering (OOP)</span>
-              <span>Java</span>
-              <span data-i18n="skill_classes_poly">Klasser, Arv &amp; Polymorfisme</span>
-              <span data-i18n="skill_modular_code">Modulær arkitektur</span>
-              <span data-i18n="skill_file_io">Filhåndtering &amp; Unntak</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="course-card reveal" data-course-category="specialization" data-course-code="ITF20319">
-          <div class="course-card-header">
-            <div class="course-card-top">
-              <span class="course-code">ITF20319</span>
-              <span class="course-category-tag tag-specialization"
-                data-i18n="category_tag_specialization">Fordypning</span>
-              <span class="course-meta" data-i18n="meta_itf20319">2024 Høst &bull; 10 stp</span>
-            </div>
-            <h3 class="course-title" data-i18n="course_itf20319_title">Software Engineering og testing</h3>
-          </div>
-          <div class="course-card-body">
-            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
-            <div class="chip-list">
-              <span>Software Architecture</span>
-              <span data-i18n="skill_unit_testing">Enhetstesting &amp; TDD</span>
-              <span>Git &amp; GitHub</span>
-              <span>CI/CD Pipelines</span>
-              <span data-i18n="skill_refactoring">Kodekvalitet &amp; Refactoring</span>
-              <span>Agile / Scrum</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="course-card reveal" data-course-category="specialization" data-course-code="ITL31019">
-          <div class="course-card-header">
-            <div class="course-card-top">
-              <span class="course-code">ITL31019</span>
-              <span class="course-category-tag tag-specialization"
-                data-i18n="category_tag_specialization">Fordypning</span>
-              <span class="course-meta" data-i18n="meta_itl31019">2025 Vår &bull; 10 stp</span>
-            </div>
-            <h3 class="course-title" data-i18n="course_itl31019_title">Business intelligence</h3>
-          </div>
-          <div class="course-card-body">
-            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
-            <div class="chip-list">
-              <span>Power BI</span>
-              <span data-i18n="skill_data_warehouse">Datavarehus (Data Warehousing)</span>
-              <span>ETL &amp; Power Query</span>
-              <span data-i18n="skill_star_schema">Dimensjonell modellering (Star Schema)</span>
-              <span data-i18n="skill_dax">DAX-kalkuleringer</span>
-              <span data-i18n="skill_interactive_dashboards">Interaktive Dashboards</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="course-card reveal" data-course-category="specialization" data-course-code="ITL25019">
-          <div class="course-card-header">
-            <div class="course-card-top">
-              <span class="course-code">ITL25019</span>
-              <span class="course-category-tag tag-specialization"
-                data-i18n="category_tag_specialization">Fordypning</span>
-              <span class="course-meta" data-i18n="meta_itl25019">2025 Høst &bull; 10 stp</span>
-            </div>
-            <h3 class="course-title" data-i18n="course_itl25019_title">Big Data: lagring og bearbeiding</h3>
-          </div>
-          <div class="course-card-body">
-            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
-            <div class="chip-list">
-              <span data-i18n="skill_bigdata_analysis">Big Data-analyse</span>
-              <span>Python (Pandas, Polars, DuckDB)</span>
-              <span data-i18n="skill_large_datasets_proc">Store datasett-prosessering</span>
-              <span data-i18n="skill_data_cleaning">Datarensing &amp; Transformasjon</span>
-              <span data-i18n="skill_dist_data">Distribuerte datastrukturer</span>
-              <span data-i18n="skill_stats_analysis">Statistisk analyse</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="course-card reveal" data-course-category="specialization" data-course-code="ITL28019">
-          <div class="course-card-header">
-            <div class="course-card-top">
-              <span class="course-code">ITL28019</span>
-              <span class="course-category-tag tag-specialization"
-                data-i18n="category_tag_specialization">Fordypning</span>
-              <span class="course-meta" data-i18n="meta_itl28019">2026 Vår &bull; 10 stp</span>
-            </div>
-            <h3 class="course-title" data-i18n="course_itl28019_title">IT-strategi</h3>
-          </div>
-          <div class="course-card-body">
-            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
-            <div class="chip-list">
-              <span data-i18n="skill_strat_it_mgmt">Strategisk IT-ledelse</span>
-              <span data-i18n="skill_digital_trans">Digital transformasjon</span>
-              <span>Enterprise Architecture</span>
-              <span data-i18n="skill_it_governance">IT-Governance &amp; Rammeverk</span>
-              <span data-i18n="skill_benefits_realization">Gevinstrealisering</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- 3. Valgfrie emner -->
-        <article class="course-card reveal" data-course-category="elective" data-course-code="ITF31824">
-          <div class="course-card-header">
-            <div class="course-card-top">
-              <span class="course-code">ITF31824</span>
-              <span class="course-category-tag tag-elective" data-i18n="category_tag_elective">Valgemne</span>
-              <span class="course-meta" data-i18n="meta_itf31824">2024 Høst &bull; 10 stp</span>
-            </div>
-            <h3 class="course-title" data-i18n="course_itf31824_title">Innføring Generative AI</h3>
-          </div>
-          <div class="course-card-body">
-            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
-            <div class="chip-list">
-              <span>Generativ AI &amp; LLM</span>
-              <span>Prompt Engineering</span>
-              <span data-i18n="skill_api_integrations">API-integrasjoner (OpenAI / Claude / Gemini)</span>
-              <span>RAG-konsepter</span>
-              <span data-i18n="skill_ai_workflow">AI i utviklingsarbeidsflyt</span>
-              <span data-i18n="skill_ai_ethics">AI-etikk</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="course-card reveal" data-course-category="elective" data-course-code="ITF20219">
-          <div class="course-card-header">
-            <div class="course-card-top">
-              <span class="course-code">ITF20219</span>
-              <span class="course-category-tag tag-elective" data-i18n="category_tag_elective">Valgemne</span>
-              <span class="course-meta" data-i18n="meta_itf20219">2025 Vår &bull; 10 stp</span>
-            </div>
-            <h3 class="course-title" data-i18n="course_itf20219_title">Datanettverk</h3>
-          </div>
-          <div class="course-card-body">
-            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
-            <div class="chip-list">
-              <span>TCP/IP &amp; OSI-modellen</span>
-              <span data-i18n="skill_net_protocols">Nettverksprotokoller (HTTP, DNS, DHCP)</span>
-              <span data-i18n="skill_routing_subnet">Subnetting &amp; Ruting</span>
-              <span data-i18n="skill_switch_config">Switche-konfigurasjon</span>
-              <span data-i18n="skill_net_troubleshoot">Nettverksfeilsøking &amp; Wireshark</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="course-card reveal" data-course-category="elective" data-course-code="ITL24524">
-          <div class="course-card-header">
-            <div class="course-card-top">
-              <span class="course-code">ITL24524</span>
-              <span class="course-category-tag tag-elective" data-i18n="category_tag_elective">Valgemne</span>
-              <span class="course-meta" data-i18n="meta_itl24524">2025 Høst &bull; 10 stp</span>
-            </div>
-            <h3 class="course-title" data-i18n="course_itl24524_title">DevOps and Low-code Development</h3>
-          </div>
-          <div class="course-card-body">
-            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
-            <div class="chip-list">
-              <span data-i18n="skill_docker_container">Docker &amp; Containerisering</span>
-              <span>GitHub Actions &amp; CI/CD</span>
-              <span>Microsoft Power Platform</span>
-              <span data-i18n="skill_lowcode_dev">Low-code apputvikling</span>
-              <span>Azure Boards</span>
-              <span data-i18n="skill_automation">Automatisering</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- 4. Bacheloroppgave -->
-        <article class="course-card reveal" data-course-category="thesis" data-course-code="ITF32012">
-          <div class="course-card-header">
-            <div class="course-card-top">
-              <span class="course-code">ITF32012</span>
-              <span class="course-category-tag tag-thesis" data-i18n="category_tag_thesis">Bacheloroppgave</span>
-              <span class="course-meta" data-i18n="meta_itf32012">2026 Vår &bull; 20 stp</span>
-            </div>
-            <h3 class="course-title" data-i18n="course_itf32012_title">Bacheloroppgave – CoachAI</h3>
-          </div>
-          <div class="course-card-body">
-            <span class="course-skills-label" data-i18n="skills_learned_label">Lærte ferdigheter:</span>
-            <div class="chip-list">
-              <span data-i18n="skill_fullstack_ai">Fullstack AI-utvikling</span>
-              <span>TypeScript &amp; Python backend</span>
-              <span>Docker deployment</span>
-              <span data-i18n="skill_agile_product">Smidig produktutvikling (Agile)</span>
-              <span data-i18n="skill_user_reqs">Brukertesting &amp; Kravspesifikasjon</span>
-              <span data-i18n="skill_client_mgmt">Kundesamarbeid</span>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <!-- Practical & Self-Taught Skills Highlight Card -->
-      <div class="practical-skills-card reveal" style="margin-top: 1.5rem;">
-        <div class="practical-skills-header">
-          <div class="practical-skills-badge">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-            </svg>
-            <span data-i18n="skills_media_kicker">Praktiske &amp; selvlærte ferdigheter</span>
-          </div>
-          <h3 class="practical-skills-title" data-i18n="skills_media_title">Videoredigering, visuelle effekter &amp; medieproduksjon</h3>
-        </div>
-        <p class="practical-skills-text" data-i18n="skills_media_text">
-          Utover det rent IT-faglige har jeg på egen hånd opparbeidet meg solid erfaring med videoredigering, visuelle effekter og bildebehandling gjennom profesjonelle verktøy som DaVinci Resolve, Adobe Premiere Pro, After Effects og Photoshop. Innen IT-prosjekter bruker jeg denne kompetansen aktivt til å utarbeide engasjerende videodemonstrasjoner av systemer, brukervennlig dokumentasjon og visuelt strukturerte grensesnitt.
-        </p>
-        <div class="chip-list" style="margin-top: 1rem;">
-          <span>DaVinci Resolve</span>
-          <span>Adobe Premiere Pro</span>
-          <span>After Effects</span>
-          <span>Photoshop</span>
-          <span data-i18n="tag_content_creation">Innholdsproduksjon</span>
-          <span data-i18n="tag_visual_presentation">Visuell formidling</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-muted" id="interests" aria-labelledby="interests-title">
-      <div class="section-grid">
-        <div class="section-heading reveal">
-          <p class="eyebrow" data-i18n="interests_eyebrow">Om meg</p>
-          <h2 id="interests-title" data-i18n="interests_title">Hvem er jeg på privaten?</h2>
-        </div>
-        <div class="reveal">
-          <article class="personal-card">
-            <p data-i18n="interests_text">
-              Utenfor studier og teknologi er jeg opptatt av en aktiv livsstil, kontinuerlig nysgjerrighet og en god balanse i hverdagen. På fritiden er jeg glad i turer og camping i naturen, alpint og ski på vinterstid, skating, samt styrketrening – det gir meg mental klarhet, fokus og overskudd. Jeg har også en stor lidenskap for ny maskinvare, digital skaperglede og praktisk bruk av AI i hverdagen. Når jeg kobler av, verdsetter jeg å være sosial med venner og teamet, dele opplevelser, spille dataspill og utforske nye ideer.
-            </p>
-            <div class="chip-list" style="margin-top: 1.25rem;">
-              <span data-i18n="tag_outdoors">Friluft &amp; Camping</span>
-              <span data-i18n="tag_skiing">Alpint &amp; Ski</span>
-              <span data-i18n="tag_skating">Skating</span>
-              <span data-i18n="tag_fitness">Styrketrening</span>
-              <span data-i18n="tag_hardware_ai">Maskinvare &amp; AI</span>
-              <span data-i18n="tag_social_team">Sosialt &amp; Team</span>
+            <div class="project-actions">
+              <button type="button" class="project-action-link action-btn" data-open-lightbox
+                data-media-type="db_systems" data-i18n="view_diagrams">Se diagrammer</button>
+              <a class="project-action-link" href="assets/Database_Systems_Report.pdf" target="_blank"
+                rel="noopener noreferrer" data-i18n="view_report">Les rapport</a>
             </div>
           </article>
-        </div>
-      </div>
-    </section>
 
-    <section class="section section-muted" id="experience" aria-labelledby="experience-title">
-      <div class="section-grid">
-        <div class="section-heading reveal">
-          <p class="eyebrow" data-i18n="experience_eyebrow">Erfaring</p>
-          <h2 id="experience-title" data-i18n="experience_title">Pålitelig arbeidserfaring ved siden av studier</h2>
-        </div>
-        <div class="timeline reveal">
-          <article class="timeline-item">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-content">
-              <p class="period" data-i18n="experience_period">2022-nå</p>
-              <h3>Hasle barnehage, Sarpsborg</h3>
-              <p><strong data-i18n="experience_cleaner">Renholder</strong> · <span
-                  data-i18n="experience_cleaner_period">2022-nå</span></p>
-              <p><strong data-i18n="experience_substitute">Tilkallingsvikar</strong> · <span
-                  data-i18n="experience_substitute_period">2023-nå</span></p>
-              <p data-i18n="experience_text">
-                Ansvarlig og pålitelig deltidsarbeid ved siden av studiene, med vekt på struktur, punktlighet og
-                selvstendig gjennomføring av oppgaver. Rollen har krevd tillit, praktisk problemløsning, samarbeid med
-                kolleger og evne til å tilpasse seg daglige behov i en travel arbeidsplass.
+          <!-- Compact Additional Project Row: IT Strategy (keeps grid balanced with zero orphan cards) -->
+          <article class="project-compact-row" data-category="pm data">
+            <div class="project-compact-main">
+              <span class="project-compact-tag" data-i18n="it_strategy_type">IT-strategi</span>
+              <h3 data-i18n="it_strategy_title">IT-strategi: Høgskolen i Østfold</h3>
+              <p data-i18n="it_strategy_text">
+                Vurdering av digital modenhet ved Høgskolen i Østfold med Playing to Win, SAM og DelCor, sammenlignet mot Borregaard som referansecase.
               </p>
             </div>
+            <div class="project-compact-actions">
+              <button type="button" class="project-action-link action-btn" data-open-lightbox
+                data-media-type="it_strategy" data-i18n="view_images">Se figurer</button>
+              <a class="project-action-link" href="assets/IT_Strategy_Report.pdf" target="_blank"
+                rel="noopener noreferrer" data-i18n="view_report">Les rapport</a>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section" id="languages" aria-labelledby="languages-title">
-      <div class="section-header reveal">
-        <p class="eyebrow" data-i18n="languages_eyebrow">Språk</p>
-        <h2 id="languages-title" data-i18n="languages_title">Kommunikasjon</h2>
-      </div>
-      <div class="language-grid reveal">
-        <div><span data-i18n="language_polish">Polsk</span><strong data-i18n="level_native">Morsmål</strong></div>
-        <div><span data-i18n="language_norwegian">Norsk bokmål</span><strong data-i18n="level_very_good">Veldig
-            godt</strong></div>
-        <div><span data-i18n="language_english">Engelsk</span><strong data-i18n="level_very_good">Veldig
-            godt</strong></div>
-        <div><span data-i18n="language_german">Tysk</span><strong data-i18n="level_basic">Grunnleggende</strong></div>
+    <!-- 03 / EDUCATION & CERTIFICATIONS -->
+    <section class="section section-alt" id="background" aria-labelledby="background-title">
+      <div class="section-inner">
+        <p class="section-eyebrow" data-i18n="background_eyebrow">03 / UTDANNING &amp; SERTIFISERINGER</p>
+        <h2 id="background-title" data-i18n="background_title">Utdanning og sertifiseringer</h2>
+
+        <div class="two-col-grid background-grid">
+          <!-- Left Column: Education & Top Grades -->
+          <div class="col-block">
+            <h3 class="col-heading" data-i18n="education_title">Utdanning</h3>
+
+            <div class="resume-list">
+              <article class="resume-item">
+                <div class="resume-top">
+                  <h4 data-i18n="education_degree">Bachelor i informasjonssystemer (180 stp)</h4>
+                  <span class="mono-date">2023–2026</span>
+                </div>
+                <p class="resume-sub" data-i18n="education_school">Høgskolen i Østfold, Halden</p>
+                <p class="resume-desc" data-i18n="education_specialization">
+                  Fordypning i Software Engineering og Business Intelligence.
+                </p>
+              </article>
+
+              <article class="resume-item">
+                <div class="resume-top">
+                  <h4 data-i18n="education_highschool_title">St. Olav videregående skole, Sarpsborg</h4>
+                  <span class="mono-date">2020–2023</span>
+                </div>
+                <p class="resume-desc" data-i18n="education_highschool_text">
+                  Studiespesialisering. Medlem av elevrådet alle tre årene.
+                </p>
+              </article>
+            </div>
+
+            <div class="grades-block">
+              <h4 class="sub-label" data-i18n="academic_title">Utvalgte toppkarakterer</h4>
+              <div class="grades-table">
+                <div class="grade-row"><span>Web Technology</span><strong>A</strong></div>
+                <div class="grade-row"><span>Project Management</span><strong>A</strong></div>
+                <div class="grade-row"><span>Generative AI</span><strong>A</strong></div>
+                <div class="grade-row"><span>Business Intelligence</span><strong>B</strong></div>
+                <div class="grade-row"><span>DevOps &amp; Low-code</span><strong>B</strong></div>
+                <div class="grade-row"><span>IT Strategy</span><strong>B</strong></div>
+                <div class="grade-row"><span>Business Software</span><strong>B</strong></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Certifications -->
+          <div class="col-block" id="certifications">
+            <h3 class="col-heading" data-i18n="certs_title">Sertifiseringer</h3>
+
+            <p class="certs-intro" data-i18n="certs_intro">
+              Ved siden av studiet har jeg brukt mye tid på TryHackMe sine praktiske læringsløp, der jeg har trent på varseltriagering, logganalyse, Linux og nettverksforsvar, i tillegg til praktiske eksamener og kurs hos Cisco.
+            </p>
+
+            <div class="cert-list">
+              <!-- SAL1 -->
+              <article class="cert-row">
+                <div class="cert-row-top">
+                  <h4>SAL1: Security Analyst Level 1</h4>
+                  <span class="mono-date" data-i18n="cert_sal1_date">Des 2026</span>
+                </div>
+                <div class="cert-row-meta">
+                  <span class="cert-issuer" data-i18n="cert_badge_exam">TryHackMe (Praktisk eksamen)</span>
+                  <span class="cert-id">THM-6b172ec64a11fda75b1f52bc</span>
+                </div>
+                <p class="cert-row-desc" data-i18n="cert_sal1_desc">
+                  Praktisk eksamen i varseltriagering, logganalyse, hendelseshåndtering og SOC-oppgaver.
+                </p>
+                <div class="cert-row-links">
+                  <button type="button" class="project-action-link action-btn" data-open-lightbox
+                    data-media-type="image" data-media-src="assets/certificates/tryhackme_sal1.jpg"
+                    data-media-alt="TryHackMe SAL1 Security Analyst Certification" data-i18n="cert_view_full">Se
+                    bilde</button>
+                  <a class="project-action-link" href="assets/certificates/TryHackMe_SAL1_Certificate.pdf"
+                    target="_blank" rel="noopener noreferrer" data-i18n="cert_open_pdf">Åpne PDF</a>
+                </div>
+              </article>
+
+              <!-- SEC1 -->
+              <article class="cert-row">
+                <div class="cert-row-top">
+                  <h4>SEC1: Cyber Security 101</h4>
+                  <span class="mono-date" data-i18n="cert_sec1_date">Nov 2026</span>
+                </div>
+                <div class="cert-row-meta">
+                  <span class="cert-issuer" data-i18n="cert_badge_exam">TryHackMe (Praktisk eksamen)</span>
+                  <span class="cert-id">THM-6b0c7b364345224d0fe070e5</span>
+                </div>
+                <p class="cert-row-desc" data-i18n="cert_sec1_desc">
+                  Praktisk eksamen innen nettverk, Linux og Windows, kryptografi, websikkerhet og grunnleggende forsvar.
+                </p>
+                <div class="cert-row-links">
+                  <button type="button" class="project-action-link action-btn" data-open-lightbox
+                    data-media-type="image" data-media-src="assets/certificates/tryhackme_sec1.jpg"
+                    data-media-alt="TryHackMe SEC1 Cyber Security 101 Certification" data-i18n="cert_view_full">Se
+                    bilde</button>
+                  <a class="project-action-link" href="assets/certificates/TryHackMe_SEC1_Certificate.pdf"
+                    target="_blank" rel="noopener noreferrer" data-i18n="cert_open_pdf">Åpne PDF</a>
+                </div>
+              </article>
+
+              <!-- Cisco -->
+              <article class="cert-row">
+                <div class="cert-row-top">
+                  <h4>Cyber Threat Management</h4>
+                  <span class="mono-date" data-i18n="cert_cisco_date">Sep 2026</span>
+                </div>
+                <div class="cert-row-meta">
+                  <span class="cert-issuer" data-i18n="cert_badge_cisco">Cisco Networking Academy</span>
+                  <span class="cert-id">11c5f96d-b987-489c-9bae-240f1c373051</span>
+                </div>
+                <p class="cert-row-desc" data-i18n="cert_cisco_desc">
+                  Kurs om risikovurdering, sårbarheter, trusler og håndtering av sikkerhetshendelser.
+                </p>
+                <div class="cert-row-links">
+                  <button type="button" class="project-action-link action-btn" data-open-lightbox
+                    data-media-type="image" data-media-src="assets/certificates/cisco_cyber_threat_management.jpg"
+                    data-media-alt="Cisco Networking Academy Cyber Threat Management Certificate"
+                    data-i18n="cert_view_full">Se bilde</button>
+                  <a class="project-action-link" href="assets/certificates/Cisco_Cyber_Threat_Management.pdf"
+                    target="_blank" rel="noopener noreferrer" data-i18n="cert_open_pdf">Åpne PDF</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- Collapsible 17-Course Transcript Drawer -->
+        <div class="course-drawer" id="skills">
+          <button type="button" class="course-drawer-toggle" aria-expanded="false" aria-controls="course-drawer-panel"
+            data-course-drawer-toggle>
+            <span class="drawer-toggle-left">
+              <span data-i18n="course_drawer_toggle">Vis alle 17 bachelor-emner og verktøy</span>
+              <span class="mono-count">17</span>
+            </span>
+            <svg class="drawer-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+
+          <div class="course-drawer-panel" id="course-drawer-panel" hidden data-course-drawer-panel>
+            <div class="course-controls">
+              <div class="course-tabs" role="tablist" aria-label="Filtrer fagkategorier"
+                data-i18n-attr="aria-label:course_tabs_aria">
+                <button class="course-tab is-active" type="button" data-course-filter="all" aria-pressed="true">
+                  <span data-i18n="course_filter_all">Alle</span> <span class="course-count">17</span>
+                </button>
+                <button class="course-tab" type="button" data-course-filter="compulsory" aria-pressed="false">
+                  <span data-i18n="course_filter_compulsory">Obligatoriske</span> <span class="course-count">7</span>
+                </button>
+                <button class="course-tab" type="button" data-course-filter="specialization" aria-pressed="false">
+                  <span data-i18n="course_filter_specialization">Fordypning</span> <span class="course-count">6</span>
+                </button>
+                <button class="course-tab" type="button" data-course-filter="elective" aria-pressed="false">
+                  <span data-i18n="course_filter_elective">Valgemner</span> <span class="course-count">3</span>
+                </button>
+                <button class="course-tab" type="button" data-course-filter="thesis" aria-pressed="false">
+                  <span data-i18n="course_filter_thesis">Bacheloroppgave</span> <span class="course-count">1</span>
+                </button>
+              </div>
+
+              <div class="course-search-box">
+                <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input type="search" id="course-skill-search" class="course-search-input"
+                  placeholder="Søk i fag eller verktøy..."
+                  data-i18n-attr="placeholder:course_search_placeholder,aria-label:course_search_aria"
+                  aria-label="Søk i fag eller verktøy">
+                <button type="button" id="course-search-clear" class="course-search-clear" aria-label="Tøm søk"
+                  hidden>&times;</button>
+              </div>
+            </div>
+
+            <div id="course-empty-state" class="course-empty-state" hidden aria-live="polite">
+              <p data-i18n="course_empty_text">Ingen emner matchet søket.</p>
+            </div>
+
+            <div class="course-skills-grid is-list-view" data-course-grid>
+              <!-- 1. Obligatoriske emner -->
+              <article class="course-card" data-course-category="compulsory" data-course-code="ITF10511">
+                <div class="course-card-header">
+                  <div class="course-card-top">
+                    <span class="course-code">ITF10511</span>
+                    <span class="course-category-tag" data-i18n="category_tag_compulsory">Obligatorisk emne</span>
+                    <span class="course-meta" data-i18n="meta_itf10511">2023 Høst, 10 stp</span>
+                  </div>
+                  <h4 class="course-title" data-i18n="course_itf10511_title">Webutvikling</h4>
+                </div>
+                <div class="course-card-body">
+                  <div class="chip-list">
+                    <span>HTML5</span>
+                    <span>CSS3 / Flexbox / Grid</span>
+                    <span>JavaScript (ES6+)</span>
+                    <span data-i18n="skill_responsive">Responsivt design</span>
+                    <span>DOM</span>
+                    <span data-i18n="skill_wcag">Webstandarder (WCAG)</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="course-card" data-course-category="compulsory" data-course-code="ITF14022">
+                <div class="course-card-header">
+                  <div class="course-card-top">
+                    <span class="course-code">ITF14022</span>
+                    <span class="course-category-tag" data-i18n="category_tag_compulsory">Obligatorisk emne</span>
+                    <span class="course-meta" data-i18n="meta_itf14022">2023 Høst, 10 stp</span>
+                  </div>
+                  <h4 class="course-title" data-i18n="course_itf14022_title">Innføring i design av digitale produkter
+                  </h4>
+                </div>
+                <div class="course-card-body">
+                  <div class="chip-list">
+                    <span>UI/UX</span>
+                    <span>Figma</span>
+                    <span data-i18n="skill_wireframing">Wireframing &amp; Prototyping</span>
+                    <span data-i18n="skill_user_centered">Brukersentrert design</span>
+                    <span data-i18n="skill_usability_testing">Brukertesting</span>
+                    <span>Design Thinking</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="course-card" data-course-category="compulsory" data-course-code="ITF10319">
+                <div class="course-card-header">
+                  <div class="course-card-top">
+                    <span class="course-code">ITF10319</span>
+                    <span class="course-category-tag" data-i18n="category_tag_compulsory">Obligatorisk emne</span>
+                    <span class="course-meta" data-i18n="meta_itf10319">2024 Vår, 10 stp</span>
+                  </div>
+                  <h4 class="course-title" data-i18n="course_itf10319_title">Databasesystemer</h4>
+                </div>
+                <div class="course-card-body">
+                  <div class="chip-list">
+                    <span>SQL</span>
+                    <span data-i18n="skill_relational_db">Relasjonsdatabaser</span>
+                    <span data-i18n="skill_er_modeling">ER-modellering</span>
+                    <span data-i18n="skill_normalization">Normalisering (1NF–3NF)</span>
+                    <span data-i18n="skill_data_integrity">Dataintegritet</span>
+                    <span data-i18n="skill_query_opt">Spørringsoptimalisering</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="course-card" data-course-category="compulsory" data-course-code="ITF15019">
+                <div class="course-card-header">
+                  <div class="course-card-top">
+                    <span class="course-code">ITF15019</span>
+                    <span class="course-category-tag" data-i18n="category_tag_compulsory">Obligatorisk emne</span>
+                    <span class="course-meta" data-i18n="meta_itf15019">2024 Vår, 10 stp</span>
+                  </div>
+                  <h4 class="course-title" data-i18n="course_itf15019_title">Innføring i datasikkerhet</h4>
+                </div>
+                <div class="course-card-body">
+                  <div class="chip-list">
+                    <span data-i18n="skill_security">Informasjonssikkerhet</span>
+                    <span data-i18n="skill_threat_modeling">Trusselmodellering</span>
+                    <span data-i18n="skill_crypto_auth">Kryptografi &amp; Autentisering</span>
+                    <span data-i18n="skill_network_security">Nettverkssikkerhet</span>
+                    <span data-i18n="skill_risk_analysis">Risikoanalyse</span>
+                    <span>GDPR</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="course-card" data-course-category="compulsory" data-course-code="ITM31019">
+                <div class="course-card-header">
+                  <div class="course-card-top">
+                    <span class="course-code">ITM31019</span>
+                    <span class="course-category-tag" data-i18n="category_tag_compulsory">Obligatorisk emne</span>
+                    <span class="course-meta" data-i18n="meta_itm31019">2024 Høst, 10 stp</span>
+                  </div>
+                  <h4 class="course-title" data-i18n="course_itm31019_title">Digital markedsføring</h4>
+                </div>
+                <div class="course-card-body">
+                  <div class="chip-list">
+                    <span data-i18n="skill_seo">Søkemotoroptimalisering (SEO)</span>
+                    <span>Google Analytics</span>
+                    <span data-i18n="skill_digital_strategy">Digital strategi</span>
+                    <span data-i18n="skill_conversion_opt">Konverteringsoptimalisering</span>
+                    <span data-i18n="skill_content_marketing">Innholdsmarkedsføring</span>
+                    <span data-i18n="skill_kpi">KPI- og webanalyse</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="course-card" data-course-category="compulsory" data-course-code="ITL22519">
+                <div class="course-card-header">
+                  <div class="course-card-top">
+                    <span class="course-code">ITL22519</span>
+                    <span class="course-category-tag" data-i18n="category_tag_compulsory">Obligatorisk emne</span>
+                    <span class="course-meta" data-i18n="meta_itl22519">2025 Vår, 10 stp</span>
+                  </div>
+                  <h4 class="course-title" data-i18n="course_itl22519_title">Forretningssystemer</h4>
+                </div>
+                <div class="course-card-body">
+                  <div class="chip-list">
+                    <span data-i18n="skill_erp">ERP-systemer</span>
+                    <span data-i18n="skill_biz_processes">Forretningsprosesser</span>
+                    <span data-i18n="skill_value_chain">Verdikjedeanalyse</span>
+                    <span data-i18n="skill_sys_integration">Systemintegrasjon</span>
+                    <span data-i18n="skill_bpmn">BPMN-prosessmodellering</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="course-card" data-course-category="compulsory" data-course-code="ITF31314">
+                <div class="course-card-header">
+                  <div class="course-card-top">
+                    <span class="course-code">ITF31314</span>
+                    <span class="course-category-tag" data-i18n="category_tag_compulsory">Obligatorisk emne</span>
+                    <span class="course-meta" data-i18n="meta_itf31314">2025 Høst, 10 stp</span>
+                  </div>
+                  <h4 class="course-title" data-i18n="course_itf31314_title">Prosjektledelse</h4>
+                </div>
+                <div class="course-card-body">
+                  <div class="chip-list">
+                    <span>Scrum &amp; Agile</span>
+                    <span data-i18n="skill_project_planning">Prosjektplanlegging</span>
+                    <span>WBS</span>
+                    <span>PERT &amp; Gantt</span>
+                    <span data-i18n="skill_risk_mgmt">Risikostyring</span>
+                    <span data-i18n="skill_budget_mgmt">Budsjett &amp; Ressurser</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 2. Fordypning -->
+              <article class="course-card" data-course-category="specialization" data-course-code="ITF10219">
+                <div class="course-card-header">
+                  <div class="course-card-top">
+                    <span class="course-code">ITF10219</span>
+                    <span class="course-category-tag" data-i18n="category_tag_specialization">Fordypning</span>
+                    <span class="course-meta" data-i18n="meta_itf10219">2023 Høst, 10 stp</span>
+                  </div>
+                  <h4 class="course-title" data-i18n="course_itf10219_title">Programmering 1</h4>
+                </div>
+                <div class="course-card-body">
+                  <div class="chip-list">
+                    <span>Python</span>
+                    <span data-i18n="skill_algo_ds">Algoritmer &amp; Datastrukturer</span>
+                    <span data-i18n="skill_struct_prog">Strukturert programmering</span>
+                    <span data-i18n="skill_problem_solving">Problemløsning</span>
+                    <span data-i18n="skill_debugging">Feilsøking &amp; Debugging</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="course-card" data-course-category="specialization" data-course-code="ITF10619">
+                <div class="course-card-header">
+                  <div class="course-card-top">
+                    <span class="course-code">ITF10619</span>
+                    <span class="course-category-tag" data-i18n="category_tag_specialization">Fordypning</span>
+                    <span class="course-meta" data-i18n="meta_itf10619">2024 Vår, 10 stp</span>
+                  </div>
+                  <h4 class="course-title" data-i18n="course_itf10619_title">Programmering 2</h4>
+                </div>
+                <div class="course-card-body">
+                  <div class="chip-list">
+                    <span data-i18n="skill_oop">Objektorientert programmering (OOP)</span>
+                    <span>Java</span>
+                    <span data-i18n="skill_classes_poly">Klasser, Arv &amp; Polymorfisme</span>
+                    <span data-i18n="skill_modular_code">Modulær arkitektur</span>
+                    <span data-i18n="skill_file_io">Filhåndtering &amp; Unntak</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="course-card" data-course-category="specialization" data-course-code="ITF20319">
+                <div class="course-card-header">
+                  <div class="course-card-top">
+                    <span class="course-code">ITF20319</span>
+                    <span class="course-category-tag" data-i18n="category_tag_specialization">Fordypning</span>
+                    <span class="course-meta" data-i18n="meta_itf20319">2024 Høst, 10 stp</span>
+                  </div>
+                  <h4 class="course-title" data-i18n="course_itf20319_title">Software Engineering og testing</h4>
+                </div>
+                <div class="course-card-body">
+                  <div class="chip-list">
+                    <span>Software Architecture</span>
+                    <span data-i18n="skill_unit_testing">Enhetstesting &amp; TDD</span>
+                    <span>Git &amp; GitHub</span>
+                    <span>CI/CD Pipelines</span>
+                    <span data-i18n="skill_refactoring">Kodekvalitet &amp; Refactoring</span>
+                    <span>Agile / Scrum</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="course-card" data-course-category="specialization" data-course-code="ITL31019">
+                <div class="course-card-header">
+                  <div class="course-card-top">
+                    <span class="course-code">ITL31019</span>
+                    <span class="course-category-tag" data-i18n="category_tag_specialization">Fordypning</span>
+                    <span class="course-meta" data-i18n="meta_itl31019">2025 Vår, 10 stp</span>
+                  </div>
+                  <h4 class="course-title" data-i18n="course_itl31019_title">Business intelligence</h4>
+                </div>
+                <div class="course-card-body">
+                  <div class="chip-list">
+                    <span>Power BI</span>
+                    <span data-i18n="skill_data_warehouse">Datavarehus</span>
+                    <span>ETL &amp; Power Query</span>
+                    <span data-i18n="skill_star_schema">Star Schema</span>
+                    <span data-i18n="skill_dax">DAX</span>
+                    <span data-i18n="skill_interactive_dashboards">Interaktive Dashboards</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="course-card" data-course-category="specialization" data-course-code="ITL25019">
+                <div class="course-card-header">
+                  <div class="course-card-top">
+                    <span class="course-code">ITL25019</span>
+                    <span class="course-category-tag" data-i18n="category_tag_specialization">Fordypning</span>
+                    <span class="course-meta" data-i18n="meta_itl25019">2025 Høst, 10 stp</span>
+                  </div>
+                  <h4 class="course-title" data-i18n="course_itl25019_title">Big Data: lagring og bearbeiding</h4>
+                </div>
+                <div class="course-card-body">
+                  <div class="chip-list">
+                    <span data-i18n="skill_bigdata_analysis">Big Data-analyse</span>
+                    <span>Python (Pandas, Polars, DuckDB)</span>
+                    <span data-i18n="skill_large_datasets_proc">Store datasett</span>
+                    <span data-i18n="skill_data_cleaning">Datarensing &amp; Transformasjon</span>
+                    <span data-i18n="skill_dist_data">Distribuerte datastrukturer</span>
+                    <span data-i18n="skill_stats_analysis">Statistisk analyse</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="course-card" data-course-category="specialization" data-course-code="ITL28019">
+                <div class="course-card-header">
+                  <div class="course-card-top">
+                    <span class="course-code">ITL28019</span>
+                    <span class="course-category-tag" data-i18n="category_tag_specialization">Fordypning</span>
+                    <span class="course-meta" data-i18n="meta_itl28019">2026 Vår, 10 stp</span>
+                  </div>
+                  <h4 class="course-title" data-i18n="course_itl28019_title">IT-strategi</h4>
+                </div>
+                <div class="course-card-body">
+                  <div class="chip-list">
+                    <span data-i18n="skill_strat_it_mgmt">Strategisk IT-ledelse</span>
+                    <span data-i18n="skill_digital_trans">Digital transformasjon</span>
+                    <span>Enterprise Architecture</span>
+                    <span data-i18n="skill_it_governance">IT-Governance</span>
+                    <span data-i18n="skill_benefits_realization">Gevinstrealisering</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 3. Valgemner -->
+              <article class="course-card" data-course-category="elective" data-course-code="ITF31824">
+                <div class="course-card-header">
+                  <div class="course-card-top">
+                    <span class="course-code">ITF31824</span>
+                    <span class="course-category-tag" data-i18n="category_tag_elective">Valgemne</span>
+                    <span class="course-meta" data-i18n="meta_itf31824">2024 Høst, 10 stp</span>
+                  </div>
+                  <h4 class="course-title" data-i18n="course_itf31824_title">Innføring Generative AI</h4>
+                </div>
+                <div class="course-card-body">
+                  <div class="chip-list">
+                    <span>Generativ AI &amp; LLM</span>
+                    <span>Prompt Engineering</span>
+                    <span data-i18n="skill_api_integrations">API-integrasjoner (OpenAI / Claude / Gemini)</span>
+                    <span>RAG</span>
+                    <span data-i18n="skill_ai_workflow">AI i utviklingsarbeidsflyt</span>
+                    <span data-i18n="skill_ai_ethics">AI-etikk</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="course-card" data-course-category="elective" data-course-code="ITF20219">
+                <div class="course-card-header">
+                  <div class="course-card-top">
+                    <span class="course-code">ITF20219</span>
+                    <span class="course-category-tag" data-i18n="category_tag_elective">Valgemne</span>
+                    <span class="course-meta" data-i18n="meta_itf20219">2025 Vår, 10 stp</span>
+                  </div>
+                  <h4 class="course-title" data-i18n="course_itf20219_title">Datanettverk</h4>
+                </div>
+                <div class="course-card-body">
+                  <div class="chip-list">
+                    <span>TCP/IP &amp; OSI</span>
+                    <span data-i18n="skill_net_protocols">Nettverksprotokoller (HTTP, DNS, DHCP)</span>
+                    <span data-i18n="skill_routing_subnet">Subnetting &amp; Ruting</span>
+                    <span data-i18n="skill_switch_config">Switche-konfigurasjon</span>
+                    <span data-i18n="skill_net_troubleshoot">Nettverksfeilsøking &amp; Wireshark</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="course-card" data-course-category="elective" data-course-code="ITL24524">
+                <div class="course-card-header">
+                  <div class="course-card-top">
+                    <span class="course-code">ITL24524</span>
+                    <span class="course-category-tag" data-i18n="category_tag_elective">Valgemne</span>
+                    <span class="course-meta" data-i18n="meta_itl24524">2025 Høst, 10 stp</span>
+                  </div>
+                  <h4 class="course-title" data-i18n="course_itl24524_title">DevOps and Low-code Development</h4>
+                </div>
+                <div class="course-card-body">
+                  <div class="chip-list">
+                    <span data-i18n="skill_docker_container">Docker &amp; Containerisering</span>
+                    <span>GitHub Actions &amp; CI/CD</span>
+                    <span>Microsoft Power Platform</span>
+                    <span data-i18n="skill_lowcode_dev">Low-code apputvikling</span>
+                    <span>Azure Boards</span>
+                    <span data-i18n="skill_automation">Automatisering</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 4. Bacheloroppgave -->
+              <article class="course-card" data-course-category="thesis" data-course-code="ITF32012">
+                <div class="course-card-header">
+                  <div class="course-card-top">
+                    <span class="course-code">ITF32012</span>
+                    <span class="course-category-tag" data-i18n="category_tag_thesis">Bacheloroppgave</span>
+                    <span class="course-meta" data-i18n="meta_itf32012">2026 Vår, 20 stp</span>
+                  </div>
+                  <h4 class="course-title" data-i18n="course_itf32012_title">Bacheloroppgave – CoachAI</h4>
+                </div>
+                <div class="course-card-body">
+                  <div class="chip-list">
+                    <span data-i18n="skill_fullstack_ai">Fullstack AI-utvikling</span>
+                    <span>TypeScript &amp; Python backend</span>
+                    <span>Docker</span>
+                    <span data-i18n="skill_agile_product">Smidig produktutvikling</span>
+                    <span data-i18n="skill_user_reqs">Brukertesting &amp; Krav</span>
+                    <span data-i18n="skill_client_mgmt">Kundesamarbeid</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
+    <!-- 04 / CONTACT -->
     <section class="contact-section" id="contact" aria-labelledby="contact-title">
-      <div class="contact-card reveal">
-        <div>
-          <p class="eyebrow" data-i18n="contact_eyebrow">Kontakt</p>
-          <h2 id="contact-title" data-i18n="contact_title">
-            Interessert i relevante IT-muligheter i Østfold. Åpen for kontor, hybrid og remote.
-          </h2>
-          <p class="contact-note" data-i18n="contact_documents">
-            Opplysninger om referanser og vitnemål oppgis ved forespørsel.
-          </p>
-        </div>
-        <div class="contact-actions">
-          <a class="button button-primary" href="mailto:filipos123.91@gmail.com">
-            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-              <polyline points="22,6 12,13 2,6"></polyline>
-            </svg>
-            <span data-i18n="contact_email">Send e-post</span>
-          </a>
-          <a class="button button-secondary" href="tel:+4748510268">
-            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path
-                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
-              </path>
-            </svg>
-            <span data-i18n="contact_call">Ring</span>
-          </a>
-          <a class="button button-ghost" href="https://www.linkedin.com/in/filip-niewiadomski-450096417/"
-            target="_blank" rel="noopener noreferrer">
-            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-              <rect x="2" y="9" width="4" height="12"></rect>
-              <circle cx="4" cy="4" r="2"></circle>
-            </svg>
-            <span>LinkedIn</span>
-          </a>
+      <div class="section-inner">
+        <p class="section-eyebrow" data-i18n="contact_eyebrow">04 / KONTAKT</p>
+        <div class="contact-grid">
+          <div>
+            <h2 id="contact-title" data-i18n="contact_title">Ta gjerne kontakt</h2>
+            <p class="contact-lead" data-i18n="contact_lead">
+              Ser du etter en junior innen cybersikkerhet, programvareutvikling, data/BI eller IT-drift? Jeg bor i Norge og er åpen for både hjemmekontor og å flytte til utlandet for den rette jobben.
+            </p>
+            <div class="contact-links">
+              <a href="mailto:filipos123.91@gmail.com">filipos123.91@gmail.com</a>
+              <a href="tel:+4748510268">+47 485 10 268</a>
+              <a href="https://www.linkedin.com/in/filip-niewiadomski-450096417/" target="_blank"
+                rel="noopener noreferrer">LinkedIn</a>
+            </div>
+            <p class="contact-note" data-i18n="contact_documents">Referanser og vitnemål sendes på forespørsel.</p>
+          </div>
+
+          <div class="contact-cv-box">
+            <h3 class="sub-label" data-i18n="contact_cv_label">Last ned CV (PDF)</h3>
+            <div class="contact-cv-inline">
+              <a href="assets/Filip_Niewiadomski_CV_NO.pdf" download="Filip_Niewiadomski_CV_NO.pdf">Norsk</a>
+              <a href="assets/Filip_Niewiadomski_CV_EN.pdf" download="Filip_Niewiadomski_CV_EN.pdf">English</a>
+              <a href="assets/Filip_Niewiadomski_CV_PL.pdf" download="Filip_Niewiadomski_CV_PL.pdf">Polski</a>
+            </div>
+            <a class="contact-cv-online" href="cv.html?lang=no" target="_blank" data-cv-link
+              data-i18n="cv_menu_open_page">Åpne CV i nettleseren</a>
+          </div>
         </div>
       </div>
     </section>
@@ -1516,11 +1146,7 @@
 
   <footer class="site-footer">
     <p>&copy; <span data-year>2026</span> Filip Dominik Niewiadomski</p>
-    <div>
-      <a href="mailto:filipos123.91@gmail.com">filipos123.91@gmail.com</a>
-      <span aria-hidden="true">/</span>
-      <a href="tel:+4748510268">+47 485 10 268</a>
-    </div>
+    <p data-i18n="meta_location">Sarpsborg, Norge</p>
   </footer>
 
   <!-- Media Lightbox Modal -->
@@ -1532,7 +1158,7 @@
     </div>
   </div>
 
-  <script src="script.js?v=20261123"></script>
+  <script src="script.js?v=20261213e"></script>
 </body>
 
 </html>
