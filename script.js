@@ -1099,10 +1099,10 @@ const trackedSections = ["experience", "projects", "background", "contact"]
   .filter(Boolean);
 const revealItems = document.querySelectorAll(".reveal");
 const supportedLanguages = Object.keys(translations);
-const languageStorageKey = "portfolio-language";
-let currentLanguage = "no";
+const languageStorageKey = "portfolio-language-v2";
+let currentLanguage = "en";
 
-const getTranslation = (key) => translations[currentLanguage]?.[key] || translations.no[key] || "";
+const getTranslation = (key) => translations[currentLanguage]?.[key] || translations.en[key] || "";
 
 const updateNavToggleLabel = () => {
   if (!navToggle) return;
@@ -1113,8 +1113,8 @@ const updateNavToggleLabel = () => {
   if (srLabel) srLabel.textContent = label;
 };
 
-const applyLanguage = (language) => {
-  currentLanguage = supportedLanguages.includes(language) ? language : "no";
+const applyLanguage = (language, { persist = false } = {}) => {
+  currentLanguage = supportedLanguages.includes(language) ? language : "en";
   document.documentElement.lang = currentLanguage;
 
   document.querySelectorAll("[data-i18n]").forEach((element) => {
@@ -1141,9 +1141,11 @@ const applyLanguage = (language) => {
     link.setAttribute("href", `cv.html?lang=${currentLanguage}`);
   });
 
-  try {
-    localStorage.setItem(languageStorageKey, currentLanguage);
-  } catch (e) {}
+  if (persist) {
+    try {
+      localStorage.setItem(languageStorageKey, currentLanguage);
+    } catch (e) {}
+  }
   updateNavToggleLabel();
   if (typeof filterCourses === "function") filterCourses();
 };
@@ -1243,7 +1245,7 @@ if (navToggle && navMenu) {
 
 languageButtons.forEach((button) => {
   button.addEventListener("click", () => {
-    applyLanguage(button.dataset.lang);
+    applyLanguage(button.dataset.lang, { persist: true });
     try {
       const url = new URL(window.location.href);
       url.searchParams.set("lang", currentLanguage);
@@ -4498,5 +4500,10 @@ let savedLanguage = "";
 try {
   savedLanguage = (localStorage.getItem(languageStorageKey) || "").toLowerCase();
 } catch (e) {}
-applyLanguage(supportedLanguages.includes(urlLanguage) ? urlLanguage : (savedLanguage || "no"));
+applyLanguage(
+  supportedLanguages.includes(urlLanguage)
+    ? urlLanguage
+    : (supportedLanguages.includes(savedLanguage) ? savedLanguage : "en"),
+  { persist: false }
+);
 updateScrollState();

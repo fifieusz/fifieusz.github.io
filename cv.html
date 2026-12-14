@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="no">
+<html lang="en">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CV - Filip Niewiadomski</title>
+  <title>CV - Filip Niewiadomski (EN)</title>
   <meta name="description"
-    content="CV for Filip Niewiadomski. Bachelor i informasjonssystemer med fokus på utvikling, data/BI og cybersikkerhet.">
+    content="CV for Filip Niewiadomski. B.Sc. in Information Systems focusing on software development, data/BI, and cybersecurity.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -876,28 +876,28 @@
 <body>
 
   <!-- Screen Toolbar (Hidden when printing) -->
-  <aside class="action-bar" aria-label="Handlinger" data-cv-i18n-attr="aria-label:action_bar_aria">
-    <a id="cv-back-link" href="index.html?lang=no" class="btn-action btn-back" title="Tilbake til porteføljen"
+  <aside class="action-bar" aria-label="Actions" data-cv-i18n-attr="aria-label:action_bar_aria">
+    <a id="cv-back-link" href="index.html?lang=en" class="btn-action btn-back" title="Back to portfolio"
       data-cv-i18n-attr="title:action_back_title">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <line x1="19" y1="12" x2="5" y2="12"></line>
         <polyline points="12 19 5 12 12 5"></polyline>
       </svg>
-      <span data-cv-i18n="action_back">Portefølje</span>
+      <span data-cv-i18n="action_back">Portfolio</span>
     </a>
 
     <div class="action-controls">
-      <div class="cv-lang-switcher" role="group" aria-label="Velg språk for CV"
+      <div class="cv-lang-switcher" role="group" aria-label="Choose CV language"
         data-cv-i18n-attr="aria-label:lang_switcher_aria">
-        <button class="cv-lang-btn is-active" type="button" data-cv-lang="no" aria-pressed="true"
+        <button class="cv-lang-btn" type="button" data-cv-lang="no" aria-pressed="false"
           title="Norsk">NO</button>
-        <button class="cv-lang-btn" type="button" data-cv-lang="en" aria-pressed="false" title="English">EN</button>
+        <button class="cv-lang-btn is-active" type="button" data-cv-lang="en" aria-pressed="true" title="English">EN</button>
         <button class="cv-lang-btn" type="button" data-cv-lang="pl" aria-pressed="false" title="Polski">PL</button>
       </div>
 
-      <a id="cv-download-btn" href="assets/Filip_Niewiadomski_CV_NO.pdf" download="Filip_Niewiadomski_CV_NO.pdf"
-        class="btn-action btn-download" title="Last ned norsk CV som PDF"
+      <a id="cv-download-btn" href="assets/Filip_Niewiadomski_CV_EN.pdf" download="Filip_Niewiadomski_CV_EN.pdf"
+        class="btn-action btn-download" title="Download English CV as PDF"
         data-cv-i18n-attr="title:action_download_title">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -905,7 +905,7 @@
           <polyline points="7 10 12 15 17 10"></polyline>
           <line x1="12" y1="15" x2="12" y2="3"></line>
         </svg>
-        <span data-cv-i18n="action_download">Last ned PDF (Norsk)</span>
+        <span data-cv-i18n="action_download">Download PDF (English)</span>
       </a>
 
       <button type="button" onclick="window.print()" class="btn-action btn-print" title="Skriv ut eller lagre som PDF"
@@ -1246,7 +1246,7 @@
 
   <script>
     (function () {
-      const STORAGE_KEY = "portfolio-language";
+      const STORAGE_KEY = "portfolio-language-v2";
       const PDF_FILES = {
         no: { href: "assets/Filip_Niewiadomski_CV_NO.pdf", filename: "Filip_Niewiadomski_CV_NO.pdf" },
         en: { href: "assets/Filip_Niewiadomski_CV_EN.pdf", filename: "Filip_Niewiadomski_CV_EN.pdf" },
@@ -1481,7 +1481,7 @@
       const metaDesc = document.querySelector('meta[name="description"]');
 
       function applyCvLanguage(rawLang, options = {}) {
-        const lang = cvTranslations[rawLang] ? rawLang : "no";
+        const lang = cvTranslations[rawLang] ? rawLang : "en";
         const t = cvTranslations[lang];
 
         document.documentElement.lang = lang;
@@ -1542,7 +1542,7 @@
         savedLang = (localStorage.getItem(STORAGE_KEY) || "").toLowerCase();
       } catch (e) {}
 
-      const initialLang = cvTranslations[urlLang] ? urlLang : (cvTranslations[savedLang] ? savedLang : "no");
+      const initialLang = cvTranslations[urlLang] ? urlLang : (cvTranslations[savedLang] ? savedLang : "en");
       applyCvLanguage(initialLang, { persist: false, updateUrl: false });
     })();
   </script>
